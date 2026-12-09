@@ -1,0 +1,8 @@
+consultant_id,nom_fictif,email_fictif,role,dispositifs_suivis,secteurs_clients,canal_alerte,frequence_synthese
+C01,Consultant A,consultant.a@exemple.test,Expert fiscal CIR,CIR;CICo,Industrie;Énergie,email,hebdomadaire
+C02,Consultant B,consultant.b@exemple.test,Expert fiscal CII,CII,Numérique;Santé,email,hebdomadaire
+C03,Consultant C,consultant.c@exemple.test,Expert JEI,JEI,Startups;Numérique,email,hebdomadaire
+C04,Consultant D,consultant.d@exemple.test,Consultant technique CIR,CIR,Numérique;Électronique,tableau_de_bord,hebdomadaire
+C05,Consultant E,consultant.e@exemple.test,Consultant technique CII,CII;JEI,Santé;Agroalimentaire,tableau_de_bord,mensuelle
+C06,Consultant F,consultant.f@exemple.test,Responsable veille,CIR;CII;CICo;JEI,Tous,email,hebdomadaire
+C07,Consultant G,consultant.g@exemple.test,Manager de mission,CIR;CII,Industrie;Automobile,email,mensuelle
