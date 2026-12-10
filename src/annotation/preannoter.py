@@ -59,6 +59,21 @@ REFERENCE = re.compile(
     r"paragraphe|§|art\.|article)\b|\b[IVX]+\b|\d+", re.I)
 
 
+# --- v2 (audit en double annotation, voir reports/audit_double_annotation.md)
+# Citations de textes : leurs dates et numeros ne sont pas un changement de fond.
+CITATION = re.compile(
+    r"(?:loi|ordonnance|décret|arrêté|règlement|décision|directive|instruction)\b[^.;:]{0,60}?"
+    r"n°\s*[\w/.-]+(?:\s+(?:du|de la commission du)\s+\d{1,2}(?:er)?\s+(?:" + MOIS + r")\s+\d{4})?"
+    r"|\((?:CE|UE|CEE)\)\s*n°\s*[\d/]+|ECLI:[\w:.]+|CERFA\s*n°\s*\d+|n°\s*\d{4}-[\w-]*SD"
+    r"|www\.[\w./-]+|https?://\S+|\b\d{4}-[A-Z][\w-]*-SD\b", re.I)
+# Montants, taux et seuils (le vrai coeur d'un changement critique)
+# Seuls les pourcentages : les montants en euros sont souvent des exemples chiffres
+VALEUR = re.compile(r"\d+(?:[.,]\d+)?\s?%", re.I)
+# Developpement de sigles et renvois de forme
+FORME = re.compile(r"code général des impôts|\bCGI\b|\bcf\.?|\bvoir\b|se reporter|"
+                   r"il convient de|ci-dessus|ci-dessous|ci-après", re.I)
+
+
 def normaliser(texte):
     texte = unicodedata.normalize("NFKD", texte or "")
     texte = "".join(c for c in texte if not unicodedata.combining(c)).lower()
@@ -99,7 +114,59 @@ def indices_fond(diff):
     }
 
 
+def mots_changes(diff):
+    """Nombre de mots de fond reellement ajoutes ou supprimes (alignement mot a mot),
+    une fois retires les citations de textes, renvois, numeros et sigles."""
+    import difflib
+    def prepare(t):
+        t = CITATION.sub(" ", t)
+        t = FORME.sub(" ", t)
+        t = REFERENCE.sub(" ", t)
+        return normaliser(t).split()
+    a = prepare(" ".join(lignes(diff, "-")))
+    b = prepare(" ".join(lignes(diff, "+")))
+    sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
+    return sum(max(i2 - i1, j2 - j1) for op, i1, i2, j1, j2 in sm.get_opcodes() if op != "equal")
+
+
+def valeurs_modifiees(diff):
+    """Montants / taux presents d'un cote seulement (hors citations)."""
+    sup = set(VALEUR.findall(CITATION.sub(" ", " ".join(lignes(diff, "-")))))
+    aj = set(VALEUR.findall(CITATION.sub(" ", " ".join(lignes(diff, "+")))))
+    return len(sup ^ aj)
+
+
+SEUIL_MINEUR = 25  # mots de fond changes : en dessous, le changement est de forme
+
+
 def preannoter(ligne):
+    """Version 2 : regles v1 + trois corrections issues de l'audit (voir docstring)."""
+    niveau, confiance, regle = preannoter_v1(ligne)
+    diff = ligne["diff"] or ""
+    if not diff.strip() or niveau == "bruit" and confiance == "haute":
+        return niveau, confiance, regle
+    titre = ligne["actu_titre"] or ""
+    nb_mots = mots_changes(diff)
+    nb_valeurs = valeurs_modifiees(diff)
+    # C1 : un taux change -> critique, meme sans actualite
+    if nb_valeurs > 0 and niveau != "critique" and not ACTU_SANS_NOUVEAUTE.search(titre):
+        return "critique", "moyenne", f"C1 taux modifié ({nb_valeurs})"
+    # C2 : tres peu de mots de fond changes -> bruit (renvois, sigles, citations)
+    if nb_mots < SEUIL_MINEUR and nb_valeurs == 0:
+        return "bruit", "moyenne", f"C2 changement mineur ({nb_mots} mots de fond)"
+    # C3 : rescrit -> interpretation (informatif), sauf retrait
+    if str(ligne["doc_id"]).startswith("BOI-RES") and niveau == "critique" \
+            and "sont retirés" not in diff:
+        return "informatif", "moyenne", "C3 rescrit : interprétation de la règle"
+    # C4 : actualite legale, mais dans CE document seules les citations ont bouge
+    if niveau == "critique" and regle.startswith("R9"):
+        fond = indices_fond(CITATION.sub(" ", diff))
+        if fond["chiffres_modifies"] == 0 and fond["verbes_forts"] == 0:
+            return "informatif", "moyenne", "C4 loi citée mais pas de règle nouvelle dans ce document"
+    return niveau, confiance, regle
+
+
+def preannoter_v1(ligne):
     """Retourne (niveau, confiance, regle)."""
     diff = ligne["diff"] or ""
     titre = ligne["actu_titre"] or ""
