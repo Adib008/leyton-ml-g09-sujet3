@@ -1,0 +1,43 @@
+# Verifications de securite lancees a chaque push et pull request.
+name: Securite
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  secrets:
+    name: Secrets dans l'historique (gitleaks)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  code:
+    name: Code, dependances et donnees
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Installer les outils
+        run: pip install -r requirements-dev.txt
+      - name: Tests des modules de securite
+        run: python -m pytest -q tests
+      - name: Integrite des donnees (manifeste SHA-256)
+        run: python src/securite/integrite.py verifier
+      - name: Donnees personnelles et secrets dans les fichiers
+        run: python src/securite/verifier_donnees.py --strict
+      - name: Analyse du code Python (bandit)
+        run: bandit -r src -ll
+      - name: Vulnerabilites connues des dependances (pip-audit)
+        run: pip-audit -r requirements.txt
