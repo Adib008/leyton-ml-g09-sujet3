@@ -1,0 +1,25 @@
+﻿ligne_audit,doc_id,date_new,niveau_methode_b,v1,v2,regle_v2
+1,BOI-BIC-CHG-20-10-10,2012-11-12,bruit,informatif,informatif,"R7 sans actualité, pas d'indice de fond"
+2,BOI-BIC-RICI-10-10-20-10,2014-04-04,bruit,informatif,informatif,R3 mise à niveau formelle mais indices de fond
+4,BOI-BIC-RICI-10-10-10-10,2021-07-13,informatif,critique,critique,R9 changement légal + chiffres/verbes forts dans le diff
+8,BOI-BIC-CHAMP-80-20-20-10,2017-06-07,critique,bruit,bruit,C2 changement mineur (18 mots de fond)
+14,BOI-BIC-RICI-10-10-20-30,2016-12-07,informatif,critique,critique,R12 indices de fond sans signal dans l'actualité
+21,BOI-BIC-DECLA-30-70,2024-07-03,informatif,informatif,bruit,C2 changement mineur (19 mots de fond)
+26,BOI-BIC-RICI-10-10-10-10,2013-06-24,informatif,bruit,bruit,R0 actualité « sans nouveauté doctrinale »
+31,BOI-BIC-BASE-100-20,2017-02-01,critique,informatif,informatif,R3 mise à niveau formelle mais indices de fond
+32,BOI-BIC-PVMV-40-10-40,2013-12-16,informatif,bruit,bruit,"R5 mise à niveau formelle, changement long"
+34,BOI-BIC-CHG-20-30-30,2015-06-03,critique,informatif,informatif,R3 mise à niveau formelle mais indices de fond
+36,BOI-BIC-PVMV-30-10,2017-05-03,informatif,critique,critique,R9 changement légal + chiffres/verbes forts dans le diff
+37,BOI-BIC-RICI-10-10-45,2021-07-13,informatif,critique,critique,R9 changement légal + chiffres/verbes forts dans le diff
+39,BOI-BIC-CHG-20-30-30,2014-12-01,informatif,critique,critique,"R6 sans actualité, indices de fond"
+42,BOI-BIC-RICI-10-10-50,2016-06-01,informatif,critique,critique,R9 changement légal + chiffres/verbes forts dans le diff
+45,BOI-BIC-RICI-10-10-20,2016-07-06,bruit,informatif,informatif,R3 mise à niveau formelle mais indices de fond
+46,BOI-BIC-PTP-10-10-20-10,2014-09-05,bruit,critique,critique,"R6 sans actualité, indices de fond"
+47,BOI-BIC-RICI-10-60-15-10,2019-10-24,informatif,critique,critique,"R6 sans actualité, indices de fond"
+50,BOI-BIC-PVMV-40-20-10,2013-12-02,informatif,critique,critique,"R6 sans actualité, indices de fond"
+54,BOI-BIC-CHAMP-80-20-20-20,2018-07-04,informatif,informatif,bruit,C2 changement mineur (21 mots de fond)
+55,BOI-BIC-CHAMP-80-20-20-20,2022-05-04,informatif,critique,critique,R9 changement légal + chiffres/verbes forts dans le diff
+57,BOI-BIC-RICI-10-10-10,2025-08-13,bruit,critique,critique,R9 changement légal + chiffres/verbes forts dans le diff
+58,BOI-BIC-PVMV-10-20-10,2013-03-11,informatif,bruit,bruit,R8b réorganisation structurelle (texte déplacé)
+59,BOI-BIC-RICI-10-10-60,2019-02-13,critique,informatif,informatif,R3 mise à niveau formelle mais indices de fond
+60,BOI-BIC-RICI-10-110,2014-07-08,informatif,informatif,bruit,C2 changement mineur (5 mots de fond)
