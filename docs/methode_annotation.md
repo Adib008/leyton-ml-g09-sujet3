@@ -7,9 +7,13 @@ Groupe 09 – Copilote de veille réglementaire – décembre 2026
 - Les 301 changements du jeu « or » ont été **pré-annotés** avec une méthode écrite, basée sur la
   recherche, et chaque ligne a une **justification** (la règle utilisée).
 - Les **127 changements cibles** (CIR, CII, CICo, JEI) ont été **relus un par un**.
-- La pré-annotation **n'est pas une vérité** : elle doit être **vérifiée par l'équipe** sur un
-  échantillon à l'aveugle de 60 lignes. On ne l'utilise comme référence que si l'accord est bon
-  (kappa ≥ 0,61).
+- **Audit (décembre 2026)** : les 60 lignes à l'aveugle ont été annotées une deuxième fois avec la
+  grille d'impact des outils professionnels (méthode B). Accord règles / méthode B :
+  **kappa = 0,31** (passable) ; 74–78 % d'accord sur les lignes de confiance haute ou moyenne,
+  15 % sur les lignes de confiance basse. Détails : `reports/audit_double_annotation.md`.
+- Conséquence : la pré-annotation **n'est pas une vérité terrain**. Les 60 lignes de la méthode B
+  servent de référence provisoire pour l'évaluation ; les lignes de confiance basse sont à
+  ré-annoter avec la grille.
 
 ## 2. Définition des trois niveaux
 
@@ -41,7 +45,7 @@ change donc ce que le client peut invoquer en cas de contrôle.
 2. **Relecture manuelle** des 127 lignes cibles (colonne `relu = oui`). Elle a ajouté deux règles
    (R0 « sans nouveauté doctrinale », R8b « réorganisation structurelle ») et une correction ligne
    par ligne (ouverture du CIR aux entreprises au régime de taxation au tonnage → critique).
-3. **Confiance** : `haute` (147 lignes), `moyenne` (58), `basse` (96). Les lignes `basse` sont
+3. **Confiance** : `haute` (147 lignes), `moyenne` (58), `basse` (96) en v1 ; 131 / 109 / 61 en v2. Les lignes `basse` sont
    surtout des versions de 2013–2017 sans actualité liée : elles sont à relire en priorité.
 4. **Audit à l'aveugle** (`data/annotation/audit_aveugle.csv`) : 60 lignes (30 cibles,
    30 entraînement) **sans** la pré-annotation. Deux membres les annotent chacun de leur côté.
@@ -55,14 +59,20 @@ données ; elle doit donc toujours être validée contre des étiquettes humaine
 2023). RegTrack fait de même : les pré-étiquettes par règles servent d'échafaudage, les
 étiquettes de référence viennent de l'accord entre annotateurs humains.
 
-## 4. Résultat de la pré-annotation
+## 4. Résultat de la pré-annotation (règles v2, après l'audit)
 
 | Groupe | critique | informatif | bruit | Total |
 |---|---|---|---|---|
-| cible (CIR, CII, CICo, JEI) | 73 | 43 | 11 | 127 |
-| entraînement | 68 | 58 | 48 | 174 |
-| **Total** | **141** | **101** | **59** | **301** |
+| cible (CIR, CII, CICo, JEI) | 66 | 40 | 21 | 127 |
+| entraînement | 65 | 43 | 66 | 174 |
+| **Total** | **131** | **83** | **87** | **301** |
 
+Confiance : haute 131, moyenne 109, basse 61. Les corrections v2 (C1 à C4) sont décrites dans
+`reports/audit_double_annotation.md`. Elles améliorent l'accord sur les lignes qui ont servi à
+les écrire (kappa 0,43 → 0,64) mais pas sur les lignes jamais vues (0,16 → 0,15) : la suite du
+projet passe donc par un modèle appris plutôt que par de nouvelles règles.
+
+Version v1 (avant l'audit) : 141 critiques, 101 informatifs, 59 bruit.
 Comparé à l'étiquette automatique de départ (`label_auto`) : sur 179 changements « important »,
 117 deviennent critiques, 51 informatifs et 11 bruit. La pré-annotation corrige donc le défaut
 connu du niveau suggéré, qui mettait presque tout en « critique ».
@@ -74,14 +84,14 @@ connu du niveau suggéré, qui mettait presque tout en « critique ».
 - Pour une actualité légale qui touche 25 documents (ex. loi de finances 2025), certains documents
   ne changent que par effet de bord : la règle R10 les met en « informatif », ce qui reste à
   vérifier.
-- 96 lignes ont une confiance basse : c'est la priorité de relecture humaine.
+- 61 lignes ont une confiance basse (v2) : c'est la priorité de relecture.
 
 ## 6. Ce que l'équipe doit faire
 
 1. Deux membres annotent `audit_aveugle.csv` (environ 1 h chacun), sans ouvrir
    `jeu_or_preannote.csv`.
 2. Lancer `python src/annotation/mesurer_accord.py`.
-3. Si le kappa humain / pré-annotation est ≥ 0,61 : valider les 96 lignes de confiance basse
+3. Si le kappa humain / pré-annotation est ≥ 0,61 : valider les 61 lignes de confiance basse
    (colonne `niveau_valide`), puis utiliser le jeu pour entraîner le modèle critique / informatif.
    Sinon : corriger les règles avec les désaccords, puis recommencer.
 
