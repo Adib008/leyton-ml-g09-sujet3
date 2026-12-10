@@ -1,0 +1,1367 @@
+﻿change_id,groupe,label_auto,prediction,proba_important,origine_label,similarite,actu_titre,diff,source_url
+BOI-BIC-RICI-20-30-10__2017-05-10,entrainement,important,bruit,0.218,actu_doctrinale,0.6667,IR - BIC - CF - SJ - Réductions d'impôt au titre des dons en faveur des œuvres et organismes visés aux articles 200 et 238 bis du CGI ( loi n°2016-1918 du 29 décembre 2016 de finances rectificatives pour 2016) - (Entreprises - Publication urgente),"+ - les cas particuliers (sous-section 1.5, BOI-BIC-RICI-20-30-10-15) ;
++ - les conditions relatives aux versements effectués par les entreprises (sous-section 2, BOI-BIC-RICI-20-30-10-20) ;
+- - les conditions relatives aux versements effectués par les entreprises (sous-section 2, BOI-BIC-RICI-20-30-10-20)",https://bofip.impots.gouv.fr/bofip/6488-PGP.html
+BOI-BIC-DECLA-30-60-30__2013-01-18,entrainement,important,bruit,0.27,actu_doctrinale,0.8,BIC - Déclarations - Téléprocédures - nouveau mode de sécurisation des transmissions EDI,"+ Les professionnels, dits partenaires EDI, intervenant dans les échanges entre l'entreprise et la DGFiP, sont habilités par la DGFiP et transmettent les données déclaratives et de paiement de leurs clients grâce à un logiciel conforme à la norme EDI. La procédure et les partenaires EDI sont exposés au BOI-BIC-DECLA-30-60-30-20, les formalités préalables et l'organisation des transmissions sont présentées au BOI-BIC-DECLA-30-60-30-30.
+- Les professionnels, dits partenaires EDI, intervenant dans les échanges entre l'entreprise et la DGFiP sont habilités par la DGFiP et transmettent les données déclaratives et de paiement de leurs clients grâce à un logiciel conforme à la norme EDI (BOI-BIC-DECLA-30-60-30-20).",https://bofip.impots.gouv.fr/bofip/7691-PGP.html
+BOI-BIC-CHAMP-80-10-10__2015-06-03,entrainement,important,bruit,0.271,actu_doctrinale,0.4,"BIC - IS - CFE - Prorogation et aménagement de dispositifs zonés (loi n° 2014-1655 du 29 décembre 2014 de finances rectificative pour 2014, art. 47)","+ - les entreprises et les zones éligibles (sous-section 1, BOI-BIC-CHAMP-80-10-10-10) ;
++ - le caractère nouveau de l'activité et les conditions de détention du capital (sous-section 2, BOI-BIC-CHAMP-80-10-10-20) ;
++ - la portée et le calcul des allégements fiscaux (sous-section 3, BOI-BIC-CHAMP-80-10-10-30).
+- - les entreprises et les zones éligibles ( Sous-section 1, cf. BOI-BIC-CHAMP- 80-10-10-10) ;
+- - le caractère nouveau de l'activité et les conditions de détention du capital (Sous-section 2, cf. BOI-BIC-CHAMP-80-10-10-20) ;
+- - la portée et le calcul des allégements fiscaux (Sous-section 3, cf. BOI-BIC-CHAMP-80-10-10-30).",https://bofip.impots.gouv.fr/bofip/6387-PGP.html
+BOI-BIC-PVMV-40-10-10-20__2018-07-04,entrainement,important,bruit,0.296,actu_doctrinale,0.9723,"BA - Harmonisation des règles de rattachement des recettes accessoires - Réduction à trois ans de la durée d'option pour la moyenne triennale (loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018, art. 24 et 92 ; CGI, art. 75 et 75-0 B)","+ Sauf exceptions, les recettes à retenir sont déterminées en tenant compte de l'ensemble des opérations réalisées par l'exploitant. Elles comprennent pour l'essentiel celles qui proviennent de l'exercice de l'activité agricole, les subventions, primes ou indemnités, ainsi que les redevances ayant leur origine dans le droit de propriété et les recettes et produits accessoires ne présentant pas un caractère par nature agricole (il s'agit des sommes inscrites sur les lignes FR,FV, FW et GZ du tableau n° 2146-SD [CERFA n° 11151] ou de celles inscrites sur les lignes EA, EB, EC, ED, EE, EJ, EL et EN du tableau n° 2139-B-SD [CERFA n° 11146]). Il est précisé que la notion de recettes pour l'application de l'article 151 septies du CGI recouvre indifféremment des créances acquises ou des recettes encaissées. Ainsi, lorsque l'entreprise agricole est soumise aux règles de la comptabilité d'engagement, les recettes à prendre en considération s'entendent des créances acquises.
++ Les imprimés n° 2146-SD et n° 2139-B-SD sont accessibles en ligne sur le site www.impots.gouv.fr.
++ Pour l'appréciation du franchissement de la limite d'exonération prévue à l'article 151 septies du CGI, les recettes provenant de l'exercice de l'activité agricole, et notamment des ventes des produits d'exploitation (y compris celles qui proviennent de la vente de stocks provenant de récoltes levées sous le régime micro-BA), sont retenues pour leur montant total, frais compris (sur les frais à retenir, il convient de se reporter au II-A § 210 et 220 du BOI-BA-REG-10-20-10).
+- Sauf exceptions, les recettes à retenir sont déterminées en tenant compte de l'ensemble des opérations réalisées par l'exploitant. Elles comprennent pour l'essentiel celles qui proviennent de l'exercice de l'activité agricole, les subventions, primes ou indemnités, ainsi que les redevances ayant leur origine dans le droit de propriété et les recettes et produits accessoires ne présentant pas un caractère par nature agricole (il s'agit des sommes inscrites sur les lignes FR,FV, FW et GZ du tableau n° 2146 [CERFA n° 11151] ou de celles inscrites sur les lignes EA, EB, EC, ED, EE, EJ, EL et EN du tableau n° 2139-B [CERFA n° 11146]). Il est précisé que la notion de recettes pour l'application de l'article 151 septies du CGI recouvre indifféremment des créances acquises ou des recettes encaissées. Ainsi, lorsque l'entreprise agricole est soumise aux règles de la comptabilité d'engagement, les recettes à prendre en considération s'entendent des créances acquises.
+- Les imprimés n° 2146 et n° 2139-B sont accessibles en ligne sur le site www.impots.gouv.fr, à la rubrique ""Recherche de formulaires"".
+- Pour l'appréciation du franchissement de la limite d'exonération prévue à l'article 151 septies du CGI, les recettes provenant de l'exercice de l'activité agricole, et notamment des ventes des produits d'exploitation (y compris celles qui proviennent de la vente de stocks provenant de récoltes levées sous le régime du forfait), sont retenues pour leur montant total, frais compris (sur les frais à retenir, il convient de se reporter au II-A § 210 à 230 du BOI-BA-REG-10-20-10).
++ Il s'agit notamment des recettes retirées d'activités commerciales ou non commerciales accessoires rattachées au bénéfice agricole en application de l'article 75 du CGI.
+- Il s'agit notamment des recettes retirées d'activités commerciales ou non commerciales accessoires rattachées au bénéfice agricole en application de l'article 75 du CGI et de l'article 75 A du CGI.
++ - des bénéfices agricoles, à l'exception des contribuables soumis au régime micro-BA.
+- - des bénéfices agricoles, à l'exception des contribuables soumis au régime du forfait.
++ - des bénéfices agricoles soumis au régime micro-BA (BOI-BA-REG-10-10).
+- - des bénéfices agricoles soumis au régime du forfait (BOI-BA-REG-10-10).
++ - les exploitants agricoles soumis à un régime réel d'imposition qui étendent leur activité à des opérations dont les résultats entrent dans la catégorie des bénéfices industriels et commerciaux ou des bénéfices non commerciaux, lorsqu'il est tenu compte de ces résultats pour la détermination du bénéfice agricole en application des dispositions de l'article 75 du CGI (BOI-BA-CHAMP-10-40 au IV § 140 et suiv.).
+- - les exploitants agricoles soumis à un régime réel d'imposition qui étendent leur activité à des opérations dont les résultats entrent dans la catégorie des bénéfices industriels et commerciaux ou des bénéfices non commerciaux, lorsqu'il est tenu compte de ces résultats pour la détermination du bénéfice agricole en application des dispositions de l'article 75 du CGI (BOI-BA-CHAMP-10-10-20) et de l'article 75 A du CGI.",https://bofip.impots.gouv.fr/bofip/6226-PGP.html
+BOI-BIC-AMT-10__2013-01-09,entrainement,important,bruit,0.33,actu_doctrinale,0.5217,BIC - BA - Consultation publique - Suppression des effets fiscaux de la théorie du bilan (article 155 du CGI),"+ En outre, les amortissements afférents à un bien non utilisé pour les besoins de l'activité professionnelle ne sont pas pris en compte dans le résultat professionnel imposable sauf exception ""dite des 5 %"" en application des dispositions du II de l'article 155 du code général des impôts qui met fin aux effets de la théorie du bilan. Pour plus de précisions sur cette règle, il convient de se reporter au BOI-BIC-BASE-90.
++ - la notion d'amortissement et les principes généraux de déductions (chapitre 1, BOI-BIC-AMT-10-10) ;
++ - les éléments amortissables (chapitre 2, BOI-BIC-AMT-10-20) ;
++ - la base de l'amortissement (chapitre 3, BOI-BIC-AMT-10-30) ;
++ - la durée et les taux d'amortissement (chapitre 4, BOI-BIC-AMT-10-40) ;
++ - la comptabilisation des amortissements (chapitre 5, BOI-BIC-AMT-10-50).
+- - la notion d'amortissement et les principes généraux de déductions (Chapitre 1, cf. BOI-BIC-AMT-10-10) ;
+- - les éléments amortissables (Chapitre 2, cf. BOI-BIC-AMT-10-20) ;
+- - la base de l'amortissement (Chapitre 3, cf. BOI-BIC-AMT-10-30) ;
+- - la durée et les taux d'amortissement (Chapitre 4, cf. BOI-BIC-AMT-10-40);
+- - la comptabilisation des amortissements (Chapitre 5, cf. BOI-BIC-AMT-10-50).",https://bofip.impots.gouv.fr/bofip/4702-PGP.html
+BOI-BIC-PROV-60-60-10__2015-02-04,entrainement,important,bruit,0.35,actu_doctrinale,0.9298,"BIC - IS - Entreprises de presse - Prorogation jusqu'aux exercices clos au 31 décembre 2017 des dispositions relatives à la provision règlementée (loi n° 2014-1655 du 29 décembre 2014 de finances rectificative pour 2014, art. 65)","+ - les publications d'actualité politique et générale sont celles dont le contenu est constitué d'informations à caractère politique aux côtés desquelles figurent des informations à caractère plus général, traitant de sujets divers susceptibles de susciter l'intérêt d'un large public. Comme pour l'application des anciennes dispositions de l'article 39 bis du CGI, l'information politique doit s'entendre au sens large, c'est-à-dire l'information afférente à la vie publique (CE arrêt du 24 avril 1981 n° 16401).
+- - les publications d'actualité politique et générale sont celles dont le contenu est constitué d'informations à caractère politique aux côtés desquelles figurent des informations à caractère plus général, traitant de sujets divers susceptibles de susciter l'intérêt d'un large public. Comme pour l'application des anciennes dispositions de l'article 39 bis du CGI, l'information politique doit s'entendre au sens large, c'est-à-dire l'information afférente à la vie publique (CE arrêt du 24 avril 1981, n° 16401).
++ A titre pratique, les publications qui disposent du certificat d'inscription délivré par la CPPAP ou l'une de ses sous-commissions (conformément à l'article D. 19-3 du code des postes et communications électroniques) sont réputées remplir les conditions d'éligibilité à cette déduction ou provision spéciale.
+- A titre pratique, les publications qui disposent du certificat d'inscription délivré par la CPPAP ou l'une de ses sous-commissions (conformément à l'article D.19-3 du code des postes et communications électroniques) sont réputées remplir les conditions d'éligibilité à cette déduction ou provision spéciale.
++ À cet égard, il ressort notamment des débats parlementaires que ce texte doit être interprété comme visant les publications consacrées pour une large part à l'information politique et présentant en même temps un caractère pornographique, pervers ou de violence. Or, il est apparu que, compte tenu de cette définition, aucune publication n'entrait dans cette définition. C'est la raison pour laquelle aucun arrêté n'a été pris (RM Poudonson, n° 21892, JO Sénat du 1er juin 1977, p. 1095).
+- À cet égard, il ressort notamment des débats parlementaires que ce texte doit être interprété comme visant les publications consacrées pour une large part à l'information politique et présentant en même temps un caractère pornographique, pervers ou de violence. Or, il est apparu que, compte tenu de cette définition, aucune publication n'entrait dans cette définition. C'est la raison pour laquelle aucun arrêté n'a été pris (RM Poudonson, n° 21892, JO débats Sénat du 1er juin 1977, p. 1095).
++ S'agissant des limitations concernant le montant des sommes déductibles à ce titre, il convient de se reporter au I § 1 du BOI-BIC-PROV-60-60-20.
+- S'agissant des limitations concernant le montant des sommes déductibles à ce titre, il convient de se reporter au I du BOI-BIC-PROV-60-60-20.",https://bofip.impots.gouv.fr/bofip/4576-PGP.html
+BOI-BIC-BASE-80-20__2015-09-02,entrainement,important,bruit,0.362,actu_doctrinale,0.8968,"CF - Procédure de régularisation en cas de rectification portant sur des transferts de bénéfices à l'étranger ou de remise en cause de la déductibilité d'une charge (LPF, art. 62 A)","+ Enfin, la Haute Assemblée s'est prononcée sur le cas d'une société qui fabriquait en France des électrophones automatiques sous une marque commerciale dont le propriétaire résidait en Suisse. Ce dernier n'était lié par aucun contrat à la société fabricante et il pouvait à tout moment lui interdire l'usage de la marque. Il était, en outre, le principal acheteur étranger des produits fabriqués et il intervenait dans la gestion et dans la commercialisation en France des appareils vendus à d'autres clients, conjointement avec son fils qui possédait 69 % des parts de la société fabricante et assumait les fonctions de directeur commercial. Il a été jugé qu'il résultait de ces circonstances que la société se trouvait sous la dépendance de l'exploitant suisse, propriétaire de la marque. Comme, d'autre part, la société consentait à celui-ci des prix inférieurs à ceux qu'elle pratiquait à l'égard des autres clients sans établir que les conditions de vente étaient justifiées par son intérêt commercial, le Conseil d'État a décidé que les sommes correspondant à ces diminutions de prix constituaient des bénéfices transférés à l'étranger (CE, arrêt du 2 juin 1976, n° 94758).
+- Enfin, la Haute Assemblée s'est prononcée sur le cas d'une société qui fabriquait en France des électrophones automatiques sous une marque commerciale dont le propriétaire résidait en Suisse. Ce dernier n'était lié par aucun contrat à la société fabricante et il pouvait à tout moment lui interdire l'usage de la marque. Il était, en outre, le principal acheteur étranger des produits fabriqués et il intervenait dans la gestion et dans la commercialisation en France des appareils vendus à d'autres clients, conjointement avec son fils qui possédait 69 % des parts de la société fabricante et assumait les fonctions de directeur commercial. Il a été jugé qu'il résultait de ces circonstances que la société se trouvait sous la dépendance de l'exploitant suisse, propriétaire de la marque. Comme, d'autre part, la société consentait à celui-ci des prix inférieurs à ceux qu'elle pratiquait à l'égard des autres clients sans établir que les conditions de vente étaient justifiées par son intérêt commercial, le Conseil d'État a décidé que les sommes correspondant à ces diminutions de prix constituaient des bénéfices transférés à l'étranger (CE, arrêt du 2 juin 1976, n° 94758, RJ, n° II, p. 67).
++ En ce qui concerne les recherches à entreprendre pour parvenir aux constatations de fait sur lesquelles le service devra fonder son estimation (BOI-BIC-CHG-80-10).
+- En ce qui concerne les recherches à entreprendre pour parvenir aux constatations de fait sur lesquelles le service devra fonder son estimation, BOI-BIC-CHG-80-10.
++ Pour opérer les redressements prévus par l'article 57 du CGI, l'administration doit démontrer non seulement que l'entreprise française est placée sous la dépendance d'une entreprise étrangère ou en possède le contrôle, mais encore que les opérations faisant l'objet de redressement sont constitutives d'un transfert indirect de bénéfices à l'étranger ne relevant pas de la gestion normale de l'entreprise.
+- Pour opérer les redressements prévus par l'article 57 du CGI , l'administration doit démontrer non seulement que l'entreprise française est placée sous la dépendance d'une entreprise étrangère ou en possède le contrôle, mais encore que les opérations faisant l'objet de redressement sont constitutives d'un transfert indirect de bénéfices à l'étranger ne relevant pas de la gestion normale de l'entreprise.
++ Pour apprécier l'existence d'un tel transfert, il faut de préférence se référer aux prix auxquels le vendeur vend généralement les mêmes produits à des sociétés indépendantes dans des conditions de marché similaires. En l'absence de telles informations, il y a lieu de recourir à une évaluation tirée de comparaisons avec les résultats des entreprises indépendantes exerçant la même activité ou les mêmes fonctions (cf. II-C-1 § 390).
+- Pour apprécier l'existence d'un tel transfert, il faut de préférence se référer aux prix auxquels le vendeur vend généralement les mêmes produits à des sociétés indépendantes dans des conditions de marché similaires. En l'absence de telles informations, il y a lieu de recourir à une évaluation tirée de comparaisons avec les résultats des entreprises indépendantes exerçant la même activité ou les mêmes fonctions (voir II-C-1 § 390).
++ En ce qui concerne une société française, filiale d'une société étrangère, qui, agissant en qualité de commissionnaire exclusif de cette dernière, lui a facturé, à l'occasion de l'exportation de marchandises, des commissions calculées sur une base insuffisante et selon un taux inférieur aux usages de la profession, il a été jugé qu'en raison des liens de dépendance mutuelle existant entre les deux entreprises, une telle pratique avait eu pour effet de transférer indirectement hors de France des bénéfices que l'Administration a pu, à bon droit, réintégrer dans les résultats imposables de la société française, par application de l'article 57 du CGI, alors même qu'ils auraient été taxés à l'étranger (CE, arrêt du 5 février 1975, n° 90788 et 91255 ; voir aussi CE, arrêt du 2 juin 1976 n° 94758 ).
+- En ce qui concerne une société française, filiale d'une société étrangère, qui, agissant en qualité de commissionnaire exclusif de cette dernière, lui a facturé, à l'occasion de l'exportation de marchandises, des commissions calculées sur une base insuffisante et selon un taux inférieur aux usages de la profession, il a été jugé qu'en raison des liens de dépendance mutuelle existant entre les deux entreprises, une telle pratique avait eu pour effet de transférer indirectement hors de France des bénéfices que l'Administration a pu, à bon droit, réintégrer dans les résultats imposables de la société française, par application de l'article 57 du CGI, alors même qu'ils auraient été taxés à l'étranger (CE, arrêt du 5 février 1975, n° 90788 et 91255, RJ, n° II p. 16 ; voir aussi CE, a
+[...]",https://bofip.impots.gouv.fr/bofip/5533-PGP.html
+BOI-BIC-PTP-10-20-10-10__2013-01-04,entrainement,important,bruit,0.378,actu_doctrinale,0.8043,BIC - IS - Suppression de la déductibilité des provisions pour investissement constituées dans le cadre de la participation des salariés (article 237 bis A du CGI),"+ Conformément au I de l'article 237 bis A du CGI, les sommes portées à la réserve spéciale de participation au cours d'un exercice sont déductibles pour l'assiette de l'impôt sur les sociétés ou de l'impôt sur le revenu exigible au titre de l'exercice au cours duquel elles sont réparties entre les salariés.
+- Conformément à l'article 237 bis A-I du CGI, les sommes portées à la réserve spéciale de participation au cours d'un exercice sont déductibles pour l'assiette de l'impôt sur les sociétés ou de l'impôt sur le revenu exigible au titre de l'exercice au cours duquel elles sont réparties entre les salariés.
++ Nonobstant leur mode de calcul basé sur les bénéfices de l'entreprise, les sommes portées à la réserve spéciale ne constituent pas une distribution de bénéfices et sont déductibles des bénéfices pour l'assiette de l'impôt au titre de l'exercice au cours duquel elles sont réparties entre les salariés (CGI, art. 237 bis A, I).
+- Nonobstant leur mode de calcul basé sur les bénéfices de l'entreprise, les sommes portées à la réserve spéciale ne constituent pas une distribution de bénéfices et sont déductibles des bénéfices pour l'assiette de l'impôt au titre de l'exercice au cours duquel elles sont réparties entre les salariés (CGI, art. 237 bis A-I).
++ Cette déduction porte sur l'ensemble de la réserve spéciale de participation, quelle que soit la période d'indisponibilité des droits attribués aux salariés (BOI-BIC-PTP-10-10-10).
+- Cette déduction porte sur l'ensemble de la réserve spéciale de participation, quelle que soit la période d'indisponibilité des droits attribués aux salariés (cf. BOI-BIC-PTP-10-10-10).
++ Il faut remarquer que ce reliquat se distingue d'un autre reliquat de calcul susceptible d'apparaître lorsque la réserve spéciale de participation est employée à des achats d'actions ou d'obligations (uniquement pour les accords conclus avant le 1er janvier 2007 (BOI-BIC-PTP-10-10-10) mais qui devront être mis en conformité avec l'article L.3323-2 du code du travail au plus tard le 1er janvier 2013) et que les sommes attribuées à chaque salarié ne sont pas un multiple entier de la valeur des titres.
+- Il faut remarquer que ce reliquat se distingue d'un autre reliquat de calcul susceptible d'apparaître lorsque la réserve spéciale de participation est employée à des achats d'actions ou d'obligations (uniquement pour les accords conclus avant le 1er janvier 2007 (cf. BOI-BIC-PTP-10-10-10) mais qui devront être mis en conformité avec l'article L.3323-2 du code du travail au plus tard le 1er janvier 2013) et que les sommes attribuées à chaque salarié ne sont pas un multiple entier de la valeur des titres.
++ En particulier, lorsque cette attribution a lieu sous la forme d'attribution d'actions gratuites (uniquement pour les accords conclus avant le 1er janvier 2007 (BOI-BIC-PTP-10-10-10) mais qui devront être mis en conformité avec l'article L.3323-2 du code du travail au plus tard le 1er janvier 2013), le montant de la participation demeure déductible dans les conditions rappelées ci-dessus. Dans ce cas comme dans les autres le montant de la participation est débité à un compte de charges par le crédit du compte de la réserve spéciale. Lors de la répartition des titres, le compte de cette réserve est débité du prix de cession des titres fixé en divisant par le nombre de titres existants le montant de l'actif net calculé d'après le bilan le plus récent ou à défaut, à dire d'experts désignés en justice à la demande du président du conseil d'administration ou du directoire, selon le cas. Le prix de cession doit être ainsi déterminé à chaque exercice sous le contrôle du commissaire aux comptes. Lorsque les titres sont cotés, ils sont évalués sur la base de la moyenne de leur cours de bourse pendant les vingt jours de cotation précédant la date de leur attribution. La moyenne est obtenue par référence au premier cours coté (code du travail, art. D.3324-18).
+- En particulier, lorsque cette attribution a lieu sous la forme d'attribution d'actions gratuites (uniquement pour les accords conclus avant le 1er janvier 2007 (cf. BOI-BIC-PTP-10-10-10) mais qui devront être mis en conformité avec l'article L.3323-2 du code du travail au plus tard le 1er janvier 2013), le montant de la participation demeure déductible dans les conditions rappelées ci-dessus. Dans ce cas comme dans les autres le montant de la participation est débité à un compte de charges par le crédit du compte de la réserve spéciale. Lors de la répartition des titres, le compte de cette réserve est débité du prix de cession des titres fixé en divisant par le nombre de titres existants le montant de l'actif net calculé d'après le bilan le plus récent ou à défaut, à dire d'experts désignés en justice à la demande du président du conseil d'administration ou du directoire, selon le cas. Le prix de cession doit être ainsi déterminé à chaque exercice sous le contrôle du commissaire aux comptes. Lorsque les titres sont cotés, ils sont évalués sur la base de la moyenne de leur cours de bourse pendant les vingt jours de cotation précédant la date de leur attribution. La moyenne est obtenue par référence au premier cours coté (code du travail, art. D.3324-18).
++ Les sommes portées à la réserve spéciale de participation sont exonérées de la taxe sur les salaires dans les mêmes conditions que pour les cotisations sociales (CGI, art. 231, 1).
++ Les sommes attribuées dans le cadre de la participation sont exonérées de la taxe d'apprentissage et des participations des employeurs au développement de la formation professionnelle continue et à l'effort de construction, dans les mêmes conditions que les cotisations sociales (CGI art. 225, 235 ter D , 235 ter KA).
+- Les sommes portées à la réserve spéciale de participation sont exonérées de la taxe sur les salaires dans les mêmes conditions que pour les cotisations sociales (CGI, art. 231-1).
+- Les sommes attribuées dans le cadre de la participation sont exonérées de la taxe d'apprentissage et de
+[...]",https://bofip.impots.gouv.fr/bofip/4733-PGP.html
+BOI-BIC-CHAMP-60-50__2019-09-02,entrainement,important,bruit,0.38,actu_doctrinale,0.8415,"RPPM - Création d'un régime fiscal spécifique applicable aux cessions d'actifs numériques réalisées à titre occasionnel, directement ou indirectement, par les particuliers (loi n° 2018-1317 du 28 décembre 2018 de finances 2019, art. 41)","+ Toutefois, le Conseil d’État a jugé que le fait pour l'administrateur-délégué d'une société anonyme d'avoir, pendant trois années consécutives, avalisé des prêts consentis par une banque à la société et d'avoir perçu, à cette occasion. des commissions de garantie ne pouvait, dans les circonstances de l'affaire, être regardé comme constituant l'exercice d'une profession distincte susceptible d'entraîner l'imposition de l'intéressé au titre des bénéfices industriels et commerciaux.
+- Toutefois, le Conseil d'Etat a jugé que le fait pour l'administrateur-délégué d'une société anonyme d'avoir, pendant trois années consécutives, avalisé des prêts consentis par une banque à la société et d'avoir perçu, à cette occasion. des commissions de garantie ne pouvait, dans les circonstances de l'affaire, être regardé comme constituant l'exercice d'une profession distincte susceptible d'entraîner l'imposition de l'intéressé au titre des bénéfices industriels et commerciaux.
++ Le Conseil d'Etat en a jugé ainsi dans le cas d'un contribuable exerçant exclusivement la profession d'exploitant d'une école de conduite automobile, qui dirige, coordonne et contrôle les leçons données par le personnel qu'il emploie. L'intéressé dispensait, en outre, une partie de l'enseignement sans tirer des véhicules mis à la disposition des élèves d'autres profits que ceux résultant de l'enseignement proprement dit. Il prenait ainsi une part prépondérante à l'enseignement et ne pouvait dès lors être regardé comme exerçant une activité commerciale au sens de l'article 34 du CGI (CE, arrêt du 24 janvier 1966, n° 64861).
++ Cette décision qui range implicitement les profits de l'espèce dans la catégorie des bénéfices non commerciaux a confirmé la jurisprudence résultant des arrêts rendus en matière de taxes sur le chiffre d'affaires :CE, arrêt du 28 juin 1965, n° 59583 et CE, arrêt du 13 juillet 1965, n° 60609).
++ De même a été considéré comme exerçant une activité non commerciale. le propriétaire d'une école de conduite automobile qui se rend chaque jour dans cet établissement pour y enseigner le code de la route, donne aussi des leçons de conduite automobile et assiste aux séances des examens pour l'obtention du permis de conduire que passent ses élèves. La nature de cette activité ne se trouve pas modifiée par le fait que l'intéressé emploie deux moniteurs et une secrétaire et qu'il se consacre davantage à une autre activité professionnelle ; dès lors, les bénéfices réalisés par ce contribuable ne sauraient être regardés comme provenant de la seule mise en œuvre du matériel utilisé et du personnel employé (CE, arrêt du 29 mai 1968, n° 66528 , rendu en matière de taxes sur le chiffre d'affaires).
++ Le Conseil d'Etat considère également que la mise en location-gérance de sa clientèle par un contribuable exerçant une profession libérale n’a pas un caractère commercial mais s’analyse comme une poursuite de l’activité non commerciale sous une autre forme (CE, arrêts du 3 décembre 1990, n° 42927 et 42928). La location gérance d'une activité d'auto-école relève donc de la catégorie des bénéfices non commerciaux.
+- Le Conseil d'Etat en a jugé ainsi dans le cas d'un contribuable exerçant exclusivement la profession d'exploitant d'une école de conduite automobile, qui dirige, coordonne et contrôle les leçons données par le personnel qu'il emploie. L'intéressé dispensait, en outre, une partie de l'enseignement sans tirer des véhicules mis à la disposition des élèves d'autres profits que ceux résultant de l'enseignement proprement dit. Il prenait ainsi une part prépondérante à l'enseignement et ne pouvait dès lors être regardé comme exerçant une activité commerciale au sens de l'article 34 du CGI (CE, arrêt du 24 janvier 1966 n° 64861. RO, p. 35).
+- Cette décision qui range implicitement les profits de l'espèce dans la catégorie des bénéfices non commerciaux a confirmé la jurisprudence résultant des arrêts rendus en matière de taxes sur le chiffre d'affaires :CE, arrêts du 28 juin 1965 n° 59583 et du 13 juillet 1965 n° 60609).
+- De même a été considéré comme exerçant une activité non commerciale. le propriétaire d'une école de conduite automobile qui se rend chaque jour dans cet établissement pour y enseigner le code de la route, donne aussi des leçons de conduite automobile et assiste aux séances des examens pour l'obtention du permis de conduire que passent ses élèves. La nature de cette activité ne se trouve pas modifiée par le fait que l'intéressé emploie deux moniteurs et une secrétaire et qu'il se consacre davantage à une autre activité professionnelle ; dès lors, les bénéfices réalisés par ce contribuable ne sauraient être regardés comme provenant de la seule mise en œuvre du matériel utilisé et du personnel employé (CE, arrêt du 29 mai 1968 n° 66528 , rendu en matière de taxes sur le chiffre d'affaires).
++ - d'un contribuable qui exploite une école de conduite automobile comportant des bureaux dans plusieurs villes situées dans deux départements limitrophes. Au cas particulier le Conseil d'État a estimé que, compte tenu de l'importance du parc automobile utilisé par l'intéressé, du nombre et de la dispersion géographique de ses établissements, au fonctionnement de chacun desquels il ne pouvait prendre une part effective. l'exploitant d'auto-école ne pouvait être regardé comme se livrant à une activité d'enseignement, bien qu'il ait assisté aux séances de l'examen pour l'obtention du permis de conduire passé par les élèves de son établissement (CE, arrêt du 11 décembre 1970, n° 76226).
+- - d'un contribuable qui exploite une école de conduite automobile comportant des bureaux dans plusieurs villes situées dans deux départements limitrophes. Au cas particulier le Conseil d'État a estimé que, compte tenu de l'importance du parc automobile utilisé par l'intéressé, du nombre et de la dispersion géographique de ses établissements, au fonctionnement de chacun desquels il ne pouvait prendre une part effective. l'exploitant d'auto-école ne 
+[...]",https://bofip.impots.gouv.fr/bofip/4755-PGP.html
+BOI-BIC-CHAMP-80-10-90-20__2019-05-22,entrainement,important,bruit,0.383,actu_doctrinale,0.9726,"BIC - IF - Entreprises créées en bassins urbains à dynamiser - Elargissement du zonage par le classement de neuf communes supplémentaires (loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019, art. 21)","+ Les entreprises qui sont créées entre le 1er janvier 2018, ou le 1er janvier 2019 pour celles situées dans les communes mentionnées au III-A § 175 du BOI-BIC-CHAMP-80-10-90-10, et le 31 décembre 2020 dans les bassins urbains à dynamiser (BUD), sont éligibles à l’exonération d'impôt sur le revenu (IR) ou d'impôt sur les sociétés (IS) prévue à l’article 44 sexdecies du code général des impôts (CGI). Néanmoins, seules les entreprises réellement nouvelles et remplissant les conditions de la clause d’emploi ou d’embauche peuvent en bénéficier.
+- Les entreprises qui sont créées entre le 1er janvier 2018 et le 31 décembre 2020 dans les bassins urbains à dynamiser (BUD) sont éligibles à l’exonération d'impôt sur le revenu (IR) ou d'impôt sur les sociétés (IS) prévue à l’article 44 sexdecies du code général des impôts (CGI). Néanmoins, seules les entreprises réellement nouvelles et remplissant les conditions de la clause d’emploi ou d’embauche peuvent en bénéficier.
++ Si un salarié remplit toutes les conditions pour être considéré comme résidant dans le BUD (II-C § 230 à 250), il est pris en compte de manière définitive dans le calcul de la proportion minimale de résidents.
+- Si un salarié remplit toutes les conditions pour être considéré comme résidant dans le BUD (cf. II-C § 230 à 250), il est pris en compte de manière définitive dans le calcul de la proportion minimale de résidents.",https://bofip.impots.gouv.fr/bofip/11300-PGP.html
+BOI-BIC-CHAMP-80-10-90-20__2021-07-07,entrainement,important,bruit,0.398,actu_doctrinale,0.9726,"BIC - IF - Prorogation des exonérations fiscales applicables dans les bassins urbains à dynamiser (BUD) (loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, art. 223)","+ Les entreprises qui sont créées entre le 1er janvier 2018, ou le 1er janvier 2019 pour celles situées dans les communes mentionnées au III-A § 175 du BOI-BIC-CHAMP-80-10-90-10, et le 31 décembre 2022 dans les bassins urbains à dynamiser (BUD), sont éligibles à l’exonération d'impôt sur le revenu (IR) ou d'impôt sur les sociétés (IS) prévue à l’article 44 sexdecies du code général des impôts (CGI). Néanmoins, seules les entreprises réellement nouvelles et remplissant les conditions de la clause d’emploi ou d’embauche peuvent en bénéficier.
+- Les entreprises qui sont créées entre le 1er janvier 2018, ou le 1er janvier 2019 pour celles situées dans les communes mentionnées au III-A § 175 du BOI-BIC-CHAMP-80-10-90-10, et le 31 décembre 2020 dans les bassins urbains à dynamiser (BUD), sont éligibles à l’exonération d'impôt sur le revenu (IR) ou d'impôt sur les sociétés (IS) prévue à l’article 44 sexdecies du code général des impôts (CGI). Néanmoins, seules les entreprises réellement nouvelles et remplissant les conditions de la clause d’emploi ou d’embauche peuvent en bénéficier.
++ Ne constitue pas une reprise d'activité préexistante la création d'une entreprise à l'issue d'un contrat conclu avec une structure d'accueil et d'accompagnement dite « couveuse d'entreprises » qui a pour objet d'apporter une aide aux créateurs d'entreprises (RM Sapin n° 11234, JO AN du 23 février 2010, p. 2017).
+- Ne constitue pas une reprise d'activité préexistante la création d'une entreprise à l'issue d'un contrat conclu avec une structure d'accueil et d'accompagnement dite ""couveuse d'entreprises"" qui a pour objet d'apporter une aide aux créateurs d'entreprises (RM Sapin n° 11234, JO AN du 23 février 2010, p. 2017).",https://bofip.impots.gouv.fr/bofip/11300-PGP.html
+BOI-BIC-PVMV-40-20-20-20__2017-04-05,entrainement,important,bruit,0.399,actu_doctrinale,0.9161,"BIC - Imposition des revenus tirés de l'activité de location meublée exercée de manière occasionnelle (loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016, art. 114) - Exonération des produits de la location ou de la sous-location d'une partie de la résidence du bailleur consentie à un prix raisonnable - Actualisation pour 2017 du seuil de tolérance administrative (CGI, art. 35 bis, I)","+ Seule la cession de l’entreprise individuelle ou de l’intégralité des droits ou parts détenus par un associé d’une société de personnes soumise à l’impôt sur le revenu dans laquelle il exerce son activité professionnelle peuvent bénéficier de l’exonération prévue à l’article 151 septies A du CGI. La cession d’une activité qui fait l’objet d’un contrat de location-gérance, ou d’un contrat comparable, bien que n’étant pas une activité exercée à titre professionnel, peut toutefois bénéficier de la présente exonération mais sous des conditions spécifiques.
+- Seule la cession de l’entreprise individuelle ou de l’intégralité des droits ou parts détenus par un associé d’une société de personnes soumise à l’impôt sur le revenu dans laquelle il exerce son activité professionnelle peuvent bénéficier de l’exonération prévue à l’article 151 septies A du CGI . La cession d’une activité qui fait l’objet d’un contrat de location-gérance, ou d’un contrat comparable, bien que n’étant pas une activité exercée à titre professionnel, peut toutefois bénéficier de la présente exonération mais sous des conditions spécifiques.
++ Le contribuable doit participer en personne, pour son propre compte ou celui de la société dans laquelle il exerce son activité, à l’accomplissement des actes nécessaires à l’activité (cf. II-C § 230 et suivants).
+- Le contribuable doit participer en personne, pour son propre compte ou celui de la société dans laquelle il exerce son activité, à l’accomplissement des actes nécessaires à l’activité (cf.au II-C § 230 et suivants).
++ Ne peuvent donc pas bénéficier des dispositions prévues à l’article 151 septies A du CGI, notamment, les loueurs en meublé n’ayant pas la qualité de loueur professionnel au sens du IV de l’article 155 du CGI (1) les loueurs d’immeubles industriels et commerciaux munis de leurs équipements, les particuliers qui se livrent par l’intermédiaire de sociétés de gestion, à la location de wagons, containers, etc., les loueurs de fonds de commerce (2) ainsi que les bailleurs à ferme.
++ (1) Selon ces dispositions l'activité de location meublée est exercée à titre professionnel lorsque trois conditions sont cumulativement remplies : un membre du foyer fiscal au moins est inscrit au registre du commerce et des sociétés en qualité de loueur professionnel ; les recettes annuelles retirées de cette activité par l'ensemble des membres du foyer fiscal excèdent 23 000 € ; ces recettes excèdent les revenus du foyer fiscal soumis à l'impôt sur le revenu dans les catégories des traitements et salaires au sens de l'article 79 du CGI, des bénéfices industriels et commerciaux autres que ceux tirés de l'activité de location meublée, des bénéfices agricoles, des bénéfices non commerciaux et des revenus des gérants et associés mentionnés à l'article 62 du CGI.
+- Ne peuvent donc pas bénéficier des dispositions prévues à l’article 151 septies A du CGI, notamment, les loueurs en meublé n’ayant pas la qualité de loueur professionnel au sens du VII de l’article 151 septies du CGI (1) les loueurs d’immeubles industriels et commerciaux munis de leurs équipements, les particuliers qui se livrent par l’intermédiaire de sociétés de gestion, à la location de wagons, containers, etc., les loueurs de fonds de commerce (2) ainsi que les bailleurs à ferme.
+- (1) Selon ces dispositions les loueurs professionnels s’entendent des personnes inscrites en cette qualité au registre du commerce et des sociétés et qui réalisent plus de 23 000 € de recettes annuelles ou retirent de cette activité au moins 50 % de leur revenu.
++ Conformément à une jurisprudence constante du Conseil d'État, les co-indivisaires d’une exploitation acquièrent, du fait même de cette qualité, celle de co-exploitant au regard de la loi fiscale (CE, arrêt du 9 juin 1978 n° 04834).
+- Conformément à une jurisprudence constante du Conseil d'État, les co-indivisaires d’une exploitation acquièrent, du fait même de cette qualité, celle de co-exploitant au regard de la loi fiscale (CE, arrêt du 9 juin 1978, req. n° 04834).
++ Exemple : M. Z, gérant d’une société en nom collectif (SNC), part à la retraite le 31 janvier N et cesse ses fonctions de dirigeant le même jour.
+- Exemple :
+- M. Z, gérant d’une société en nom collectif (SNC), part à la retraite le 31 janvier N et cesse ses fonctions de dirigeant le même jour.
++ De manière générale, il est renvoyé aux développements précédents (cf. I-A § 20)
+- De manière générale, il est renvoyé aux développements précédents (cf.I-A § 20)
++ Jusqu'à l'impôt dû au titre de l'année 2008, seules les cessions d'entreprise individuelle par un exploitant ou de droits ou parts présentant un caractère professionnel au sens du I de l'article 151 nonies du CGI par un associé sont éligibles à la présente exonération.
++ Néanmoins, il était déjà admis que les cessions d'activité réalisées par les sociétés ayant un associé unique soient éligibles à la présente exonération. Cette tolérance bénéficiait aux sociétés et exploitations agricoles à responsabilité limitée ayant un associé unique personne physique. Elle était subordonnée au respect des conditions suivantes :
+- Jusqu'à l'impôt dû au titre de l'année 2008, seules les cessions d'entreprise individuelle par un exploitant ou de droits ou parts présentant un caractère professionnel au sens du I de l'article 151 nonies du CGI par un associé sont éligibles à la présente exonération. Il est néanmoins admis que les cessions d'activité réalisées par les sociétés ayant un associé unique soient éligibles à la présente exonération. Cette tolérance bénéficie aux sociétés et exploitations agricoles à responsabilité limitée ayant un associé unique personne physique. Elle est subordonnée au respect des conditions suivantes :
++ A compter de l'impôt dû au titre de l'année 2008, sont également éligibles à l'exonération d'impôt sur le revenu prévue à l’article 151 septies A du CGI, dans certaines conditions précisées ci-après, les plus-values constatées lors de cessions d'activité p
+[...]",https://bofip.impots.gouv.fr/bofip/6628-PGP.html
+BOI-BIC-PVMV-20__2015-08-05,entrainement,important,bruit,0.403,actu_doctrinale,0.48,"IR - RFPI - BNC - BIC - Nouvelles modalités d'imposition des cessions à titre onéreux portant sur un usufruit temporaire (loi n° 2012-1510 du 29 décembre 2012 de finances rectificative pour 2012, art. 15)","+ Ce régime est défini de l'article 39 duodecies du code général des impôts (CGI) à l'article 39 quindecies du CGI et de l'article 151 septies du CGI à l'article 151 nonies du CGI.
++ Toutefois, conformément aux dispositions du 5 de l'article 13 du CGI, les cessions d'un usufruit temporaire intervenues depuis le 14 novembre 2012, s'il s'agit de la première cession à titre onéreux de l'usufruit concerné, ne relèvent pas du régime d'imposition des plus-values mais de la catégorie de revenus à laquelle se rattache, au jour de la cession, le bénéfice ou revenu procuré ou susceptible d'être procuré par le bien ou le droit sur lequel porte l'usufruit temporaire cédé. Pour plus de précisions sur les modalités d'imposition du produit résultant de la cession d'un usufruit temporaire, il convient de se reporter au BOI-IR-BASE-10-10-30.
+- Ce régime est défini par les articles 39 duodecies à 39 quindecies et 151 septies à 151 nonies du CGI.
++ Lorsqu'elles sont réalisées par des entreprises dont le chiffre d'affaires excède les limites prévues à l'article 151 septies du CGI, les plus-values ou moins-values relèvent du régime prévu de l'article 39 duodecies du CGI à l'article 39 quindecies du CGI qui repose sur une distinction fondamentale entre :
+- Lorsqu'elles sont réalisées par des entreprises dont le chiffre d'affaires excède les limites prévues à l'article 151 septies du CGI, les plus-values ou moins-values relèvent du régime prévu aux articles 39 duodecies à 39 quindecies du CGI qui repose sur une distinction fondamentale entre :
++ - la définition des plus-values et moins-values à court terme (chapitre 1, BOI-BIC-PVMV-20-10) ;
++ - la définition des plus-values et moins-values à long terme (chapitre 2, BOI-BIC-PVMV-20-20) ;
++ - le régime fiscal des plus-values et moins-values nettes à court terme (chapitre 3, BOI-BIC-PVMV-20-30) ;
++ - le régime fiscal des plus-values et moins-values nettes à long terme (chapitre 4, BOI-BIC-PVMV-20-40).
+- - la définition des plus-values et moins-values à court terme (chapitre 1, cf. BOI-BIC-PVMV-20-10) ;
+- - la définition des plus-values et moins-values à long terme (chapitre 2, cf. BOI-BIC-PVMV-20-20) ;
+- - le régime fiscal des plus-values et moins-values nettes à court terme(chapitre 3, cf. BOI-BIC-PVMV-20-30) ;
+- - le régime fiscal des plus-values et moins-values nettes à long terme (chapitre 4, cf. BOI-BIC-PVMV-20-40).",https://bofip.impots.gouv.fr/bofip/4958-PGP.html
+BOI-BIC-PVMV-40-20-20-40__2022-05-11,entrainement,important,bruit,0.413,actu_doctrinale,0.6383,"BNC - BIC - Aménagements des dispositifs d'exonération des plus-values de cession d'entreprises (loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022, art. 19, I-1° et 2° et III)","+ A. L’exonération porte sur toutes les plus-values réalisées à l’occasion de la cession à l’exception des plus-values portant sur des actifs immobiliers
++ Lorsque les conditions définies au BOI-BIC-PVMV-40-20-20 sont réunies, les plus-values, à court ou à long terme, résultant de la cession des éléments de l’actif immobilisé sont exonérées pour leur totalité d’impôt sur le revenu à l’exception des plus-values portant sur des éléments immobiliers (I-B § 30). Cette exonération est réservée aux plus-values professionnelles (BIC, BNC, BA) imposables à l’impôt sur le revenu.
+- A. L’exonération porte sur toutes les plus-values réalisées à l’occasion de la cession à l’exception des plus-values immobilières
+- Lorsque les conditions définies au BOI-BIC-PVMV-40-10 sont réunies, les plus-values, à court ou à long terme, résultant de la cession des éléments de l’actif immobilisé sont exonérées pour leur totalité d’impôt sur le revenu à l’exception des plus-values portant sur des éléments immobiliers (cf. infra n° 30). Cette exonération est réservée aux plus-values professionnelles (BIC, BNC, BA) imposables à l’impôt sur le revenu.
++ Dans le cas visé au II-B § 300 du BOI-BIC-PVMV-40-20-20-10, l’exonération porte sur la plus-value nette résultant de la compensation de la plus-value de cession réalisée par la société unipersonnelle et de la moins-value éventuelle d’annulation des titres résultant de la dissolution de la société.
+- Dans le cas visé au n° 240 du BOI-BIC-PVMV-40-20-20-20, l’exonération porte sur la plus-value nette résultant de la compensation de la plus-value de cession réalisée par la société unipersonnelle et de la moins-value éventuelle d’annulation des titres résultant de la dissolution de la société.
++ La cessation d’activité entraîne les conséquences fiscales mentionnées à l'article 201 du CGI et à l'article 202 du CGI et, donc, l’imposition immédiate du résultat et des plus-values à la date de la cessation d’activité. En effet, du fait de la cessation, les actifs ou les parts de la société dans laquelle l’associé exerce son activité professionnelle sont transférés dans le patrimoine privé. Ce transfert constitue un fait générateur de plus-value.
++ Il est toutefois admis, pour ce qui concerne exclusivement la liquidation des plus-values sur les actifs ou sur les parts présentant un caractère professionnel, et pour la seule application de l'exonération prévue par l'article 151 septies A du CGI, de ne pas tirer de conséquences de la cessation d’activité et de repousser la constatation des plus-values professionnelles à la date de la cession. Cette tolérance n’a pas d’incidence sur l’obligation de déposer une déclaration dans les conditions prévues à l'article 201 du CGI et à l'article 202 du CGI. Ainsi, au total, les plus-values de cessation et de cession, notamment celles acquises entre la cessation et la cession, sont susceptibles de bénéficier de la présente exonération.
+- La cessation d’activité entraîne les conséquences fiscales mentionnées aux articles 201 et 202 du CGI et, donc, l’imposition immédiate du résultat et des plus-values à la date de la cessation d’activité. En effet, du fait de la cessation, les actifs ou les parts de la société dans laquelle l’associé exerce son activité professionnelle sont transférés dans le patrimoine privé. Ce transfert constitue un fait générateur de plus-value.
+- Il est toutefois admis, pour ce qui concerne exclusivement la liquidation des plus-values sur les actifs ou sur les parts présentant un caractère professionnel, et pour la seule application de l' exonération prévue par l'article 151 septies A du CGI, de ne pas tirer de conséquences de la cessation d’activité et de repousser la constatation des plus-values professionnelles à la date de la cession . Cette tolérance n’a pas d’incidence sur l’obligation de déposer une déclaration dans les conditions prévues aux articles 201 et 202 du CGI. Ainsi, au total, les plus-values de cessation et de cession, notamment celles acquises entre la cessation et la cession, sont susceptibles de bénéficier de la présente exonération.
++ Cette solution est subordonnée à l’indication expresse, à l’appui de la déclaration de cessation, de la non-imposition des plus-values. Le contribuable doit ainsi informer l’administration qu’il ne déclare pas ses plus-values professionnelles de cessation d’activité dans la perspective de bénéficier de l’exonération des plus-values sur le fondement de l’article 151 septies A du CGI, et s’engager à régulariser spontanément sa situation auprès du service dont il dépend s’il venait à ne pas remplir les conditions pour bénéficier de cette exonération dans le délai de vingt-quatre mois précédant ou suivant la cession.
+- Cette solution est subordonnée à l’indication expresse, à l’appui de la déclaration de cessation, de la non-imposition des plus-values. Le contribuable doit ainsi informer l’administration qu’il ne déclare pas ses plus-values professionnelles de cessation d’activité dans la perspective de bénéficier de l’exonération des plus-values sur le fondement de l’article 151 septies A du CGI et s’engager à régulariser spontanément sa situation auprès du service dont il dépend s’il venait à ne pas remplir les conditions pour bénéficier de cette exonération au terme du délai de vingt-quatre mois suivant cette cessation .
++ Il est rappelé qu’aux termes des deuxième et troisième alinéas du 12 de l’article 39 du CGI, des liens de dépendance sont réputés exister entre deux entreprises :
+- Il est rappelé qu’aux termes des deuxième à quatrième alinéas du 12 de l’article 39 du CGI, des liens de dépendance sont réputés exister entre deux entreprises :
++ Pour plus de précisions, il convient de se reporter au I-A-2-a § 20 à 40 du BOI-BIC-CHG-40-20-10.
+- Cf. BOI-BIC-CHG-40-20-10 I A 2 a.
++ Le caractère principal de l’occupation de l’immeuble par des entreprises liées s’apprécie par référence à la proportion des superficies louées aux entreprises liées par rapport à la superficie tota
+[...]",https://bofip.impots.gouv.fr/bofip/6211-PGP.html
+BOI-BIC-PVMV-30-30-80__2023-07-12,entrainement,important,bruit,0.414,actu_doctrinale,0.6154,RPPM - BIC - Conséquences fiscales en matière d’impôt sur le revenu et d’impôt sur les sociétés du retrait volontaire d’associés d’une société par actions simplifiée (SAS) à capital variable - Rescrit,"+ Le I de l'article L. 225-206 du code de commerce (C. com) interdit la souscription de ses propres actions par une société.
++ Toutefois, par exception à ce principe, le II de l'article L. 225-206 du C. com. autorise l'achat par une société de ses propres actions dans les conditions et selon les modalités prévues de l'article L. 225-207 du C. com. à l'article L. 225-217 du C. com., à l'article L. 22-10-62 du C. com., à l'article L. 22-10-64 du C. com. et à l'article L. 22-10-65 du C. com..
+- Le I de l'article L. 225-206 du code de commerce interdit la souscription de ses propres actions par une société.
+- Toutefois, par exception à ce principe, le II de l'article L. 225-206 du code de commerce autorise l'achat par une société de ses propres actions dans les conditions et selon les modalités prévues de l'article L. 225-207 du code de commerce à l'article L. 225-217 du code de commerce.
++ Pour plus de précisions sur les conséquences fiscales en matière d’impôt sur le revenu et d’impôt sur les sociétés du retrait volontaire d’associés (personnes physiques ou morales) d’une société par actions simplifiée (SAS) à capital variable, il convient de se reporter au BOI-RES-BIC-000089.",https://bofip.impots.gouv.fr/bofip/6587-PGP.html
+BOI-BIC-PROV-60-60-30__2015-02-04,entrainement,important,bruit,0.429,actu_doctrinale,0.8947,"BIC - IS - Entreprises de presse - Prorogation jusqu'aux exercices clos au 31 décembre 2017 des dispositions relatives à la provision règlementée (loi n° 2014-1655 du 29 décembre 2014 de finances rectificative pour 2014, art. 65)","+ Les entreprises relevant du régime réel normal doivent inscrire le montant global de la provision à la ligne DK de l'imprimé comptable n° 2051 (CERFA n° 10938) à joindre à la déclaration des résultats de l'exercice. En outre, ce montant global devra figurer sur la ligne TR de l'imprimé n° 2056 (CERFA n° 10949) et être détaillé séparément, sur un feuillet annexe, selon l'année de constitution de la provision.
++ Les entreprises qui relèvent du régime simplifié d'imposition doivent faire figurer le montant de la provision à la ligne 140 de l'imprimé n° 2033-A (CERFA n° 10956) et dans le cadre I - A de l'imprimé n° 2033-D (CERFA n° 10959).
++ Ces imprimés sont disponibles sur le site www.impots.gouv.fr à la rubrique ""Recherche de formulaires"".
+- Les entreprises relevant du régime réel normal doivent inscrire le montant global de la provision à la ligne DK de l'imprimé comptable n° 2051 (CERFA n°10938) à joindre à la déclaration des résultats de l'exercice. En outre, ce montant global devra figurer sur la ligne TR de l'imprimé n° 2056 (CERFA n°10949) et être détaillé séparément, sur un feuillet annexe, selon l'année de constitution de la provision.
+- Les entreprises qui relèvent du régime simplifié d'imposition doivent faire figurer le montant de la provision à la ligne 140 de l'imprimé n° 2033-A (CERFA n°10956) et dans le cadre I - A de l'imprimé n° 2033-D (CERFA n°10959).
+- Ces imprimés sont disponibles sur le site www.impots.gouv..fr à la rubrique ""Recherche de formulaires"".
++ Les entreprises de presse peuvent déduire de leurs bénéfices imposables des provisions constituées au moyen de bénéfices réalisés au cours des exercices 1997 à 2017 en vue d'acquérir des éléments d'actif strictement nécessaires à l'exploitation du journal.
++ En ce qui concerne la définition de ces différents éléments et le problème de savoir dans quelle mesure ils peuvent constituer un emploi valable de la provision, il y a lieu de se reporter aux explications données au II § 215 du BOI-BIC-PROV-60-60-20.
+- Les entreprises de presse peuvent déduire de leurs bénéfices imposables des provisions constituées au moyen de bénéfices réalisés au cours des exercices 1997 à 2014 en vue d'acquérir des éléments d'actif strictement nécessaires à l'exploitation du journal.
+- En ce qui concerne la définition de ces différents éléments et le problème de savoir dans quelle mesure ils peuvent constituer un emploi valable de la provision, il y a lieu de se reporter aux explications données au II § 215 du BOI-BIC-PROV-60-20-20.
++ Jugé qu'une entreprise de presse qui -ayant constitué, par application de l'article 39 bis du CGI, une provision en vue d'acquérir certains éléments d'actif- n'a pas fourni, à l'appui de ses déclarations de bénéfices des cinq années suivantes, le relevé, visé à l'article 54 ter du code précité, des dépenses effectuées par prélèvement sur ladite provision, n'est pas fondée à se plaindre de la réintégration de cette provision dans ses bénéfices imposables alors même qu'elle prétendrait en justifier tardivement l'emploi (CE, arrêt du 13 mai 1966 n° 66013).
+- Jugé qu'une entreprise de presse qui -ayant constitué, par application de l'article 39 bis du CGI, une provision en vue d'acquérir certains éléments d'actif- n'a pas fourni, à l'appui de ses déclarations de bénéfices des cinq années suivantes, le relevé, visé à l'article 54 ter du code précité, des dépenses effectuées par prélèvement sur ladite provision, n'est pas fondée à se plaindre de la réintégration de cette provision dans ses bénéfices imposables alors même qu'elle prétendrait en justifier tardivement l'emploi (CE, arrêt du 13 mai 1966, n° 66013, 7ème s.-s.).",https://bofip.impots.gouv.fr/bofip/4577-PGP.html
+BOI-BIC-CHAMP-60-50__2014-07-11,entrainement,important,bruit,0.43,actu_doctrinale,0.6197,BNC - BIC - ENR - PAT - Régime fiscal applicable aux bitcoins.,"+ En application de ces principes, il y a lieu de considérer, dans le cas d'aval donné au profit d'une société anonyme par ses administrateurs, que les commissions de garantie perçues en pareil cas par les intéressés doivent être rangées, en principe, dans la catégorie des bénéfices industriels et commerciaux (en ce sens, CE. arrêt du 2 mars 1977, n° 98483).
+- En application de ces principes, il y a lieu de considérer, dans le cas d'aval donné au profit d'une société anonyme par ses administrateurs, que les commissions de garantie perçues en pareil cas par les intéressés doivent être rangées, en principe, dans la catégorie des bénéfices industriels et commerciaux (cf. en ce sens, CE. arrêt du 2 mars 1977, req. n° 98483).
++ Au cas particulier l'administrateur-délégué détenait à lui seul la majorité des actions et il n'avait avalisé d'autres opérations que celles de la société. Dans ces circonstances de fait, le Conseil d'État a estimé que les commissions de garantie correspondaient en réalité, à l'attribution d'une partie des bénéfices sociaux à un associé privilégié (CE, arrêt du 6 février 1939, n° 56068, RO, p. 63).
+- Au cas particulier l'administrateur-délégué détenait à lui seul la majorité des actions et il n'avait avalisé d'autres opérations que celles de la société. Dans ces circonstances de fait, le Conseil d'État a estimé que les commissions de garantie correspondaient en réalité, à l'attribution d'une partie des bénéfices sociaux à un associé privilégié (CE, arrêt du 6 février 1939, req. n° 56068, RO, p. 63).
++ - activités de marchands de biens, de promoteur immobilier, de promoteur-constructeur ainsi que l'achat ou la souscription de parts de sociétés civiles immobilières en vue de la vente (code général des impôts (CGI), art. 35, I-1° et 1 bis).
++ Remarque : Lorsque l'activité commerciale devient l'activité principale des intéressés, les dispositions de l'article 155 du CGI sont susceptibles de s'appliquer.
+- - activités de marchands de biens, de promoteur immobilier, de promoteur-constructeur ainsi que l'achat ou la souscription de parts de sociétés civiles immobilières en vue de la vente (cf. CGI, art. 35-I-1° et 1 bis).
+- Remarque : Lorsque l'activité commerciale devient l'activité principale des intéressés, les dispositions de l'article 155 du code général des impôts (CGI) sont susceptibles de s'appliquer.
++ Le Conseil d'Etat en a jugé ainsi dans le cas d'un contribuable exerçant exclusivement la profession d'exploitant d'une école de conduite automobile, qui dirige, coordonne et contrôle les leçons données par le personnel qu'il emploie. L'intéressé dispensait, en outre, une partie de l'enseignement sans tirer des véhicules mis à la disposition des élèves d'autres profits que ceux résultant de l'enseignement proprement dit. Il prenait ainsi une part prépondérante à l'enseignement et ne pouvait dès lors être regardé comme exerçant une activité commerciale au sens de l'article 34 du CGI (CE, arrêt du 24 janvier 1966 n° 64861. RO, p. 35).
++ Cette décision qui range implicitement les profits de l'espèce dans la catégorie des bénéfices non commerciaux a confirmé la jurisprudence résultant des arrêts rendus en matière de taxes sur le chiffre d'affaires :CE, arrêts du 28 juin 1965 n° 59583 et du 13 juillet 1965 n° 60609).
++ De même a été considéré comme exerçant une activité non commerciale. le propriétaire d'une école de conduite automobile qui se rend chaque jour dans cet établissement pour y enseigner le code de la route, donne aussi des leçons de conduite automobile et assiste aux séances des examens pour l'obtention du permis de conduire que passent ses élèves. La nature de cette activité ne se trouve pas modifiée par le fait que l'intéressé emploie deux moniteurs et une secrétaire et qu'il se consacre davantage à une autre activité professionnelle ; dès lors, les bénéfices réalisés par ce contribuable ne sauraient être regardés comme provenant de la seule mise en œuvre du matériel utilisé et du personnel employé (CE, arrêt du 29 mai 1968 n° 66528 , rendu en matière de taxes sur le chiffre d'affaires).
+- Le Conseil d'Etat en a jugé ainsi dans le cas d'un contribuable exerçant exclusivement la profession d'exploitant d'une école de conduite automobile, qui dirige, coordonne et contrôle les leçons données par le personnel qu'il emploie. L'intéressé dispensait, en outre, une partie de l'enseignement sans tirer des véhicules mis à la disposition des élèves d'autres profits que ceux résultant de l'enseignement proprement dit. Il prenait ainsi une part prépondérante à l'enseignement et ne pouvait dès lors être regardé comme exerçant une activité commerciale au sens de l'article 34 du CGI (CE, arrêt du 24 janvier 1966 req. n° 64861. RO, p. 35).
+- Cette décision qui range implicitement les profits de l'espèce dans la catégorie des bénéfices non commerciaux a confirmé la jurisprudence résultant des arrêts des 28 juin 1965 et 13 juillet 1965 (BOCD, 1966-II 3384) rendus en matière de taxes sur le chiffre d'affaires.
+- De même a été considéré comme exerçant une activité non commerciale. le propriétaire d'une école de conduite automobile qui se rend chaque jour dans cet établissement pour y enseigner le code de la route, donne aussi des leçons de conduite automobile et assiste aux séances des examens pour l'obtention du permis de conduire que passent ses élèves. La nature de cette activité ne se trouve pas modifiée par le fait que l'intéressé emploie deux moniteurs et une secrétaire et qu'il se consacre davantage à une autre activité professionnelle ; dès lors, les bénéfices réalisés par ce contribuable ne sauraient être regardés comme provenant de la seule mise en œuvre du matériel utilisé et du personnel employé (CE, arrêt du 29 mai 1968, req. n° 66528 , rendu en matière de taxes sur le chiffre d'affaires).
++ - d'un contribuable qui n'assurait aucune responsabilité dans l'enseignement dispensé par l'établissement dont il était propriétaire et dont il se bornait à assurer la gestion ad
+[...]",https://bofip.impots.gouv.fr/bofip/4755-PGP.html
+BOI-BIC-RICI-20-30-10__2015-08-05,entrainement,important,bruit,0.453,actu_doctrinale,0.0,BA - BNC - BIC - Réductions d'impôt au titre des dons en faveur des œuvres et organismes visés à l'article 238 bis du CGI,"+ Les aspects suivants sont successivement présentés :
++ - les entreprises concernées et organismes bénéficiaires (sous-section 1, BOI-BIC-RICI-20-30-10-10) ;
++ - les conditions relatives aux versements effectués par les entreprises (sous-section 2, BOI-BIC-RICI-20-30-10-20)
++ - les sanctions et la procédure de rescrit (sous-section 3, BOI-BIC-RICI-20-30-10-30).
+- Les aspects suivants seront successivement abordés:
+- - entreprises concernées et organismes bénéficiaires (sous-section 1, cf. BOI-BIC-RICI-20-30-10-10) ;
+- - procédure de rescrit, forme des dons et estimation des biens donnés, contrepartie des versements effectués et sanctions (sous-section 2, cf. BOI-BIC-RICI-20-30-10-20).",https://bofip.impots.gouv.fr/bofip/6488-PGP.html
+BOI-BIC-AMT-10-30-30-20__2016-03-02,entrainement,important,bruit,0.461,actu_doctrinale,0.56,"TVA - Suppression de la livraison à soi-même de biens affectés aux besoins de l'entreprise exigée des assujettis redevables ne réalisant que des opérations ouvrant droit à déduction et de la procédure du transfert du droit à déduction (loi n°2014-1545 du 20 décembre 2014 relative à la simplification de la vie des entreprises, art. 32) (décret n° 2015-1763 du 24 décembre 2015)","+ Les développements ci-après ont trait aux différents problèmes que pose la fixation de la base de calcul des amortissements à l'égard des immobilisations acquises à titre gratuit, créées par les entreprises ou reçues par elles dans le cadre d'apports qui leur sont consentis.
+- Les développements de la présente sous-section ont trait aux différents problèmes que pose la fixation de la base de calcul des amortissements à l'égard des immobilisations acquises à titre gratuit, créées par les entreprises ou reçues par elles dans le cadre d'apports qui leur sont consentis.
++ Le quatrième alinéa de l'article 38 quinquies de l'annexe lll au code général des impôts (CGI) précise que la valeur d'origine des biens amortissables acquis à titre gratuit s'entend de la valeur vénale.
++ Lorsque l'exploitation est continuée par un ou plusieurs héritiers ou successibles en ligne directe ou par le conjoint survivant, la transmission peut s'opérer, sous certaines conditions, sous le bénéfice de l'article 41 du CGI (BOI-BIC-PVMV-40-20-10).
+- Le 4e alinéa de l'article 38 quinquies de l'annexe lll au code général des impôts (CGI) précise que la valeur d'origine des biens amortissables acquis à titre gratuit s'entend de la valeur vénale.
+- Lorsque l'exploitation est continuée par un ou plusieurs héritiers ou successibles en ligne directe ou par le conjoint survivant, la transmission peut s'opérer, sous certaines conditions, sous le bénéfice de l'article 41 du CGI (cf DB 4 B 352).
++ - les salaires versés au personnel qui a construit les éléments (CE, arrêt du 19 janvier 1966, req. n° 61716) ;
++ - la TVA que l'entreprise a dû acquitter (CGI, art. 257, II) à l'occasion de la livraison à soi-même du bien qu'elle a fabriqué (CE, arrêt du 20 décembre 1963, req. n° 51369).
++ De cette valeur d'origine est éventuellement déduite la TVA que l'entreprise est autorisée à récupérer (BOI-BIC-AMT-10-30-30-10).
+- - les salaires versés au personnel qui a construit les éléments (CE, 19 janvier 1966, req. n° 61716, RO, p. 29) ;
+- - la TVA que l'entreprise a dû acquitter (CGI, art. 257-8°) à l'occasion de la livraison à soi-même du bien qu'elle a fabriqué (CE, 20 décembre 1963, req. n° 51369, RO, p. 465).
+- De cette valeur d'origine est éventuellement déduite la TVA que l'entreprise est autorisée à récupérer (cf. BOI-BIC-AMT-10-30-30-10).
++ L'adoption de la valeur d'apport comme base de calcul des amortissements constitue la règle générale pour les collectivités relevant de l'impôt sur les sociétés (CGI, art. 210 A, 3-d).
+- L'adoption de la valeur d'apport comme base de calcul des amortissements constitue la règle générale pour les collectivités relevant de l'impôt sur les sociétés (CGI, art. 210 A-3-d).
++ D'une manière générale, l'expression de la valeur d'apport correspond à l'estimation nette attribuée aux biens apportés, dans le bilan de la société bénéficiaire des apports.
++ Il peut arriver que cette estimation soit inférieure à la valeur réelle des biens apportés, parce qu'elle a été fixée à partir d'une valeur trop faible des titres remis en rémunération. L'administration, pour le calcul des plus-values de fusion, est en droit, à l'aide de tous les éléments en sa possession (cours de Bourse, estimation directe) de rétablir la valeur réelle des actions ou parts, sans être liée, ni par l'estimation qui a été utilisée pour l'assiette du droit d'apport, ni par la valeur nominale attribuée aux titres dans l'acte social (CE, arrêt du 28 mai 1951, req. n° 4319).
+- D'une manière générale, l'expression de la valeur d'apport correspond à l'estimation nette attribuée aux biens apportés, dans le bilan de la société bénéficiaire des apports
+- Il peut arriver que cette estimation soit inférieure à la valeur réelle des biens apportés, parce qu'elle a été fixée à partir d'une valeur trop faible des titres remis en rémunération. L'Administration, pour le calcul des plus-values de fusion, est en droit, à l'aide de tous les éléments en sa possession (cours de Bourse, estimation directe) de rétablir la valeur réelle des actions ou parts, sans être liée, ni par l'estimation qui a été utilisée pour l'assiette du droit d'apport, ni par la valeur nominale attribuée aux titres dans l'acte social (CE, 28 mai 1951, req. n° 4319, RO, p. 198).
++ (90 à 100)
+- Enfin, un autre problème a trait aux éventuelles régularisations de la TVA qui devraient normalement être effectuées par les entreprises apporteuses lorsque les apports ont donné lieu a déduction (cf BOI-TVA-D-10-60-20-10)
+- En pareil cas, l'entreprise apporteuse doit reverser une fraction de la taxe initialement déduite sauf si l'entreprise bénéficiaire de l'apport s'engage, dans l'acte constatant l'apport, à procéder aux régularisations des déductions opérées initialement (CGI ann. II, art. 210)
+- Si, à la suite de l'abandon de la qualité d'assujetti, d'une modification de la situation des biens au regard du droit à déduction, du transfert des biens entre secteurs d'activité, l'entreprise bénéficiaire de l'apport est tenue d'effectuer des reversements exceptionnels de la TVA antérieurement déduite, ces reversements doivent, en principe, venir en augmentation de la valeur d'apport, pour la détermination de la base de calcul des amortissements.",https://bofip.impots.gouv.fr/bofip/2076-PGP.html
+BOI-BIC-PVMV-20-40-10__2019-02-26,entrainement,important,bruit,0.469,actu_doctrinale,0.9268,"IR - Baisse des plafonds de la réduction d'impôt dite ""réfaction DOM"" (loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019, art 16, I-1°; CGI, art. 197, I-3)","+ - à l'euro sur le déficit de l'exercice et les déficits reportables relatifs à des exercices antérieurs ; les déficits ainsi annulés cessent d'être reportables sur les bénéfices des exercices ultérieurs ;
+- - à l'euro l'euro sur le déficit de l'exercice et les déficits reportables relatifs à des exercices antérieurs ; les déficits ainsi annulés cessent d'être reportables sur les bénéfices des exercices ultérieurs ;
++ Remarque : La déduction extra-comptable s'opère sur le formulaire 2033-B-SD (CERFA n° 15948) pour le régime réel simplifié et le formulaire 2058-A-SD (CERFA n° 10951) pour le régime réel normal d'imposition. Les plus-values à long terme taxées au taux réduit sont reportées sur la déclaration de revenus complémentaire 2042-C-PRO (CERFA n° 11222) dans la case correspondante. Ces imprimés sont disponibles en ligne sur le site www.impots.gouv.fr.
+- Remarque : La déduction extra-comptable s'opère sur le formulaire 2033-B-SD (CERFA n° 10957) pour le régime réel simplifié et le formulaire 2058-A-SD (CERFA n° 10951) pour le régime réel normal d'imposition. Les plus-values à long terme taxées au taux réduit sont reportées sur la déclaration de revenus complémentaire 2042-C-PRO (CERFA n° 11222) dans la case correspondante. Ces imprimés sont disponibles en ligne sur le site www.impots.gouv.fr.
++ Ces réductions sont égales à 30 %, dans la limite de 2 450 € dans les départements de la Guadeloupe, de la Martinique et de la Réunion et à 40 %, dans la limite de 4 050 € dans les départements de la Guyane et de Mayotte (BOI-IR-LIQ-20-30-10 au I § 40 et 50) .
+- Ces réductions sont égales à 30 %, dans la limite de 5 100 € dans les départements de la Guadeloupe, de la Martinique et de la Réunion et à 40 %, dans la limite de 6 700 € dans les départements de la Guyane et de Mayotte.",https://bofip.impots.gouv.fr/bofip/6598-PGP.html
+BOI-BIC-PVMV-40-10-10-20__2021-03-31,entrainement,important,bruit,0.48,actu_doctrinale,0.9124,"BA - Abaissement de cinq à trois du coefficient multiplicateur appliqué aux recettes provenant d'opérations d'élevage ou de culture portant sur des animaux ou des produits appartenant à des tiers (loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, art.11)","+ - le partage entre les membres des résultats bénéficiaires ou déficitaires de l'entreprise (I-A-1 § 50 et suiv. du BOI-BIC-CHAMP-70-20-60).
+- - le partage entre les membres des résultats bénéficiaires ou déficitaires de l'entreprise (BOI-BIC-CHAMP-70-20-60 au I-A-1 § 50 et suiv.).
++ En revanche, elle ne s'applique pas aux terrains à bâtir (II-A-2-a § 310 à 330 du BOI-BIC-PVMV-40-10-10-10).
+- En revanche, elle ne s'applique pas aux terrains à bâtir (BOI-BIC-PVMV-40-10-10-10 au II-A-2-a § 310 à 330).
++ Sauf exceptions, les recettes à retenir sont déterminées en tenant compte de l'ensemble des opérations réalisées par l'exploitant. Elles comprennent pour l'essentiel celles qui proviennent de l'exercice de l'activité agricole, les subventions, primes ou indemnités, ainsi que les redevances ayant leur origine dans le droit de propriété et les recettes et produits accessoires ne présentant pas un caractère par nature agricole (il s'agit des sommes inscrites sur le tableau n° 2146-SD [CERFA n° 11151] ou de celles inscrites sur le tableau n° 2139-B-SD [CERFA n° 15946] du formulaire 2139-LIASSE-BA-RSI). Il est précisé que la notion de recettes pour l'application de l'article 151 septies du CGI recouvre indifféremment des créances acquises ou des recettes encaissées. Ainsi, lorsque l'entreprise agricole est soumise aux règles de la comptabilité d'engagement, les recettes à prendre en considération s'entendent des créances acquises.
+- Sauf exceptions, les recettes à retenir sont déterminées en tenant compte de l'ensemble des opérations réalisées par l'exploitant. Elles comprennent pour l'essentiel celles qui proviennent de l'exercice de l'activité agricole, les subventions, primes ou indemnités, ainsi que les redevances ayant leur origine dans le droit de propriété et les recettes et produits accessoires ne présentant pas un caractère par nature agricole (il s'agit des sommes inscrites sur les lignes FR,FV, FW et GZ du tableau n° 2146-SD [CERFA n° 11151] ou de celles inscrites sur les lignes EA, EB, EC, ED, EE, EJ, EL et EN du tableau n° 2139-B-SD [CERFA n° 11146]). Il est précisé que la notion de recettes pour l'application de l'article 151 septies du CGI recouvre indifféremment des créances acquises ou des recettes encaissées. Ainsi, lorsque l'entreprise agricole est soumise aux règles de la comptabilité d'engagement, les recettes à prendre en considération s'entendent des créances acquises.
++ Remarque : La mesure de tolérance qui prévoit de ne pas tenir compte des recettes forestières pour la détermination du régime d'imposition reste applicable (III-J § 390 du BOI-BA-REG-10-20-10).
+- Remarque : La mesure de tolérance qui prévoit de ne pas tenir compte des recettes forestières pour la détermination du régime d'imposition reste applicable (BOI-BA-REG-10-20-10 au III-J § 390).
++ À la différence des règles de détermination du régime d'imposition applicable (CGI, ann. III, art. 38 sexdecies A), il est tenu compte, pour l'appréciation du franchissement de la limite de l'exonération prévue par l'article 151 septies du CGI, des redevances ayant leur origine dans le droit de propriété d'éléments figurant au bilan.
+- A la différence des règles de détermination du régime d'imposition applicable (CGI, ann. III, art. 38 sexdecies A), il est tenu compte, pour l'appréciation du franchissement de la limite de l'exonération prévue par l'article 151 septies du CGI, des redevances ayant leur origine dans le droit de propriété d'éléments figurant au bilan.
++ Application de la règle du triplement pour les opérations de travail à façon : conformément au VI de l'article 69 du CGI, le franchissement de la limite d'exonération s'apprécie en multipliant par trois les recettes provenant d'opérations d'élevage ou de culture portant sur des animaux ou des produits appartenant à des tiers. Les modalités d'application de la règle du triplement et les recettes qui y sont soumises, demeurent applicables (III § 170 à 290 du BOI-BA-REG-10-20-20).
+- Application de la règle du quintuplement pour les opérations de travail à façon : conformément au V de l'article 69 du CGI, le franchissement de la limite d'exonération s'apprécie en multipliant par cinq les recettes provenant d'opérations d'élevage ou de culture portant sur des animaux ou des produits appartenant à des tiers. Les modalités d'application de la règle du quintuplement et les recettes qui y sont soumises, demeurent applicables (BOI-BA-REG-10-20-20 au III § 170 à 290).
++ Dans le premier cas, elles doivent être prises en compte pour le calcul des seuils de recettes. Il en est ainsi, par exemple, s'agissant des agriculteurs, des aides communautaires, des indemnités d'assurance versées à la suite d'une calamité frappant les récoltes ou encore des indemnités ou subventions versées aux éleveurs dont le cheptel est victime d'épizootie, sous réserve des précisions apportées quant au montant à prendre en compte (II § 200 et suiv.).
+- Dans le premier cas, elles doivent être prises en compte pour le calcul des seuils de recettes. Il en est ainsi, par exemple, s'agissant des agriculteurs, des aides communautaires, des indemnités d'assurance versées à la suite d'une calamité frappant les récoltes ou encore des indemnités ou subventions versées aux éleveurs dont le cheptel est victime d'épizootie, sous réserve des précisions apportées quant au montant à prendre en compte (cf. II § 200 et suiv.).
++ Il est précisé que, s'agissant des exploitants agricoles, il doit aussi être tenu compte des indemnités versées à la suite d'une calamité frappant les récoltes ou les animaux sauf lorsque ces derniers sont immobilisés, sous réserve des précisions apportées quant au montant à prendre en compte (II § 200 et suiv.).
+- Il est précisé que, s'agissant des exploitants agricoles, il doit aussi être tenu compte des indemnités versées à la suite d'une calamité frappant les récoltes ou les animaux sauf lorsque ces derniers sont immobilisés, sous réserve des précisions apportées quant au montant à pre
+[...]",https://bofip.impots.gouv.fr/bofip/6226-PGP.html
+BOI-BIC-BASE-50-10__2013-01-29,entrainement,important,bruit,0.496,actu_doctrinale,0.6979,BIC - IS - CVAE - Modification des règles de déductibilité des aides autres qu'à caractère commercial et des modalités de détermination de la valeur ajoutée imposable à la CVAE (article 31 de la loi n°2012-1510 du 29 décembre 2012 de finances rectificative pour 2012 et article 17 de la loi n°2012-958 du 16 août 2012 de finances rectificative pour 2012),"+ À l'inverse, l'abandon d'une créance par un créancier de l'entreprise engendre pour celle-ci un profit égal au montant de la remise de la dette figurant au passif du bilan (BOI-BIC-PDSTK-10-30-30).
+- À l'inverse, l'abandon d'une créance par un créancier de l'entreprise engendre pour celle-ci un profit égal au montant de la remise de la dette figurant au passif du bilan (cf. BOI-BIC-PDSTK-10-30-30).
++ Le régime des abandons de créances consentis par les sociétés mères à leurs filiales est par ailleurs précisé à l'article 216 A du code général des impôts (CGI) dans les situations où ils s'accompagnent d'une augmentation de capital au profit de la société créancière (BOI-IS-BASE-10-10-30).
+- Conformément à la jurisprudence du Conseil d'État (arrêts des 30 avril 1980, req. n° 16253, et 27 novembre 1981, req. n° 16814 ; (cf. BOI-BIC-BASE-50-20-I-B) et pour autant que l'abandon de créance consenti par une société créancière à une société débitrice dont elle détient une part du capital soit considéré comme un acte de gestion normal :
+- - si l'abandon de créance revêt un caractère commercial, l'aide apportée constitue une charge déductible par la société versante, quelle que soit la situation nette de la société bénéficiaire de l'aide ;
+- - si l'abandon de créance revêt un caractère financier, l'aide apportée par la société mère est considérée, pour cette dernière, comme une perte déductible à concurrence ;
+- - en tout état de cause, du montant de la situation nette négative de la filiale ;
+- - et du montant de la situation nette positive après abandon de créance, dans le rapport de la part du capital de la filiale détenue par les autres associés.
+- L'article 216 A du CGI, a normalisé le régime des abandons de créances consentis par les sociétés mères à leurs filiales.
+- Lorsqu'ils ne sont pas déductibles des résultats imposables d'une société créancière, les abandons de créances consentis par celle-ci à une autre société dans laquelle elle détient une participation au sens de l'article 145 du CGI ne sont pas pris en compte pour la détermination des résultats imposables de la société débitrice.
+- La société débitrice doit alors s'engager à augmenter son capital au profit de la société créancière d'une somme au moins égale aux abandons de créances; l'augmentation de capital doit être effectuée, en numéraire ou par conversion de créance, avant la clôture du second exercice suivant celui au cours duquel l'abandon de créance est intervenu.
++ - et, d'autre part, appliquer l'impôt sur les bénéfices à ces opérations (BOI-BIC-BASE-50-20).
+- - d'autre part, appliquer l'impôt sur les bénéfices à ces opérations ( cf. BOI-BIC-BASE-50-20).
++ Selon la jurisprudence du Conseil d'État, un abandon de créance résulte de la conjonction de deux éléments constitutifs :
+- Selon la jurisprudence du Conseil d'État et aux termes mêmes de l'article 216 A du CGI, un abandon de créance résulte de la conjonction de deux éléments constitutifs :
++ Remarque : Cet élément n'a pas à être caractérisé pour une subvention dans la mesure où une telle subvention n'est pas précédée par l'enregistrement comptable d'une créance.
++ - et, d'autre part, la comptabilisation par l'entreprise qui consent l'abandon, d'une perte correspondant au montant de la créance abandonnée ainsi que la constatation d'un profit à concurrence du montant de la dette annulée par l'entreprise qui bénéficie de l'abandon.
++ Remarques :
++ En ce qui concerne le régime fiscal de l'abandon de créance chez l'entreprise qui le consent, se reporter au BOI-BIC-BASE-50-20-10.
++ S'agissant du régime fiscal de l'abandon de créance chez l'entreprise qui en est bénéficiaire, se reporter au BOI-BIC-BASE-50-20-20.
+- - d'autre part, la comptabilisation par l'entreprise qui consent l'abandon, d'une perte correspondant au montant de la créance abandonnée ainsi que la constatation d'un profit à concurrence du montant de la dette annulée par l'entreprise qui bénéficie de l'abandon.
+- Remarques : En ce qui concerne le régime fiscal de l'abandon de créance chez l'entreprise qui le consent, voir BOI-BIC-BASE-50-20-I-A.
+- S'agissant du régime fiscal de l'abandon de créance chez l'entreprise qui en est bénéficiaire, voir BOI-BIC-BASE-50-20-II-A.
++ Remarque : La renonciation à des recettes peut résulter notamment de prêts consentis sans intérêt, de l'absence de comptabilisation d'intérêts non réclamés, de la non-facturation ou de la sous-facturation de ventes ou de services.
++ Par ailleurs, le fait pour une entreprise de ne pas facturer des ventes ou des prestations de services à une tierce entreprise constitue, en l'absence de toute contrepartie, un acte de gestion anormal justifiant la réintégration des sommes non facturées dans les bénéfices imposables de l'entreprise vendeuse ou prestataire de services.
+- Nota : La renonciation à des recettes peut résulter notamment de prêts consentis sans intérêt, de l'absence de comptabilisation d'intérêts non réclamés, de la non-facturation ou de la sous-facturation de ventes ou de services.
+- Par ailleurs, le fait pour une entreprise de ne pas facturer des ventes ou des prestations de services à une tierce entreprise constitue, en l'absence de toute contrepartie, un acte de gestion anormal justifiant la réintégration des sommes non facturées dans les bénéfices imposables de l'entreprise venderesse ou prestataire de services.
++ (70)
+- Corrélativement :
+- - il n'y aurait lieu à aucune réintégration lorsque la renonciation à des recettes présenterait un caractère commercial ou lorsque cette renonciation présentant un caractère financier, la situation nette comptable -ou réelle- de la société bénéficiaire de l'aide serait négative (cf. ci-dessous III et BOI-BIC-BASE-50-20-I-B) ;
+- - dans la situation où la renonciation à des recettes présenterait un caractère financier, il conviendrait de réintégrer le montant de l'aide consentie dès lors que la situation nette - ou réelle - de la société bénéficiaire de l'avantage serait positive, en proportion du 
+[...]",https://bofip.impots.gouv.fr/bofip/5795-PGP.html
+BOI-BIC-CHG-40-20-10__2013-06-10,entrainement,important,bruit,0.497,actu_doctrinale,0.8402,Commentaires modifiés sans nouveauté doctrinale,"+ Ainsi dans le cas de redevances versées par une société anonyme aux enfants de son ancien président-directeur général en contrepartie de la location à elle consentie par les intéressés, qui étaient d'ailleurs ses principaux actionnaires, de formules et procédés de fabrication dont leur auteur leur avait fait donation en quittant la présidence de la société, il a été jugé que ces redevances ne sauraient être admises en déduction des bénéfices sociaux imposables dès lors que la société ayant toujours fait déposer et exploiter elle-même les procédés et formules mis au point par son président-directeur général sans que ce dernier ait jamais obtenu ni même revendiqué un droit particulier sur aucune des inventions, la donation ultérieure de celle-ci n'a pas conféré aux donataires d'autres droits que ceux dont le donateur était titulaire (CE, arrêt du 19 mai 1965, n°s 52806, 54627 et 56250).
+- Ainsi dans le cas de redevances versées par une société anonyme aux enfants de son ancien président-directeur général en contrepartie de la location à elle consentie par les intéressés, qui étaient d'ailleurs ses principaux actionnaires, de formules et procédés de fabrication dont leur auteur leur avait fait donation en quittant la présidence de la société, il a été jugé que ces redevances ne sauraient être admises en déduction des bénéfices sociaux imposables dès lors que la société ayant toujours fait déposer et exploiter elle-même les procédés et formules mis au point par son président-directeur général sans que ce dernier ait jamais obtenu ni même revendiqué un droit particulier sur aucune des inventions, la donation ultérieure de celle-ci n'a pas conféré aux donataires d'autres droits que ceux dont le donateur était titulaire (CE, arrêt du 19 mai 1965, req. n°s 52806, 54627 et 56250).
++ Au sens de la présomption établie par le 12 de l'article 39 du CGI, ces liens de dépendance peuvent être bilatéraux ou résulter d’une situation triangulaire.
+- Au sens de la présomption établie par le 12 de l'article 39 du CGI , ces liens de dépendance peuvent être bilatéraux ou résulter d’une situation triangulaire.
++ - critère de droit : détention directe ou indirecte de la majorité du capital social. Cette majorité s'entend normalement d'une participation supérieure à 50% du capital de la société concernée. Toutefois, cette participation peut être détenue indirectement pour tout ou partie par l'intermédiaire de plusieurs sociétés. Dans ce cas, l'appréciation des droits détenus par l'intermédiaire de filiales ou de sous-filiales s'opère en multipliant successivement, quel que soit le degré de filiation, les pourcentages détenus par chaque société mère ;
+- - critère de droit : détention directe ou indirecte de la majorité du capital social. Cette majorité s'entend normalement d'une participation supérieure à 50% du capital de la société concernée. Toutefois, cette participation peut être détenue indirectement pour tout ou partie par l'intermédiaire de plusieurs sociétés. Dans ce cas, l'appréciation des droits détenus par l'intermédiaire de filiales ou de sous-filiales s'opère en multipliant successivement, quel que soit le degré de filiation, les pourcentages détenus par chaque société mère.
++ Les redevances tirées de l’exploitation des éléments mentionnés au 1 de l’article 39 terdecies du CGI sont soumises au régime des plus-values à long terme lorsqu’il existe des liens de dépendance entre l’entreprise concédante et l’entreprise concessionnaire (pour plus de précisions il convient de se référer au BOI-BIC-PVMV-20-20-30).
+- Les redevances tirées de l’exploitation des éléments mentionnés au 1 de l’article 39 terdecies du CGI sont soumises au régime des plus-values à long terme lorsqu’il existe des liens de dépendance entre l’entreprise concédante et l’entreprise concessionnaire (pour plus de précisions, BOI-BIC-PVMV-20-20-30).
++ Par ailleurs, le complément de redevance que la société locataire d'un fonds de commerce a, en cours de bail, versé à l'indivision propriétaire du fonds doit être regardé comme une libéralité dès lors que le contrat de bail conclu devant notaire moins de deux ans auparavant pour une durée de quinze années ne comportait aucune clause de révision du montant du loyer fixé, lequel consistait en une redevance proportionnelle au chiffre d'affaires de la société. Il convient de noter que les propriétaires indivis du fonds de commerce étaient également associés de la société exploitant le fonds. Celle-ci faisait état d'un avenant verbal au contrat initial, mais n'avait pu en établir l'existence (CE, arrêt du 31 janvier 1973, n° 78161).
+- Par ailleurs, le complément de redevance que la société locataire d'un fonds de commerce a, en cours de bail, versé à l'indivision propriétaire du fonds doit être regardé comme une libéralité dès lors que le contrat de bail conclu devant notaire moins de deux ans auparavant pour une durée de quinze années ne comportait aucune clause de révision du montant du loyer fixé, lequel consistait en une redevance proportionnelle au chiffre d'affaires de la société. Il convient de noter que les propriétaires indivis du fonds de commerce étaient également associés de la société exploitant le fonds. Celle-ci faisait état d'un avenant verbal au contrat initial, mais n'avait pu en établir l'existence (CE, arrêt du 31 janvier 1973, req. n° 78161).
++ Le loyer déductible comprend le loyer proprement dit et, le cas échéant, les dépenses accessoires mises à la charge du preneur par le contrat de location. C'est ainsi que lorsqu'une entreprise locataire d'un immeuble prend à sa charge l'impôt foncier, ce dernier a le caractère d'un supplément de loyer. Il constitue donc une charge déductible du bénéfice imposable (CE, arrêt du 25 juin 1951, n° 5027).
+- Le loyer déductible comprend le loyer proprement dit et, le cas échéant, les dépenses accessoires mises à la charge du preneur par le contrat de location. C'est ainsi que lorsqu'une entreprise locataire d'un immeuble prend à sa charge l
+[...]",https://bofip.impots.gouv.fr/bofip/1688-PGP.html
+BOI-RES-TVA-000209__2026-08-26,entrainement,important,bruit,0.497,actu_doctrinale,0.902,"TVA - Précisions sur le taux de TVA applicable à la distribution d’énergie frigorifique (loi n° 2026-103 du 19 février 2026 de finances pour 2026, art. 93) - Mise à jour suite à consultation publique - Rescrit","- Les commentaires contenus dans le présent document font l’objet d’une consultation publique du 5 juin 2025 au 1er septembre 2025 inclus pour permettre aux personnes intéressées d’adresser leurs remarques éventuelles à l’administration. Ces remarques doivent être formulées par courriel adressé à : bureau.d1-dlf@dgfip.finances.gouv.fr. Seules les contributions signées seront examinées. Dès la présente publication, vous pouvez vous prévaloir de ces commentaires jusqu’à leur éventuelle révision à l’issue de la consultation.
++ 1/ Montant de la taxe à constater au titre de l’énergie fournie au cours des périodes qui débutent avant le 1er août 2025 et s’achèvent à compter de cette date
+- 1/ Montant de la taxe à constater au titre de l’énergie fournie au cours des périodes qui débutent avant le 1er aout 2025 et s’achèvent à compter de cette date
++ BOI-TVA-LIQ-30-10-70 : TVA - Liquidation - Taux - Taux réduits - Fourniture d’énergie calorifique et frigorifique
+- BOI-TVA-LIQ-30-20-20 : TVA - Liquidation - Taux - Taux réduits - Prestations de services imposables aux taux réduits - Abonnements à l’énergie calorifique et fourniture de chaleur distribuée par réseaux",https://bofip.impots.gouv.fr/bofip/14705-PGP.html
+BOI-BIC-RICI-10-30-20__2014-04-28,entrainement,bruit,important,0.506,actu_formelle,0.7463,,"+ Conformément au dernier alinéa du II de l'article 244 quater H du CGI, le crédit d'impôt prospection commerciale est égal à 50 % des dépenses visées aux II § 350 et suivants du BOI-BIC-RICI-10-30-10.
+- Conformément au dernier alinéa du II de l'article 244 quater H du CGI, le crédit d'impôt prospection commerciale est égal à 50 % des dépenses visées aux paragraphes 350 et suivants du BOI-BIC-RICI-10-30-10.
++ En vertu du V de l'article 244 quater H du CGI, le crédit d'impôt prospection commerciale est plafonné pour chaque entreprise, y compris les sociétés de personnes et groupements assimilés, à 40.000 € pour l'ensemble de la période de vingt-quatre mois qui suit le recrutement de la personne ou le recours à un volontaire international en entreprise. Le plafonnement du crédit d'impôt est toutefois porté à 80.000 € pour les associations soumises à l'impôt sur les sociétés en vertu des dispositions du 1 de l'article 206 du CGI et les groupements d'intérêt économique mentionnés à l'article 239 quater du CGI. Ces organismes doivent toutefois remplir certaines conditions (I-D § 290 du BOI-BIC-RICI-10-30-10) à savoir :
+- En vertu du V de l'article 244 quater H du CGI, le crédit d'impôt prospection commerciale est plafonné pour chaque entreprise, y compris les sociétés de personnes et groupements assimilés, à 40.000 € pour l'ensemble de la période de vingt-quatre mois qui suit le recrutement de la personne ou le recours à un volontaire international en entreprise. Le plafonnement du crédit d'impôt est toutefois porté à 80.000 € pour les associations soumises à l'impôt sur les sociétés en vertu des dispositions du 1 de l'article 206 du CGI et les groupements d'intérêt économique mentionnés à l'article 239 quater du CGI. Ces organismes doivent toutefois remplir certaines conditions (cf. § 290 du BOI-BIC-RICI-10-30-10) à savoir :
++ Exemple n° 2 : Les données de l'exemple n° 1 sont reprises à l'exception des éléments suivants :
+- Exemple n° 2 : Les données de l'exemple n° 1 (cf. § 60) sont reprises à l'exception des éléments suivants :
++ Le montant du plafond du crédit d'impôt est de 40 000 € par entreprise pour l'ensemble de la période de vingt-quatre mois mentionnée au IV de l'article 244 quater H du CGI, à l'exception des groupements d'intérêt économique mentionnés à l'article 239 quater du CGI lorsqu'ils répondent aux conditions aux conditions exposées au I-C § 20.
+- Le montant du plafond du crédit d'impôt est de 40 000 € par entreprise pour l'ensemble de la période de vingt-quatre mois mentionnée au IV de l'article 244 quater H du CGI, à l'exception des groupements d'intérêt économique mentionnés à l'article 239 quater du CGI lorsqu'ils répondent aux conditions aux conditions exposées au § 20.
++ - au niveau de chaque associé pour lequel ce plafond s'applique au montant cumulé des crédits d'impôt obtenus ; c'est-à-dire que le crédit d'impôt propre à chaque associé et la somme des crédits d'impôt correspondant à ses participations dans des sociétés de personnes ou groupements assimilés sont plafonnés à 40 000 € ou 80.000 € lorsque l'associé est un groupement d'intérêt économique répondant aux conditions exposées au I-C § 20 lui permettant de bénéficier du plafond spécifique de 80.000 €.
+- - au niveau de chaque associé pour lequel ce plafond s'applique au montant cumulé des crédits d'impôt obtenus ; c'est-à-dire que le crédit d'impôt propre à chaque associé et la somme des crédits d'impôt correspondant à ses participations dans des sociétés de personnes ou groupements assimilés sont plafonnés à 40 000 € ou 80.000 € lorsque l'associé est un groupement d'intérêt économique répondant aux conditions exposées au § 20 lui permettant de bénéficier du plafond spécifique de 80.000 €.
++ Lorsque les associés et membres de ces sociétés et groupements sont des personnes physiques, le V de l'article 244 quater H du CGI prévoit que seules celles qui participent à l'exploitation au sens du 1° bis de l'article 156 du CGI peuvent bénéficier du crédit d'impôt prospection commerciale.
+- Lorsque les associés et membres de ces sociétés et groupements sont des personnes physiques, le V de l'article 244 quater H du CGI prévoit que seules celles qui participent à l'exploitation au sens du 1° bis de l'article 156 du code précité peuvent bénéficier du crédit d'impôt prospection commerciale.
++ Les associations répondant à la définition des petites et moyennes entreprises (I-A § 10 du BOI-BIC-RICI-10-30-10) ayant pour membres des petites et moyennes entreprises et qui exposent des dépenses de prospection commerciale pour le compte de leurs membres peuvent bénéficier du crédit d'impôt prospection commerciale dans la limite du plafond spécifique de 80.000 € lorsqu'elles sont soumises à l'impôt sur les sociétés en vertu des dispositions du 1de l'article 206 du CGI. En revanche, lorsque l'association répond à la définition des petites et moyennes entreprises, est soumise à l'impôt sur les sociétés en vertu des dispositions du 1de l'article 206 du CGI mais que ses membres ne répondent pas à la définition des petites et moyennes entreprises, le plafond qui lui est applicable est le plafond de droit commun de 40.000 €.
+- Les associations répondant à la définition des petites et moyennes entreprises (cf. § 10 du BOI-BIC-RICI-10-30-10) ayant pour membres des petites et moyennes entreprises et qui exposent des dépenses de prospection commerciale pour le compte de leurs membres peuvent bénéficier du crédit d'impôt prospection commerciale dans la limite du plafond spécifique de 80.000 € lorsqu'elles sont soumises à l'impôt sur les sociétés en vertu des dispositions du 1de l'article 206 du CGI. En revanche, lorsque l'association répond à la définition des petites et moyennes entreprises, est soumise à l'impôt sur les sociétés en vertu des dispositions du 1de l'article 206 du CGI mais que ses membres ne répondent pas à la définition des petites et moyennes entreprises, le plafond qui lui est applicable est le plafond de droit commun de 4
+[...]",https://bofip.impots.gouv.fr/bofip/6477-PGP.html
+BOI-BIC-CHG-50-50-30__2016-08-03,entrainement,bruit,important,0.541,actu_formelle,0.8788,,"+ Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er juillet 2015 au 30 juin 2016.
+- Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er avril 2015 au 31 mars 2016.
+- 2ème trimestre 2015
+- 2ème trimestre 2015
+- 2,11 %
+- 2,11 %
++ 2ème trimestre 2016
++ 2ème trimestre 2016
++ 2,08 %
++ 2,08 %
++ Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 juin 2016 au 29 septembre 2016 inclusivement.
+- Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 31 mars 2016 au 29 juin 2016 inclusivement.
++ entre le 30 juin 2016 et le 30 juillet 2016
++ entre le 30 juin 2016 et le 30 juillet 2016
+- entre le 31 mars 2016 et le 29 avril 2016
+- entre le 31 mars 2016 et le 29 avril 2016
++ entre le 31 juillet 2016 et le 30 août 2016
++ entre le 31 juillet 2016 et le 30 août 2016
++ 2,12 %
++ 2,12 %
++ entre le 31 août 2016 et le 29 septembre 2016
++ entre le 31 août 2016 et le 29 septembre 2016
++ 2,12 %
++ 2,12 %
+- entre le 30 avril 2016 et le 30 mai 2016
+- entre le 30 avril 2016 et le 30 mai 2016
+- 2,14 %
+- 2,14 %
+- entre le 31 mai 2016 et le 29 juin 2016
+- entre le 31 mai 2016 et le 29 juin 2016
+- 2,15 %
+- 2,15 %",https://bofip.impots.gouv.fr/bofip/5505-PGP.html
+BOI-BIC-CHG-50-50-30__2016-11-02,entrainement,bruit,important,0.557,actu_formelle,0.8561,,"+ Les valeurs trimestrielles de ces taux effectifs moyens sont établies par la direction générale du Trésor et publiées dans les « avis divers » au Journal officiel de manière distincte au tableau fixant les taux de l’usure conformément aux dispositions codifiées de l'article L. 314-6 du code de la consommation à l'article L. 314-9 du code de la consommation et à l'article L. 313-5-1 du code monétaire et financier (CoMoFi) concernant l’usure.
++ Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er octobre 2015 au 30 septembre 2016.
+- Les valeurs trimestrielles de ces taux effectifs moyens sont établies par la direction générale du Trésor et publiées dans les « avis divers » au Journal officiel de manière distincte au tableau fixant les taux de l’usure conformément à l'article L. 313-3 du code de la consommation et à l'article L. 313-5-1 du code monétaire et financier (CoMoFi) concernant l’usure.
+- Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er juillet 2015 au 30 juin 2016.
+- 3ème trimestre 2015
+- 3ème trimestre 2015
+- 2,11 %
+- 2,11 %
++ 3ème trimestre 2016
++ 3ème trimestre 2016
++ 1,98 %
++ 1,98 %
++ Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 septembre 2016 au 30 décembre 2016 inclusivement.
+- Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 juin 2016 au 29 septembre 2016 inclusivement.
++ entre le 30 septembre 2016 et le 30 octobre 2016
++ entre le 30 septembre 2016 et le 30 octobre 2016
++ 2,09 %
++ 2,09 %
++ entre le 31 octobre 2016 et le 29 novembre 2016
++ entre le 31 octobre 2016 et le 29 novembre 2016
++ 2,08 %
++ 2,08 %
++ entre le 30 novembre 2016 et le 30 décembre 2016
++ entre le 30 novembre 2016 et le 30 décembre 2016
++ 2,07 %
++ 2,07 %
+- entre le 30 juin 2016 et le 30 juillet 2016
+- entre le 30 juin 2016 et le 30 juillet 2016
+- 2,13 %
+- 2,13 %
+- entre le 31 juillet 2016 et le 30 août 2016
+- entre le 31 juillet 2016 et le 30 août 2016
+- 2,12 %
+- 2,12 %
+- entre le 31 août 2016 et le 29 septembre 2016
+- entre le 31 août 2016 et le 29 septembre 2016
+- 2,12 %
+- 2,12 %",https://bofip.impots.gouv.fr/bofip/5505-PGP.html
+BOI-BIC-CESS-40__2013-07-15,entrainement,bruit,important,0.558,actu_formelle,0.6429,,"+ L'article 201 du Code général des impôts (CGI) dispose que les contribuables doivent aviser l'administration de la cession ou de la cessation de leur entreprise et fournir certains renseignements dans un délai de quarante-cinq jours ainsi qu'une déclaration de leurs bénéfices et plus-values imposables dans un délai de soixante jours. Ces délais commencent à courir :
++ - lorsqu'il s'agit de la vente ou de la cession d'un fonds de commerce, du jour où la vente ou la cession a été publiée dans un journal d'annonces légales, conformément aux prescriptions de l'article L. 141-12 du code de commerce ;
+- L'article 201 du Code général des impôts (CGI) dispose que les contribuables doivent aviser l'administration de la cession ou de la cessation de leur entreprise, fournir certains renseignements et une déclaration de leurs bénéfices et plus-values imposables, dans un délai de soixante jours qui commence à courir :
+- - lorsqu'il s'agit de la vente ou de la cession d'un fonds de commerce, du jour où la vente ou la cession a été publiée dans un journal d'annonces légales, conformément aux prescriptions de l'article L 141-12 du code de commerce ;
++ Le 4 de l'article 201 du CGI prévoit, d'autre part, que dans le cas de décès de l'exploitant, la déclaration doit être souscrite par les ayants droit du défunt dans les six mois de la date du décès.
++ Avant d'examiner les règles de computation de ces délais particuliers, dans les quatre cas envisagés ci-dessus ainsi que dans les deux situations spécifiques de changement de régime fiscal d'une EARL (entreprise agricole à responsabilité limitée) ainsi que d'option pour l'assujettissement à l'impôt sur les sociétés d'une société civile, il convient de préciser qu'il s'agit là de délais non francs. C'est ainsi, notamment, que dans le cas de vente ou cession d'un fonds de commerce, la déclaration doit parvenir avant l'expiration du trentième jour suivant celui où la cession a été publiée pour la première fois dans un journal d'annonces légales.
+- L'article 201-4 du CGI prévoit, d'autre part, que dans le cas de décès de l'exploitant, la déclaration doit être souscrite par les ayants droit du défunt dans les six mois de la date du décès.
+- Avant d'examiner les règles de computation de ces délais particuliers, dans les quatre cas envisagés ci-dessus ainsi que dans les deux situations spécifiques de changement de régime fiscal d'une EARL ainsi que d'option pour l'assujettissement à l'impôt sur les sociétés d'une société civile, il convient de préciser qu'il s'agit là de délais non francs. C'est ainsi, notamment, que dans le cas de vente ou cession d'un fonds de commerce, la déclaration doit parvenir avant l'expiration du trentième jour suivant celui où la cession a été publiée pour la première fois dans un journal d'annonces légales.
++ Il résulte de l'article L. 141-12 et suivants du code de commerce que toute vente ou cession de fonds de commerce consentie même sous condition ou sous la forme d'un autre contrat, ainsi que toute attribution de fonds de commerce par partage ou licitation, doit être dans la quinzaine de sa date, publiée à la diligence de l'acquéreur, sous la forme d'extrait ou d'avis dans un journal habilité à recevoir les annonces légales, dans l'arrondissement ou le département dans lequel le fonds est exploité. En ce qui concerne les fonds forains, le lieu d'exploitation est celui où le vendeur est inscrit au registre du commerce.
+- Il résulte de l'article L 141-12 et suivants du code de commerce que toute vente ou cession de fonds de commerce consentie même sous condition ou sous la forme d'un autre contrat, ainsi que toute attribution de fonds de commerce par partage ou licitation, doit être dans la quinzaine de sa date, publiée à la diligence de l'acquéreur, sous la forme d'extrait ou d'avis dans un journal habilité à recevoir les annonces légales, dans l'arrondissement ou le département dans lequel le fonds est exploité. En ce qui concerne les fonds forains, le lieu d'exploitation est celui où le vendeur est inscrit au registre du commerce.
++ Le délai de déclaration en cas de vente ou cession de fonds de commerce part de la première insertion, dans un journal d'annonces légales, de l'annonce concernant la vente du fonds et non de la deuxième insertion prévue par la loi de 1909 (CE, arrêt du 10 février 1933, req. n° 15974).
++ Lorsque la cession d'un fonds de commerce n'a pas été publiée contrairement aux dispositions précitées, le délai imparti au cédant pour souscrire sa déclaration de bénéfices commence à courir de la date d'expiration du délai de quinze jours dans lequel la publication de la cession aurait dû être effectuée (CE, arrêt du 5 juillet 1944, req. n° 68355, et CE arrêt du 12 mars 1965, req. n° 62739).
+- Le délai de déclaration en cas de vente ou cession de fonds de commerce part de la première insertion, dans un journal d'annonces légales, de l'annonce concernant la vente du fonds et non de la deuxième insertion prévue par la loi de 1909 (CE, arrêt du 10 février 1933, req. n° 15974, RO 5964).
+- Lorsque la cession d'un fonds de commerce n'a pas été publiée contrairement aux dispositions précitées, le délai imparti au cédant pour souscrire sa déclaration de bénéfices commence à courir de la date d'expiration du délai de quinze jours dans lequel la publication de la cession aurait dû être effectuée (CE, arrêts du 5 juillet 1944, req. n° 68355, RO, p. 155 et du 12 mars 1965, req. n° 62739, RO, p. 313).
+- Décès d'un associé et cession de ses droits à l'associé survivant.
++ Le délai a été porté à soixante jours par l'article 87 de la loi n°87-1060 du 30 décembre 1987 de finances pour 1988.
+- Remarque : Le délai a été porté à soixante jours ( article 87 de la loi de finances n°87-1060 du 30 décembre 1987 pour 1988).
+- Entrée en jouissance postérieure à la publication de l'acte de cession
++ L'article 201 du CGI prévoit, en ce qui concerne les opérations de cession portant sur des entreprises autres que celles visées au I-A-1-a § 40 et 
+[...]",https://bofip.impots.gouv.fr/bofip/3715-PGP.html
+BOI-BIC-CHG-50-50-30__2016-06-01,entrainement,bruit,important,0.566,actu_formelle,0.8636,,"+ Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er avril 2015 au 31 mars 2016.
+- Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er janvier 2015 au 31 décembre 2015.
+- 1er trimestre 2015
+- 1er trimestre 2015
+- 2,26 %
+- 2,26 %
++ 4ème trimestre 2015
++ 4ème trimestre 2015
+- 4éme trimestre 2015
+- 4éme trimestre 2015
++ 1er trimestre 2016
++ 1er trimestre 2016
++ 2,19 %
++ 2,19 %
++ Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 31 mars 2016 au 29 juin 2016 inclusivement.
+- Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 31 décembre 2015 au 30 mars 2016 inclusivement.
++ entre le 31 mars 2016 et le 29 avril 2016
++ entre le 31 mars 2016 et le 29 avril 2016
++ 2,13 %
++ 2,13 %
++ entre le 30 avril 2016 et le 30 mai 2016
++ entre le 30 avril 2016 et le 30 mai 2016
++ 2,14 %
++ 2,14 %
++ entre le 31 mai 2016 et le 29 juin 2016
++ entre le 31 mai 2016 et le 29 juin 2016
+- entre le 31 décembre 2015 et le 30 janvier 2016
+- entre le 31 décembre 2015 et le 30 janvier 2016
+- entre le 31 janvier 2016 et le 28 février 2016
+- entre le 31 janvier 2016 et le 28 février 2016
+- 2,14 %
+- 2,14 %
+- entre le 29 février 2016 et le 30 mars 2016
+- entre le 29 février 2016 et le 30 mars 2016
+- 2,13 %
+- 2,13 %",https://bofip.impots.gouv.fr/bofip/5505-PGP.html
+BOI-BIC-CHG-50-50-30__2017-02-01,entrainement,bruit,important,0.576,actu_formelle,0.8636,,"+ Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er janvier 2016 au 31 décembre 2016.
+- Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er octobre 2015 au 30 septembre 2016.
+- 4ème trimestre 2015
+- 4ème trimestre 2015
+- 2,12 %
+- 2,12 %
++ 4ème trimestre 2016
++ 4ème trimestre 2016
++ 1,85 %
++ 1,85 %
++ Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 31 décembre 2016 au 30 mars 2017 inclusivement.
+- Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 septembre 2016 au 30 décembre 2016 inclusivement.
++ entre le 31 décembre 2016 et le 30 janvier 2017
++ entre le 31 décembre 2016 et le 30 janvier 2017
++ 2,03 %
++ 2,03 %
++ entre le 31 janvier 2017 et le 27 février 2017
++ entre le 31 janvier 2017 et le 27 février 2017
++ 2,00 %
++ 2,00 %
++ entre le 28 février 2017 et le 30 mars 2017
++ entre le 28 février 2017 et le 30 mars 2017
++ 1,97 %
++ 1,97 %
+- entre le 30 septembre 2016 et le 30 octobre 2016
+- entre le 30 septembre 2016 et le 30 octobre 2016
+- 2,09 %
+- 2,09 %
+- entre le 31 octobre 2016 et le 29 novembre 2016
+- entre le 31 octobre 2016 et le 29 novembre 2016
+- 2,08 %
+- 2,08 %
+- entre le 30 novembre 2016 et le 30 décembre 2016
+- entre le 30 novembre 2016 et le 30 décembre 2016
+- 2,07 %
+- 2,07 %",https://bofip.impots.gouv.fr/bofip/5505-PGP.html
+BOI-BIC-CHG-50-50-30__2014-01-22,entrainement,bruit,important,0.587,actu_formelle,0.8636,,"+ Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er janvier 2013 au 31 décembre 2013.
+- Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er octobre 2012 au 30 septembre 2013.
+- 4ème trimestre 2012
+- 4ème trimestre 2012
+- 3,01 %
+- 3,01 %
++ 4ème trimestre 2013
++ 4ème trimestre 2013
++ 2,82 %
++ 2,82 %
++ Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 31 décembre 2013 au 30 mars 2014 inclusivement.
+- Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 septembre 2013 au 30 décembre 2013 inclusivement.
++ entre le 31 décembre 2013 et le 30 janvier 2014
++ entre le 31 décembre 2013 et le 30 janvier 2014
++ 2,79 %
++ 2,79 %
++ entre le 31 janvier 2014 et le 27 février 2014
++ entre le 31 janvier 2014 et le 27 février 2014
++ 2,79 %
++ 2,79 %
++ entre le 28 février 2014 et le 30 mars 2014
++ entre le 28 février 2014 et le 30 mars 2014
++ 2,79 %
++ 2,79 %
+- entre le 30 septembre 2013 et le 30 octobre 2013
+- entre le 30 septembre 2013 et le 30 octobre 2013
+- 2,84 %
+- 2,84 %
+- entre le 31 octobre 2013 et le 29 novembre 2013
+- entre le 31 octobre 2013 et le 29 novembre 2013
+- 2,82 %
+- 2,82 %
+- entre le 30 novembre 2013 et le 30 décembre 2013
+- entre le 30 novembre 2013 et le 30 décembre 2013
+- 2,80 %
+- 2,80 %",https://bofip.impots.gouv.fr/bofip/5505-PGP.html
+BOI-BIC-CHG-50-50-30__2015-08-05,entrainement,bruit,important,0.596,actu_formelle,0.8636,,"+ Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er juillet 2014 au 30 juin 2015.
+- Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er avril 2014 au 31 mars 2015.
+- 2ème trimestre 2014
+- 2ème trimestre 2014
+- 2,93 %
+- 2,93 %
++ 2éme trimestre 2015
++ 2éme trimestre 2015
++ 2,11%
++ 2,11%
++ Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 juin 2015 au 29 septembre 2015 inclusivement.
+- Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 31 mars 2015 au 29 juin 2015 inclusivement.
++ entre le 30 juin 2015 et le 30 juillet 2015
++ entre le 30 juin 2015 et le 30 juillet 2015
++ 2,42 %
++ 2,42 %
++ entre le 31 juillet 2015 et le 30 août 2015
++ entre le 31 juillet 2015 et le 30 août 2015
++ 2,36 %
++ 2,36 %
++ entre le 31 août 2015 et le 29 septembre 2015
++ entre le 31 août 2015 et le 29 septembre 2015
++ 2,30 %
++ 2,30 %
+- entre le 31 mars 2015 et le 29 avril 2015
+- entre le 31 mars 2015 et le 29 avril 2015
+- 2,62 %
+- 2,62 %
+- entre le 30 avril 2015 et le 30 mai 2015
+- entre le 30 avril 2015 et le 30 mai 2015
+- 2,57 %
+- 2,57 %
+- entre le 31 mai 2015 et le 29 juin 2015
+- entre le 31 mai 2015 et le 29 juin 2015
+- 2,51 %
+- 2,51 %",https://bofip.impots.gouv.fr/bofip/5505-PGP.html
+BOI-BIC-CHG-50-50-30__2017-11-08,entrainement,bruit,important,0.597,actu_formelle,0.8626,,"+ Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er octobre 2016 au 30 septembre 2017.
+- Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er juillet 2016 au 30 juin 2017.
+- 3ème trimestre 2016
+- 3ème trimestre 2016
+- 1,98 %
+- 1,98 %
++ 3ème trimestre 2017
++ 3ème trimestre 2017
++ 1,59 %
++ 1,59 %
++ Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 septembre 2017 au 30 décembre 2017 inclusivement.
+- Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 juin 2017 au 29 septembre 2017 inclusivement.
++ entre le 30 septembre 2017 et le 30 octobre 2017
++ entre le 30 septembre 2017 et le 30 octobre 2017
++ 1,73 %
++ 1,73 %
++ entre le 31 octobre 2017 et le 29 novembre 2017
++ entre le 31 octobre 2017 et le 29 novembre 2017
++ 1,71 %
++ 1,71 %
++ entre le 30 novembre 2017 et le 30 décembre 2017
++ entre le 30 novembre 2017 et le 30 décembre 2017
++ 1,69 %
++ 1,69 %
+- entre le 30 juin 2017 et le 30 juillet 2017
+- entre le 30 juin 2017 et le 30 juillet 2017
+- 1,83 %
+- 1,83 %
+- entre le 31 juillet 2017 et le 30 août 2017
+- entre le 31 juillet 2017 et le 30 août 2017
+- 1,80 %
+- 1,80 %
+- entre le 31 août 2017 et le 29 septembre 2017
+- entre le 31 août 2017 et le 29 septembre 2017
+- 1,78 %
+- 1,78 %",https://bofip.impots.gouv.fr/bofip/5505-PGP.html
+BOI-BIC-CHG-50-50-30__2016-02-03,entrainement,bruit,important,0.605,actu_formelle,0.8485,,"+ Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er janvier 2015 au 31 décembre 2015.
+- Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er octobre 2014 au 30 septembre 2015.
+- 4ème trimestre 2014
+- 4ème trimestre 2014
+- 2,51 %
+- 2,51 %
++ 3ème trimestre 2015
++ 3ème trimestre 2015
+- 3éme trimestre 2015
+- 3éme trimestre 2015
++ 4éme trimestre 2015
++ 4éme trimestre 2015
++ 2,12 %
++ 2,12 %
++ Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 31 décembre 2015 au 30 mars 2016 inclusivement.
+- Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 septembre 2015 au 30 décembre 2015 inclusivement.
++ entre le 31 décembre 2015 et le 30 janvier 2016
++ entre le 31 décembre 2015 et le 30 janvier 2016
++ 2,15 %
++ 2,15 %
++ entre le 31 janvier 2016 et le 28 février 2016
++ entre le 31 janvier 2016 et le 28 février 2016
++ 2,14 %
++ 2,14 %
++ entre le 29 février 2016 et le 30 mars 2016
++ entre le 29 février 2016 et le 30 mars 2016
++ 2,13 %
++ 2,13 %
+- entre le 30 septembre 2015 et le 30 octobre 2015
+- entre le 30 septembre 2015 et le 30 octobre 2015
+- 2,25 %
+- 2,25 %
+- entre le 31 octobre 2015 et le 29 novembre 2015
+- entre le 31 octobre 2015 et le 29 novembre 2015
+- 2,21 %
+- 2,21 %
+- entre le 30 novembre 2015 et le 30 décembre 2015
+- entre le 30 novembre 2015 et le 30 décembre 2015
+- 2,18 %
+- 2,18 %",https://bofip.impots.gouv.fr/bofip/5505-PGP.html
+BOI-BIC-CHG-50-50-30__2014-07-09,entrainement,bruit,important,0.609,actu_formelle,0.8636,,"+ Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er juillet 2013 au 30 juin 2014.
+- Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er avril 2013 au 31 mars 2014.
+- 2ème trimestre 2013
+- 2ème trimestre 2013
+- 2,72 %
+- 2,72 %
++ 2ème trimestre 2014
++ 2ème trimestre 2014
++ 2,93 %
++ 2,93 %
++ Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 juin 2014 au 29 septembre 2014 inclusivement.
+- Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 31 mars 2014 au 29 juin 2014 inclusivement.
++ entre le 30 juin 2014 et le 30 juillet 2014
++ entre le 30 juin 2014 et le 30 juillet 2014
++ 2,88 %
++ 2,88 %
++ entre le 31 juillet 2014 et le 30 août 2014
++ entre le 31 juillet 2014 et le 30 août 2014
++ 2,89 %
++ 2,89 %
++ entre le 31 août 2014 et le 29 septembre 2014
++ entre le 31 août 2014 et le 29 septembre 2014
++ 2,90 %
++ 2,90 %
+- entre le 31 mars 2014 et le 29 avril 2014
+- entre le 31 mars 2014 et le 29 avril 2014
+- 2,82 %
+- 2,82 %
+- entre le 30 avril 2014 et le 30 mai 2014
+- entre le 30 avril 2014 et le 30 mai 2014
+- 2,84 %
+- 2,84 %
+- entre le 31 mai 2014 et le 29 juin 2014
+- entre le 31 mai 2014 et le 29 juin 2014
+- 2,86 %
+- 2,86 %",https://bofip.impots.gouv.fr/bofip/5505-PGP.html
+BOI-BIC-CHG-50-50-30__2018-11-07,entrainement,bruit,important,0.61,actu_formelle,0.8626,,"+ Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er octobre 2017 au 30 septembre 2018.
+- Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er juillet 2017 au 30 juin 2018.
+- 3ème trimestre 2017
+- 3ème trimestre 2017
+- 1,59 %
+- 1,59 %
++ 3ème trimestre 2018
++ 3ème trimestre 2018
++ 1,47 %
++ 1,47 %
++ Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 septembre 2018 au 30 décembre 2018 inclusivement.
+- Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 juin 2018 au 29 septembre 2018 inclusivement.
++ entre le 30 septembre 2018 et le 30 octobre 2018
++ entre le 30 septembre 2018 et le 30 octobre 2018
++ 1,53 %
++ 1,53 %
++ entre le 31 octobre 2018 et le 29 novembre 2018
++ entre le 31 octobre 2018 et le 29 novembre 2018
++ 1,52 %
++ 1,52 %
++ entre le 30 novembre 2018 et le 30 décembre 2018
++ entre le 30 novembre 2018 et le 30 décembre 2018
++ 1,51 %
++ 1,51 %
+- entre le 30 juin 2018 et le 30 juillet 2018
+- entre le 30 juin 2018 et le 30 juillet 2018
+- 1,56 %
+- 1,56 %
+- entre le 31 juillet 2018 et le 30 août 2018
+- entre le 31 juillet 2018 et le 30 août 2018
+- 1,55 %
+- 1,55 %
+- entre le 31 août 2018 et le 29 septembre 2018
+- entre le 31 août 2018 et le 29 septembre 2018
+- 1,55 %
+- 1,55 %",https://bofip.impots.gouv.fr/bofip/5505-PGP.html
+BOI-BIC-CHG-50-50-30__2015-05-06,entrainement,bruit,important,0.628,actu_formelle,0.8636,,"+ Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er avril 2014 au 31 mars 2015.
+- Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er janvier 2014 au 31 décembre 2014.
+- 1er trimestre 2014
+- 1er trimestre 2014
+- 2,94 %
+- 2,94 %
++ 1er trimestre 2015
++ 1er trimestre 2015
++ 2,26 %
++ 2,26 %
++ Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 31 mars 2015 au 29 juin 2015 inclusivement.
+- Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 31 décembre 2014 au 30 mars 2015 inclusivement.
++ entre le 31 mars 2015 et le 29 avril 2015
++ entre le 31 mars 2015 et le 29 avril 2015
++ 2,62 %
++ 2,62 %
++ entre le 30 avril 2015 et le 30 mai 2015
++ entre le 30 avril 2015 et le 30 mai 2015
++ 2,57 %
++ 2,57 %
++ entre le 31 mai 2015 et le 29 juin 2015
++ entre le 31 mai 2015 et le 29 juin 2015
++ 2,51 %
++ 2,51 %
+- entre le 31 décembre 2014 et le 30 janvier 2015
+- entre le 31 décembre 2014 et le 30 janvier 2015
+- 2,79 %
+- 2,79 %
+- entre le 31 janvier 2015 et le 27 février 2015
+- entre le 31 janvier 2015 et le 27 février 2015
+- 2,76 %
+- 2,76 %
+- entre le 28 février 2015 et le 30 mars 2015
+- entre le 28 février 2015 et le 30 mars 2015
+- 2,72 %
+- 2,72 %",https://bofip.impots.gouv.fr/bofip/5505-PGP.html
+BOI-BIC-CHG-50-50-30__2013-10-25,entrainement,bruit,important,0.63,actu_formelle,0.8636,,"+ Les valeurs trimestrielles de ces taux effectifs moyens sont établies par la direction générale du Trésor et publiées dans les «avis divers» au Journal officiel de manière distincte au tableau fixant les taux de l’usure conformément aux articles L. 313-3 du code de la consommation et L. 313-5-1 du code monétaire et financier (Comofi) concernant l’usure.
++ Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er octobre 2012 au 30 septembre 2013.
+- Les valeurs trimestrielles de ces taux effectifs moyens sont établies par la direction générale du Trésor et publiées dans les «avis divers» au Journal officiel de manière distincte au tableau fixant les taux de l’usure conformément aux articles L.313-3 du code de la consommation et L.313-5-1 du code monétaire et financier (Comofi) concernant l’usure.
+- Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er juillet 2012 au 30 juin 2013.
+- 3ème trimestre 2012
+- 3ème trimestre 2012
+- 3,07 %
+- 3,07 %
++ 3ème trimestre 2013
++ 3ème trimestre 2013
++ 2,81 %
++ 2,81 %
++ Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 septembre 2013 au 30 décembre 2013 inclusivement.
+- Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 juin 2013 au 29 septembre 2013 inclusivement.
++ entre le 30 septembre 2013 et le 30 octobre 2013
++ entre le 30 septembre 2013 et le 30 octobre 2013
+- entre le 30 juin 2013 et le 30 juillet 2013
+- entre le 30 juin 2013 et le 30 juillet 2013
+- 2,90 %
+- 2,90 %
+- entre le 31 juillet 2013 et le 30 août 2013
+- entre le 31 juillet 2013 et le 30 août 2013
+- 2,87 %
+- 2,87 %
+- entre le 31 août 2013 et le 29 septembre 2013
+- entre le 31 août 2013 et le 29 septembre 2013
++ entre le 31 octobre 2013 et le 29 novembre 2013
++ entre le 31 octobre 2013 et le 29 novembre 2013
++ 2,82 %
++ 2,82 %
++ entre le 30 novembre 2013 et le 30 décembre 2013
++ entre le 30 novembre 2013 et le 30 décembre 2013
++ 2,80 %
++ 2,80 %
++ Les flux de trésorerie doivent avoir lieu dans le cadre d'un accord conventionnel de centralisation de la gestion de la trésorerie au niveau d'un groupe de sociétés auquel peuvent seules adhérer celles qui sont contrôlées directement ou indirectement, au sens du 3° de l'article L. 511-7 du code monétaire et financier, par une même société, ainsi que cette société elle-même.
+- Les flux de trésorerie doivent avoir lieu dans le cadre d'un accord conventionnel de centralisation de la gestion de la trésorerie au niveau d'un groupe de sociétés auquel peuvent seules adhérer celles qui sont contrôlées directement ou indirectement, au sens du 3° de l'article L.511-7 du code monétaire et financier, par une même société, ainsi que cette société elle-même.",https://bofip.impots.gouv.fr/bofip/5505-PGP.html
+BOI-BIC-CHG-50-50-30__2013-07-18,entrainement,bruit,important,0.657,actu_formelle,0.8358,,"+ Remarque : Pour plus de précisions sur le mécanisme de lutte contre la sous-capitalisation prévu à l’article 212 du CGI, il convient de se rapporter au BOI-IS-BASE-35-20.
+- Remarque : Pour plus de précisions sur le mécanisme de lutte contre la sous-capitalisation prévu à l’article 212 du CGI, il convient de se rapporter au BOI-IS-BASE-30-30.
++ Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er juillet 2012 au 30 juin 2013.
+- Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er avril 2012 au 31 mars 2013.
+- 2ème trimestre 2012
+- 2ème trimestre 2012
+- 3,47 %
+- 3,47 %
++ 2ème trimestre 2013
++ 2ème trimestre 2013
++ 2,72 %
++ 2,72 %
++ Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 juin 2013 au 29 septembre 2013 inclusivement.
+- Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 31 mars 2013 au 29 juin 2013 inclusivement.
++ entre le 30 juin 2013 et le 30 juillet 2013
++ entre le 30 juin 2013 et le 30 juillet 2013
++ 2,90 %
++ 2,90 %
++ entre le 31 juillet 2013 et le 30 août 2013
++ entre le 31 juillet 2013 et le 30 août 2013
++ 2,87 %
++ 2,87 %
++ entre le 31 août 2013 et le 29 septembre 2013
++ entre le 31 août 2013 et le 29 septembre 2013
++ 2,84 %
++ 2,84 %
+- entre le 31 mars 2013 et le 29 avril 2013
+- entre le 31 mars 2013 et le 29 avril 2013
+- 3,09 %
+- 3,09 %
+- entre le 30 avril 2013 et le 30 mai 2013
+- entre le 30 avril 2013 et le 30 mai 2013
+- 3,04 %
+- 3,04 %
+- entre le 31 mai 2013 et le 29 juin 2013
+- entre le 31 mai 2013 et le 29 juin 2013
+- 2,98 %
+- 2,98 %
++ (150 à 190)
+- (150)
+- (160)
+- (170)
+- (180)
+- (190)",https://bofip.impots.gouv.fr/bofip/5505-PGP.html
+BOI-BIC-CHG-50-50-30__2014-10-03,entrainement,bruit,important,0.657,actu_formelle,0.8561,,"+ Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er octobre 2013 au 30 septembre 2014.
+- Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er juillet 2013 au 30 juin 2014.
+- 3ème trimestre 2013
+- 3ème trimestre 2013
+- 2,81 %
+- 2,81 %
++ 3ème trimestre 2014
++ 3ème trimestre 2014
++ 2,79 %
++ 2,79 %
++ Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 septembre 2014 au 30 décembre 2014 inclusivement.
+- Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 juin 2014 au 29 septembre 2014 inclusivement.
++ entre le 30 septembre 2014 et le 30 octobre 2014
++ entre le 30 septembre 2014 et le 30 octobre 2014
++ 2,87 %
++ 2,87 %
++ entre le 31 octobre 2014 et le 29 novembre 2014
++ entre le 31 octobre 2014 et le 29 novembre 2014
++ 2,87 %
++ 2,87 %
++ entre le 30 novembre 2014 et le 30 décembre 2014
++ entre le 30 novembre 2014 et le 30 décembre 2014
++ 2,87 %
++ 2,87 %
+- entre le 30 juin 2014 et le 30 juillet 2014
+- entre le 30 juin 2014 et le 30 juillet 2014
+- 2,88 %
+- 2,88 %
+- entre le 31 juillet 2014 et le 30 août 2014
+- entre le 31 juillet 2014 et le 30 août 2014
+- 2,89 %
+- 2,89 %
+- entre le 31 août 2014 et le 29 septembre 2014
+- entre le 31 août 2014 et le 29 septembre 2014
+- 2,90 %
+- 2,90 %
++ Il convient d'appliquer la formule prévue pour les exercices comptables ne coïncidant pas avec l'année civile telle qu'elle est indiquée au I-A-2 § 70. Dans ce cas, M2 correspond au nombre de mois entiers compris entre le début du dernier trimestre civil dont le taux est connu et la clôture de l'exercice comptable, le dénominateur étant égal au nombre de mois de l'exercice comptable.
+- Il convient d'appliquer la formule prévue pour les exercices comptables ne coïncidant pas avec l'année civile telle qu'elle est indiquée au I-A-2 §70. Dans ce cas, M2 correspond au nombre de mois entiers compris entre le début du dernier trimestre civil dont le taux est connu et la clôture de l'exercice comptable, le dénominateur étant égal au nombre de mois de l'exercice comptable.",https://bofip.impots.gouv.fr/bofip/5505-PGP.html
+BOI-BIC-CHG-50-50-30__2019-01-23,entrainement,bruit,important,0.665,actu_formelle,0.8626,,"+ Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er janvier 2018 au 31 décembre 2018.
+- Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er octobre 2017 au 30 septembre 2018.
+- 4ème trimestre 2017
+- 4ème trimestre 2017
+- 1,59 %
+- 1,59 %
++ 4ème trimestre 2018
++ 4ème trimestre 2018
++ 1,36 %
++ 1,36 %
++ Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 31 décembre 2018 au 30 mars 2019 inclusivement.
+- Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 septembre 2018 au 30 décembre 2018 inclusivement.
++ entre le 31 décembre 2018 et le 30 janvier 2019
++ entre le 31 décembre 2018 et le 30 janvier 2019
++ 1,47 %
++ 1,47 %
++ entre le 31 janvier 2019 et le 27 février 2019
++ entre le 31 janvier 2019 et le 27 février 2019
++ 1,46 %
++ 1,46 %
++ entre le 28 février 2019 et le 30 mars 2019
++ entre le 28 février 2019 et le 30 mars 2019
++ 1,44 %
++ 1,44 %
+- entre le 30 septembre 2018 et le 30 octobre 2018
+- entre le 30 septembre 2018 et le 30 octobre 2018
+- 1,53 %
+- 1,53 %
+- entre le 31 octobre 2018 et le 29 novembre 2018
+- entre le 31 octobre 2018 et le 29 novembre 2018
+- 1,52 %
+- 1,52 %
+- entre le 30 novembre 2018 et le 30 décembre 2018
+- entre le 30 novembre 2018 et le 30 décembre 2018
+- 1,51 %
+- 1,51 %",https://bofip.impots.gouv.fr/bofip/5505-PGP.html
+BOI-BIC-CHG-50-50-30__2015-02-04,entrainement,bruit,important,0.666,actu_formelle,0.8333,,"+ Les valeurs trimestrielles de ces taux effectifs moyens sont établies par la direction générale du Trésor et publiées dans les «avis divers» au Journal officiel de manière distincte au tableau fixant les taux de l’usure conformément à l'article L. 313-3 du code de la consommation et à l'article L. 313-5-1 du code monétaire et financier (CoMoFi) concernant l’usure.
++ Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er janvier 2014 au 31 décembre 2014.
+- Les valeurs trimestrielles de ces taux effectifs moyens sont établies par la direction générale du Trésor et publiées dans les «avis divers» au Journal officiel de manière distincte au tableau fixant les taux de l’usure conformément à l'article L. 313-3 du code de la consommation et à l' article L. 313-5-1 du code monétaire et financier (CoMoFi) concernant l’usure.
+- Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er octobre 2013 au 30 septembre 2014.
++ Taux effectif moyen pratiqué par les établissements de crédit pour les prêts à taux variable aux entreprises d'une durée initiale supérieure à deux ans
+- Taux effectif moyen pratiqué par les établissements de crédit pour les prêts à taux variable aux entreprises d'une durée initiale supérieure a deux ans
++ d'une durée initiale supérieure à deux ans
+- d'une durée initiale supérieure a deux ans
+- 4ème trimestre 2013
+- 4ème trimestre 2013
+- 2,82 %
+- 2,82 %
++ 4ème trimestre 2014
++ 4ème trimestre 2014
++ 2,51 %
++ 2,51 %
++ Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 31 décembre 2014 au 30 mars 2015 inclusivement.
+- Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 septembre 2014 au 30 décembre 2014 inclusivement.
++ entre le 31 décembre 2014 et le 30 janvier 2015
++ entre le 31 décembre 2014 et le 30 janvier 2015
++ 2,79 %
++ 2,79 %
++ entre le 31 janvier 2015 et le 27 février 2015
++ entre le 31 janvier 2015 et le 27 février 2015
++ 2,76 %
++ 2,76 %
++ entre le 28 février 2015 et le 30 mars 2015
++ entre le 28 février 2015 et le 30 mars 2015
++ 2,72 %
++ 2,72 %
+- entre le 30 septembre 2014 et le 30 octobre 2014
+- entre le 30 septembre 2014 et le 30 octobre 2014
+- 2,87 %
+- 2,87 %
+- entre le 31 octobre 2014 et le 29 novembre 2014
+- entre le 31 octobre 2014 et le 29 novembre 2014
+- 2,87 %
+- 2,87 %
+- entre le 30 novembre 2014 et le 30 décembre 2014
+- entre le 30 novembre 2014 et le 30 décembre 2014
+- 2,87 %
+- 2,87 %
++ Les flux de trésorerie doivent avoir lieu dans le cadre d'un accord conventionnel de centralisation de la gestion de la trésorerie au niveau d'un groupe de sociétés auquel peuvent seules adhérer celles qui sont contrôlées directement ou indirectement, au sens du 3° de l'article L. 511-7 du CoMoFi, par une même société, ainsi que cette société elle-même.
+- Les flux de trésorerie doivent avoir lieu dans le cadre d'un accord conventionnel de centralisation de la gestion de la trésorerie au niveau d'un groupe de sociétés auquel peuvent seules adhérer celles qui sont contrôlées directement ou indirectement, au sens du 3° de l'article L. 511-7 du code monétaire et financier, par une même société, ainsi que cette société elle-même.",https://bofip.impots.gouv.fr/bofip/5505-PGP.html
+BOI-BIC-CHG-50-50-30__2020-01-08,entrainement,bruit,important,0.671,actu_formelle,0.845,,"+ Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er janvier 2019 au 31 décembre 2019.
+- Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er octobre 2018 au 30 septembre 2019.
+- 4ème trimestre 2018
+- 4ème trimestre 2018
+- 1,36 %
+- 1,36 %
++ 1,32 %
++ 1,32 %
++ 4ème trimestre 2019
++ 4ème trimestre 2019
++ 1,27 %
++ 1,27 %
++ Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 31 décembre 2019 au 30 mars 2020 inclusivement.
+- 1,32%
+- 1,32%
+- Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 septembre 2019 au 30 décembre 2019 inclusivement.
++ entre le 31 décembre 2019 et le 30 janvier 2020
++ entre le 31 décembre 2019 et le 30 janvier 2020
++ 1,32 %
++ 1,32 %
++ entre le 31 janvier 2020 et le 28 février 2020
++ entre le 31 janvier 2020 et le 28 février 2020
++ 1,32 %
++ 1,32 %
++ entre le 29 février 2020 et le 30 mars 2020
++ entre le 29 février 2020 et le 30 mars 2020
++ 1,31 %
++ 1,31 %
+- entre le 30 septembre 2019 et le 30 octobre 2019
+- entre le 30 septembre 2019 et le 30 octobre 2019
+- 1,35 %
+- 1,35 %
+- entre le 31 octobre 2019 et le 29 novembre 2019
+- entre le 31 octobre 2019 et le 29 novembre 2019
+- 1,34 %
+- 1,34 %
+- entre le 30 novembre 2019 et le 30 décembre 2019
+- entre le 30 novembre 2019 et le 30 décembre 2019
+- 1,34 %
+- 1,34 %",https://bofip.impots.gouv.fr/bofip/5505-PGP.html
+BOI-BIC-CHG-50-50-30__2013-01-24,entrainement,bruit,important,0.677,actu_formelle,0.8296,,"+ Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er janvier 2012 au 31 décembre 2012.
+- Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er octobre 2011 au 30 septembre 2012.
++ Taux effectif moyen pratiqué par les établissements de crédit pour les prêts à taux variable aux entreprises d'une durée initiale supérieure a deux ans
++ Taux effectif moyen pratiqué par les établissements de crédit pour les prêts à taux variable aux entreprises d'une durée initiale supérieure a deux ans
+- Taux effectif moyen pratique par les établissements de crédit pour les prêts à taux variable aux entreprises d'une durée initiale supérieure a deux ans
+- Taux effectif moyen pratique par les établissements de crédit pour les prêts à taux variable aux entreprises d'une durée initiale supérieure a deux ans
+- 4ème trimestre 2011
+- 4ème trimestre 2011
+- 4,09 %
+- 4,09 %
++ 4ème trimestre 2012
++ 4ème trimestre 2012
++ 3,01 %
++ 3,01 %
++ Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 31 décembre 2012 au 30 mars 2013 inclusivement.
+- Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 septembre 2012 au 30 décembre 2012 inclusivement.
++ entre le 31 décembre 2012 et le 30 janvier 2013
++ entre le 31 décembre 2012 et le 30 janvier 2013
++ 3,39 %
++ 3,39 %
++ entre le 31 janvier 2013 et le 27 février 2013
++ entre le 31 janvier 2013 et le 27 février 2013
++ 3,31 %
++ 3,31 %
++ entre le 28 février 2013 et le 30 mars 2013
++ entre le 28 février 2013 et le 30 mars 2013
++ 3,22 %
++ 3,22 %
+- entre le 30 septembre 2012 et le 30 octobre 2012
+- entre le 30 septembre 2012 et le 30 octobre 2012
+- 3,66 %
+- 3,66 %
+- entre le 31 octobre 2012 et le 29 novembre 2012
+- entre le 31 octobre 2012 et le 29 novembre 2012
+- 3,58 %
+- 3,58 %
+- entre le 30 novembre 2012 et le 30 décembre 2012
+- entre le 30 novembre 2012 et le 30 décembre 2012
+- 3,49 %
+- 3,49 %
++ Il convient d'appliquer la formule prévue pour les exercices comptables ne coïncidant pas avec l'année civile telle qu'elle est indiquée au I-A-2 §70. Dans ce cas, M2 correspond au nombre de mois entiers compris entre le début du dernier trimestre civil dont le taux est connu et la clôture de l'exercice comptable, le dénominateur étant égal au nombre de mois de l'exercice comptable.
+- Il convient d'appliquer la formule prévue pour les exercices comptables ne coïncidant pas avec l'année civile telle qu'elle est indiquée au I-A-2. Dans ce cas, M2 correspond au nombre de mois entiers compris entre le début du dernier trimestre civil dont le taux est connu et la clôture de l'exercice comptable, le dénominateur étant égal au nombre de mois de l'exercice comptable.
++ L'exercice comptable de cette société, d'une durée de 12 mois, est ouvert le 1er avril N et clos le 30 mars N + 1. En application du 2ème alinéa de l'article 37 du CGI, la société doit établir une imposition provisoire au 31 décembre N.
+- L'exercice comptable de cette société, d'une durée de 12 mois, est ouvert le 1er avril N et clos le 30 mars N + 1. En application du deuxième alinéa de l'article 37 du CGI, la société doit établir une imposition provisoire au 31 décembre N.
++ Les intérêts dus par les filiales à raison des sommes collectées pour leur compte par leur société mère sont soumis à la limitation prévue au 1er du 3° du 1 de l'article 39 du CGI.
+- Les intérêts dus par les filiales à raison des sommes collectées pour leur compte par leur société mère sont soumis à la limitation prévue au premier alinéa du 3° du 1 de l'article 39 du CGI.",https://bofip.impots.gouv.fr/bofip/5505-PGP.html
+BOI-BIC-CHG-50-50-30__2019-04-17,entrainement,bruit,important,0.686,actu_formelle,0.8626,,"+ Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er avril 2018 au 31 mars 2019.
+- Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er janvier 2018 au 31 décembre 2018.
+- 1er trimestre 2018
+- 1er trimestre 2018
+- 1,53 %
+- 1,53 %
++ 1er trimestre 2019
++ 1er trimestre 2019
++ 1,34 %
++ 1,34 %
++ Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 31 mars 2019 au 29 juin 2019 inclusivement.
+- Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 31 décembre 2018 au 30 mars 2019 inclusivement.
++ entre le 31 mars 2019 et le 29 avril 2019
++ entre le 31 mars 2019 et le 29 avril 2019
++ 1,42 %
++ 1,42 %
++ entre le 30 avril 2019 et le 30 mai 2019
++ entre le 30 avril 2019 et le 30 mai 2019
++ 1,41 %
++ 1,41 %
++ entre le 31 mai 2019 et le 29 juin 2019
++ entre le 31 mai 2019 et le 29 juin 2019
++ 1,39 %
++ 1,39 %
+- entre le 31 décembre 2018 et le 30 janvier 2019
+- entre le 31 décembre 2018 et le 30 janvier 2019
+- 1,47 %
+- 1,47 %
+- entre le 31 janvier 2019 et le 27 février 2019
+- entre le 31 janvier 2019 et le 27 février 2019
+- 1,46 %
+- 1,46 %
+- entre le 28 février 2019 et le 30 mars 2019
+- entre le 28 février 2019 et le 30 mars 2019
+- 1,44 %
+- 1,44 %",https://bofip.impots.gouv.fr/bofip/5505-PGP.html
+BOI-BIC-CHG-50-50-30__2020-05-20,entrainement,bruit,important,0.776,actu_formelle,0.845,,"+ Les valeurs trimestrielles de ces taux effectifs moyens sont établies par la direction générale du Trésor et publiées dans les « avis divers » au Journal officiel de manière distincte au tableau fixant les taux de l’usure conformément aux dispositions codifiées à l'article L. 314-6 du code de la consommation (C. consom.), à l'article L. 314-7 du C. consom., à l'article L. 314-8 du C. consom., à l'article L. 314-9 du C. consom. et à l'article L. 313-5-1 du code monétaire et financier (CoMoFi) concernant l’usure.
++ Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er avril 2019 au 31 mars 2020.
+- Les valeurs trimestrielles de ces taux effectifs moyens sont établies par la direction générale du Trésor et publiées dans les « avis divers » au Journal officiel de manière distincte au tableau fixant les taux de l’usure conformément aux dispositions codifiées de l'article L. 314-6 du code de la consommation (C. consom.) à l'article L. 314-9 du C. consom. et à l'article L. 313-5-1 du code monétaire et financier (CoMoFi) concernant l’usure.
+- Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er janvier 2019 au 31 décembre 2019.
+- 1er trimestre 2019
+- 1er trimestre 2019
+- 1,34 %
+- 1,34 %
++ 1er trimestre 2020
++ 1er trimestre 2020
++ 1,21 %
++ 1,21 %
++ Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 31 mars 2020 au 29 juin 2020 inclusivement.
+- Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 31 décembre 2019 au 30 mars 2020 inclusivement.
++ entre le 31 mars 2020 et le 29 avril 2020
++ entre le 31 mars 2020 et le 29 avril 2020
++ 1,29 %
++ 1,29 %
++ entre le 30 avril 2020 et le 30 mai 2020
++ entre le 30 avril 2020 et le 30 mai 2020
++ 1,28 %
++ 1,28 %
++ entre le 31 mai 2020 et le 29 juin 2020
++ entre le 31 mai 2020 et le 29 juin 2020
++ 1,27 %
++ 1,27 %
+- entre le 31 décembre 2019 et le 30 janvier 2020
+- entre le 31 décembre 2019 et le 30 janvier 2020
+- 1,32 %
+- 1,32 %
+- entre le 31 janvier 2020 et le 28 février 2020
+- entre le 31 janvier 2020 et le 28 février 2020
+- 1,32 %
+- 1,32 %
+- entre le 29 février 2020 et le 30 mars 2020
+- entre le 29 février 2020 et le 30 mars 2020
+- 1,31 %
+- 1,31 %
++ Soit une société, dont l'exercice comptable d'une durée de dix-huit mois est ouvert le 1er juillet N et clos le 31 décembre N+1. Dès lors que le taux d'intérêt afférent au troisième trimestre de l'année N+1 est connu à la date de clôture de l'exercice, les intérêts versés par cette société à ses associés seraient donc déductibles dans la limite du plafond déterminé de la manière suivante :
+- Soit une société, dont l'exercice comptable d'une durée de 18 mois est ouvert le 1er juillet N et clos le 31 décembre N+1. Dès lors que le taux d'intérêt afférent au troisième trimestre de l'année N+1 est connu à la date de clôture de l'exercice, les intérêts versés par cette société à ses associés seraient donc déductibles dans la limite du plafond déterminé de la manière suivante :",https://bofip.impots.gouv.fr/bofip/5505-PGP.html
+BOI-BIC-CHG-40-50-20__2013-04-22,entrainement,bruit,important,0.776,actu_formelle,0.5414,,"+ Outre les cotisations aux régimes obligatoires, deux types de cotisations sont désormais admis en déduction du bénéfice imposable à savoir les primes versées au titre des contrats d'assurance de groupe prévus par l'article 41 de la loi n° 94-126 du 11 février 1994 ainsi que les cotisations versées au titre des régimes facultatifs mis en place par les caisses de sécurité sociale.
++ L'article 24 de la loi n° 94-126 du 11 février 1994 (CGI, art.154 bis) a prévu un nouveau régime de déduction des cotisations sociales pour la détermination des bénéfices industriels et commerciaux.
++ Le régime de déduction des cotisations sociales obligatoires ou facultatives et des primes de contrat d'assurance de groupe peut bénéficier à tous les non-salariés relevant de la catégorie des bénéfices industriels et commerciaux au titre des articles 34 du CGI ou 35 du CGI.
+- Outre les cotisations aux régimes obligatoires, deux types de cotisations sont désormais admis en déduction du bénéfice imposable à savoir les primes versées au titre des contrats d'assurance de groupe prévus par l'article 41 de la loi relative à l'initiative et à l'entreprise individuelle ainsi que les cotisations versées au titre des régimes facultatifs mis en place par les caisses de sécurité sociale.
+- L'article 24 de la loi (CGI, article 154 bis ) a prévu un nouveau régime de déduction des cotisations sociales pour la détermination des bénéfices industriels et commerciaux.
+- Le régime de déduction des cotisations sociales obligatoires ou facultatives et des primes de contrat d'assurance de groupe peut bénéficier à tous les non-salariés relevant de la catégorie des bénéfices industriels et commerciaux au titre des articles 34 ou 35 du CGI.
++ Par ailleurs, l'article 40 de la loi n° 94-126 du 11 février 1994, l'article 26 de la loi n° 95-1347 du 30 décembre 1995 de finances rectificative pour 1995 ainsi que l’article 58 de la loi n° 2005-1720 du 30 décembre 2005 de finances rectificative pour 2005 ont successivement modifié la situation du conjoint collaborateur.
+- Par ailleurs, l'article 40 de la loi du 11 février 1994, l'article 26 de la loi de finances rectificative pour 1995 ainsi que l’article 58 de la loi de finances rectificative pour 2005 (loi n° 2005-1720) ont successivement modifié la situation du conjoint collaborateur.
++ Le dispositif de déduction des charges sociales concerne les exploitants individuels qui accomplissent habituellement des actes de commerce ou des opérations relevant de la catégorie des bénéfices industriels et commerciaux pour leur propre compte et qui acquittent à ce titre des cotisations sociales à des régimes de non-salariés (RM Herth n° 31076 JO AN du 30 juin 2009, p. 6503).
+- Le dispositif de déduction des charges sociales concerne les exploitants individuels qui accomplissent habituellement des actes de commerce ou des opérations relevant de la catégorie des bénéfices industriels et commerciaux pour leur propre compte et qui acquittent à ce titre des cotisations sociales à des régimes de non-salariés.
+- RM Herth, JO AN du 30/06/2009, p. 6503, n° 31076
+- Texte de la question : M. Antoine Herth attire l'attention de Mme la ministre de l'économie, de l'industrie et de l'emploi sur l'application des dispositifs de la loi n° 94-126 du 11 février 1994 à certaines professions cotisant, au vu de leur domaine d'activité, à la CMSA mais étant néanmoins considérées comme professions indépendantes. Il s'agit ici, par exemple, de la catégorie des débardeurs, paysagistes et bûcherons: considérées par l'administration fiscale comme indépendants imposables au titre des bénéfices industriels et commerciaux (BIC), elles devraient pouvoir déduire de leur résultat fiscal les contrats d'assurance en matière de prévoyance complémentaire et de perte d'emploi. Or le fait de cotiser à la CMSA les exclut de ce dispositif et les cotisations de prévoyance complémentaire effectuées à titre volontaire par ces professions n'entrent, de fait, pas dans les dispositifs de la loi n° 94-126. Aussi, il souhaiterait savoir s'il est envisageable que les dispositions de la loi n° 94-126 du 11 février 1994 soient étendues à ces professions ;
+- Texte de la réponse : En application de l'article L144-1 du code des assurances, peuvent adhérer à des contrats d'assurance groupe, ayant pour objet le versement de prestations de prévoyance complémentaire ou d'indemnité en cas de perte d'emploi subie, les seuls professionnels non salariés non agricoles visés au 1 ° de l'article L. 144-1 du code des assurances. Au plan fiscal, le I de l'article 154 bis du CGI autorise, pour la détermination des bénéfices industriels et commerciaux et des bénéfices non commerciaux, sous certains plafonds, la déduction des cotisations facultatives versées au titre de contrats de groupe en matière de prévoyance complémentaire ou de perte d'emploi subie par les personnes mentionnées au I de l'article L. 144-1 du code des assurances. Dès lors, les professionnels appartenant à la catégorie des non-salariés agricoles au plan social qui sont, quant à eux, visés au 2° de l'article L. 144-1 du code des assurances ne peuvent pas déduire de cotisations facultatives au titre de la prévoyance complémentaire ou de la perte d'emploi subie sur le fondement des dispositions du I de l'article 154 bis du CGI quand bien même ils relèveraient, sur le plan fiscal, de la catégorie des bénéfices industriels et commerciaux. Le Gouvernement n'est pas opposé à ce qu'un prochain débat législatif examine les conséquences à tirer de cette disparité actuelle.
++ Afin d’améliorer la protection sociale du conjoint du chef d’entreprise, la loi n° 2005-882 du 2 août 2005 en faveur des petites et moyennes entreprises (PME), et plus particulièrement les articles 12 de la loi n° 2005-882 du 2 août 2005 et 15 de la loi n° 2005-882 du 2 aout 2005, a profondément modifié le régime social qui lui est applicable.
+- Afin d’améliorer la protection sociale du conjoint du chef d’entreprise, la loi n° 2005-882 du 2 ao
+[...]",https://bofip.impots.gouv.fr/bofip/733-PGP.html
+BOI-BIC-CHG-50-50-30__2019-11-06,entrainement,bruit,important,0.788,actu_formelle,0.7568,,"+ Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er octobre 2018 au 30 septembre 2019.
+- Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er juillet 2018 au 30 juin 2019.
+- 3ème trimestre 2018
+- 3ème trimestre 2018
+- 1,47 %
+- 1,47 %
++ 3ème trimestre 2019
++ 3ème trimestre 2019
++ 1,32%
++ 1,32%
++ Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 septembre 2019 au 30 décembre 2019 inclusivement.
+- Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 juin 2019 au 29 septembre 2019 inclusivement.
++ entre le 30 septembre 2019 et le 30 octobre 2019
++ entre le 30 septembre 2019 et le 30 octobre 2019
++ 1,35 %
++ 1,35 %
++ entre le 31 octobre 2019 et le 29 novembre 2019
++ entre le 31 octobre 2019 et le 29 novembre 2019
++ 1,34 %
++ 1,34 %
++ entre le 30 novembre 2019 et le 30 décembre 2019
++ entre le 30 novembre 2019 et le 30 décembre 2019
++ 1,34 %
++ 1,34 %
+- entre le 30 juin 2019 et le 30 juillet 2019
+- entre le 30 juin 2019 et le 30 juillet 2019
+- 1,38 %
+- 1,38 %
+- entre le 31 juillet 2019 et le 30 août 2019
+- entre le 31 juillet 2019 et le 30 août 2019
+- 1,37 %
+- 1,37 %
+- entre le 31 août 2019 et le 29 septembre 2019
+- entre le 31 août 2019 et le 29 septembre 2019
+- 1,36 %
+- 1,36 %
++ - M1 correspond au nombre de mois entiers du premier trimestre civil compris dans l'exercice comptable. Si l'ouverture de l'exercice ne coïncide pas avec le premier jour du mois dans lequel elle est comprise, le mois considéré doit néanmoins être compté pour un mois entier ;
+- - M1 correspond au nombre de mois entiers du 1er trimestre civil compris dans l'exercice comptable. Si l'ouverture de l'exercice ne coïncide pas avec le premier jour du mois dans lequel elle est comprise, le mois considéré doit néanmoins être compté pour un mois entier ;
++ Exemple : Par hypothèse, les taux des 1er au 4ème trimestres de l'année N s'élèvent respectivement à 5,7 %, 5,6 %, 5,5 % et 5,4 %. Pour l'année N+1, les taux sont respectivement de 5,3 %, 5,1 %, 5 % et 4,8 %.
+- Exemple :
+- Par hypothèse, les taux des 1er au 4ème trimestres de l'année N s'élèvent respectivement à 5,7 %, 5,6 %, 5,5 % et 5,4 %. Pour l'année N+1, les taux sont respectivement de 5,3 %, 5,1 %, 5 % et 4,8 %.
++ Par hypothèse, dans les exemples qui suivent, les taux des premier au quatrième trimestres de l'année N s'élèvent respectivement à 5,7 %, 5,6 %, 5,5 % et 5,4 %. Pour l'année N+1, les taux sont respectivement de 5,3 %, 5,1 %, 5 % et 4,8 %.
+- Par hypothèse, dans les exemples qui suivent, les taux des 1er au 4ème trimestres de l'année N s'élèvent respectivement à 5,7 %, 5,6 %, 5,5 % et 5,4 %. Pour l'année N+1, les taux sont respectivement de 5,3 %, 5,1 %, 5 % et 4,8 %.
++ - M1 correspond au nombre de mois du premier trimestre civil non entièrement couvert par l'exercice ;
+- - M1 correspond au nombre de mois du 1er trimestre civil non entièrement couvert par l'exercice ;
++ - t1 correspond au taux du premier trimestre partiellement contenu dans l'exercice ;
+- - t1 correspond au taux du 1er trimestre partiellement contenu dans l'exercice ;
++ Par hypothèse, dans les exemples qui suivent, les taux des premier au quatrième trimestres de l'année N s'élèvent respectivement à 5,7 %, 5,6 %, 5,5 % et 5,4 %. Pour l'année N+1, les taux sont respectivement de 5,3 %, 5,1 %, 5 % et 4,8 %.
+- Par hypothèse, dans les exemples qui suivent, les taux des 1er au 4ème trimestres de l'année N s'élèvent respectivement à 5,7 %, 5,6 %, 5,5 % et 5,4 %. Pour l'année N+1, les taux sont respectivement de 5,3 %, 5,1 %, 5 % et 4,8 %.
++ Soit une société, dont l'exercice comptable, d'une durée de quinze mois, est ouvert le 1er mai N et clos le 31 juillet N+1. Les intérêts versés par cette société à ses associés sont déductibles dans la limite du plafond déterminé de la manière suivante :
+- Soit une société, dont l'exercice comptable, d'une durée de 15 mois, est ouvert le 1er mai N et clos le 31 juillet N+1. Les intérêts versés par cette société à ses associés sont déductibles dans la limite du plafond déterminé de la manière suivante :
++ Par hypothèse, dans les exemples qui suivent, les taux des premier au quatrième trimestres de l'année N s'élèvent respectivement à 5,7 %, 5,6 %, 5,5 % et 5,4 %. Pour l'année N+1, les taux sont respectivement de 5,3 %, 5,1 %, 5 % et 4,8 %.
+- Par hypothèse, dans les exemples qui suivent, les taux des 1er au 4ème trimestres de l'année N s'élèvent respectivement à 5,7 %, 5,6 %, 5,5 % et 5,4 %. Pour l'année N+1, les taux sont respectivement de 5,3 %, 5,1 %, 5 % et 4,8 %.
++ Soit une société, dont l'exercice comptable d'une durée de dix huit mois est ouvert le 1er janvier N et clos le 30 juin N+1. Aucun exercice n'est clos en N, la société doit donc procéder, en application du deuxième alinéa de l'article 37 du CGI, à un arrêté provisoire de ses comptes au 31 décembre N et établir une imposition temporaire.
+- Soit une société, dont l'exercice comptable d'une durée de 18 mois est ouvert le 1er janvier N et clos le 30 juin N+1. Aucun exercice n'est clos en N, la société doit donc procéder, en application du deuxième alinéa de l'article 37 du CGI, à un arrêté provisoire de ses comptes au 31 décembre N et établir une imposition temporaire.
++ Pour la détermination de l'imposition définitive de l'exercice de dix huit mois clos le 30 juin N+1, les intérêts dus au titre de l'exercice sont déductibles dans la limite du taux calculé de la manière suivante :
+- Pour la détermination de l'imposition définitive de l'exercice de 18 mois clos le 30 juin N+1, les intérêts dus au titre de l'exercice sont déductibles dans la limite du taux calculé de la manière suivante :
++ L'exercice comptable de cette 
+[...]",https://bofip.impots.gouv.fr/bofip/5505-PGP.html
+BOI-BIC-CHG-40-50-40-10__2014-10-27,entrainement,bruit,important,0.793,actu_formelle,0.4179,,"+ L’article 81 de la loi n° 2003-1311 du 30 décembre 2003 de finances de 2004 portant réforme des retraites crée un régime complémentaire d’assurance vieillesse obligatoire pour les industriels et commerçants et supprime corrélativement la faculté pour les caisses auxquelles sont affiliés les industriels, commerçants et artisans de créer un régime complémentaire facultatif. Le régime complémentaire facultatif d’assurance vieillesse des professions industrielles et commerciales géré par l’Organic est clos à compter de cette date.
++ Par conséquent, la déduction de primes versées au titre d’un régime facultatif est désormais limitée à celles versées dans le cadre de contrat d’assurance de groupe défini à l’article 41 de la loi n° 94-126 du 11 février 1994 (abrogé).
+- L’article 81 de la loi de finances de 2004 portant réforme des retraites crée un régime complémentaire d’assurance vieillesse obligatoire pour les industriels et commerçants et supprime corrélativement la faculté pour les caisses auxquelles sont affiliés les industriels, commerçants et artisans de créer un régime complémentaire facultatif. Le régime complémentaire facultatif d’assurance vieillesse des professions industrielles et commerciales géré par l’Organic est clos à compter de cette date.
+- Par conséquent, la déduction de primes versées au titre d’un régime facultatif est désormais limitée à celles versées dans le cadre de contrat d’assurance de groupe défini à l’article 41 de la loi n° 94-126 du 11 février 1994.
++ A cet égard, il doit être considéré, au regard de la jurisprudence de la Cour de cassation (Cass com, arrêt du 30 octobre 1997, n° de pourvoi 96-12809), que les contrats d’assurance qui comportent une clause d’anticipation permettant au bénéficiaire de percevoir, avant l’âge normal de départ à la retraite (c’est-à-dire l’âge à partir duquel le travailleur non salarié non agricole peut bénéficier de la pension vieillesse du régime de base), une partie de l’épargne acquise n’assurent pas un avantage de retraite complémentaire.
++ Des contrats comportant de telles clauses ne peuvent pas, par conséquent, être regardés comme des contrats d’assurance groupe mentionnés au deuxième alinéa de l’article 154 bis du code général des impôts (CGI), qui doivent être souscrits en vue du versement d’une retraite complémentaire.
++ En revanche, les primes versées au titre de contrats garantissant un revenu viager et comprenant une option dite d’annuités garanties peuvent être déduites du bénéfice imposable dans la mesure où la garantie ainsi offerte revêt un caractère accessoire à l’objet principal du contrat, à savoir le versement d’une retraite complémentaire sous forme d’un revenu viager, et à la condition que cette garantie présente réellement un caractère accessoire. Cette condition sera réputée remplie si le nombre d’annuités ou de trimestres garantis porte sur une période n’excédant pas l’espérance de vie de l’assuré, appréciée à l’âge où il liquide ses droits à retraite, déterminée sur la base des tables de génération prévues au premier tiret du 2° de l’article A. 335-1 du code des assurances et diminuée de cinq années, et si les bénéficiaires de la garantie sont définitivement et irrévocablement désignés par l’assuré au plus tard au moment de la liquidation de ses propres droits.
++ Il est rappelé qu’à titre de mesure de tempérament, les contrats de groupe peuvent comporter, sous certaines conditions, une contre-assurance décès, en cas de décès de l’assuré avant son soixante-cinquième anniversaire ou, si elle est antérieure, avant la date d’entrée en jouissance de la pension vieillesse de sécurité sociale (CSS, art. L. 634-6). Il sera désormais admis que la contre-assurance décès soit étendue jusqu’à la date d’entrée en jouissance de la pension vieillesse, quand bien même celle-ci interviendrait après l’âge de soixante-cinq ans.
+- A cet égard, il doit être considéré, au regard de la jurisprudence de la Cour de cassation (Cour cass du 30 octobre 1997, n° 3964), que les contrats d’assurance qui comportent une clause d’anticipation permettant au bénéficiaire de percevoir, avant l’âge normal de départ à la retraite (c’est-à-dire l’âge à partir duquel le travailleur non salarié non agricole peut bénéficier de la pension vieillesse du régime de base), une partie de l’épargne acquise n’assurent pas un avantage de retraite complémentaire. Des contrats comportant de telles clauses ne peuvent pas, par conséquent, être regardés comme des contrats d’assurance groupe mentionnés au deuxième alinéa de l’article 154 bis du CGI, qui doivent être souscrits en vue du versement d’une retraite complémentaire.
+- En revanche, les primes versées au titre de contrats garantissant un revenu viager et comprenant une option dite d’annuités garanties peuvent être déduites du bénéfice imposable dans la mesure où la garantie ainsi offerte revêt un caractère accessoire à l’objet principal du contrat, à savoir le versement d’une retraite complémentaire sous forme d’un revenu viager, et à la condition que cette garantie présente réellement un caractère accessoire. Cette condition sera réputée remplie si le nombre d’annuités ou de trimestres garantis porte sur une période n’excédant pas l’espérance de vie de l’assuré, appréciée à l’âge où il liquide ses droits à retraite, déterminée sur la base des tables de génération prévues au premier tiret du 2° de l’article A335-1 du code des assurances et diminuée de cinq années, et si les bénéficiaires de la garantie sont définitivement et irrévocablement désignés par l’assuré au plus tard au moment de la liquidation de ses propres droits.
+- Il est rappelé qu’à titre de mesure de tempérament, les contrats de groupe peuvent comporter, sous certaines conditions, une contre-assurance décès, en cas de décès de l’assuré avant son soixante-cinquième anniversaire ou, si elle est antérieure, avant la date d’entrée en jouissance de la pension vieillesse de sécurité sociale (article L634-6 du CSS). Il sera désormais admis que 
+[...]",https://bofip.impots.gouv.fr/bofip/7289-PGP.html
+BOI-BIC-CHG-50-50-30__2014-05-16,entrainement,bruit,important,0.821,actu_formelle,0.8409,,"+ Les valeurs trimestrielles de ces taux effectifs moyens sont établies par la direction générale du Trésor et publiées dans les «avis divers» au Journal officiel de manière distincte au tableau fixant les taux de l’usure conformément à l'article L. 313-3 du code de la consommation et à l' article L. 313-5-1 du code monétaire et financier (CoMoFi) concernant l’usure.
++ Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er avril 2013 au 31 mars 2014.
+- Les valeurs trimestrielles de ces taux effectifs moyens sont établies par la direction générale du Trésor et publiées dans les «avis divers» au Journal officiel de manière distincte au tableau fixant les taux de l’usure conformément aux articles L. 313-3 du code de la consommation et L. 313-5-1 du code monétaire et financier (Comofi) concernant l’usure.
+- Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er janvier 2013 au 31 décembre 2013.
+- 1er trimestre 2013
+- 1er trimestre 2013
+- 2,81 %
+- 2,81 %
++ 1er trimestre 2014
++ 1er trimestre 2014
++ 2,94 %
++ 2,94 %
++ Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 31 mars 2014 au 29 juin 2014 inclusivement.
+- Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 31 décembre 2013 au 30 mars 2014 inclusivement.
++ entre le 31 mars 2014 et le 29 avril 2014
++ entre le 31 mars 2014 et le 29 avril 2014
++ 2,82 %
++ 2,82 %
++ entre le 30 avril 2014 et le 30 mai 2014
++ entre le 30 avril 2014 et le 30 mai 2014
++ 2,84 %
++ 2,84 %
++ entre le 31 mai 2014 et le 29 juin 2014
++ entre le 31 mai 2014 et le 29 juin 2014
++ 2,86 %
++ 2,86 %
+- entre le 31 décembre 2013 et le 30 janvier 2014
+- entre le 31 décembre 2013 et le 30 janvier 2014
+- 2,79 %
+- 2,79 %
+- entre le 31 janvier 2014 et le 27 février 2014
+- entre le 31 janvier 2014 et le 27 février 2014
+- 2,79 %
+- 2,79 %
+- entre le 28 février 2014 et le 30 mars 2014
+- entre le 28 février 2014 et le 30 mars 2014
+- 2,79 %
+- 2,79 %
++ L'article 131 quater du CGI exonère du prélèvement prévu au III de l'article 125 A du CGI, les produits des emprunts contractés hors de France, avant le 1er mars 2010 et dont la date d'échéance n'est pas prorogée à compter de cette date, ainsi que des emprunts conclus à compter du 1er mars 2010 mais assimilables à un emprunt conclu avant cette date, par des personnes morales française ou par des fonds communs de créances ou de titrisation (pour plus de précisions se reporter au BOI-RPPM-RCM-30-10-30-30).
+- L'article 131 quater du CGI exonère du prélèvement prévu au III de l'article 125 A du CGI, les produits des emprunts contractés hors de France, avant le 1er mars 2010 et dont la date d'échéance n'est pas prorogée à compter de cette date, ainsi que des emprunts conclus à compter du 1er mars 2010 mais assimilables à un emprunt conclu avant cette date, par des personnes morales française ou par des fonds communs de créances ou de titrisation (Pour plus de précisions se référer au BOI-RPPM-RCM-30-10-30-30).
++ L'accord conventionnel doit être déclaré à l'administration dans les mêmes conditions que les contrats de prêts visés au 3 de l'article 242 ter du CGI par chacune des sociétés concernées établies en France.
+- L'accord conventionnel doit être déclaré à l'administration dans les mêmes conditions que les contrats de prêts visés au 3 de l'article 242 ter du code général des impôts par chacune des sociétés concernées établies en France.",https://bofip.impots.gouv.fr/bofip/5505-PGP.html
+BOI-BIC-CHAMP-80-20-10__2015-04-01,entrainement,bruit,important,0.829,actu_formelle,0.5081,,"+ En application de l'article 34 du code général des impôts (CGI), les résultats provenant de l'exercice à titre professionnel de la pêche relèvent de l'impôt sur le revenu dans la catégorie des bénéfices industriels et commerciaux. Ce principe se trouve confirmé, s’agissant de la pêche maritime, par l’article L. 931-1 du code rural et de la pêche maritime. Ces dispositions prévoient, en effet, que toute activité de pêche maritime pratiquée à titre professionnel, à bord d’un navire en vue de la commercialisation des produits de la pêche, est réputée commerciale.
++ Toutefois, par exception à ce principe, les revenus correspondant aux rémunérations dites « à la part » perçues par les artisans pêcheurs au titre de leur travail personnel sont imposables à l'impôt sur le revenu dans la catégorie des traitements et salaires. L'article 34 du CGI étend cette exception aux rémunérations perçues par les pêcheurs embarqués, associés d'une société de pêche artisanale définie à l'article L. 931-2 du code rural et de la pêche maritime et soumise au régime d'imposition prévu à l'article 8 du CGI.
++ L'article 44 nonies du CGI institue un abattement temporaire de 50 % sur les bénéfices imposables réalisés par les artisans pêcheurs soumis à un régime réel d'imposition et les pêcheurs associés des sociétés de pêche artisanale relevant du régime fiscal des sociétés de personnes, lorsque ceux-ci s'établissent pour la première fois entre le 1er janvier 1997 et le 31 décembre 2010.
+- En application de l'article 34 du code général des impôts (CGI), les résultats provenant de l'exercice à titre professionnel de la pêche relèvent de l'impôt sur le revenu dans la catégorie des bénéfices industriels et commerciaux. Ce principe se trouve confirmé, s’agissant de la pêche maritime, par l’article L 931-1 du code rural et de la pêche maritime. Ces dispositions prévoient, en effet, que toute activité de pêche maritime pratiquée à titre professionnel, à bord d’un navire en vue de la commercialisation des produits de la pêche, est réputée commerciale.
+- Toutefois, par exception à ce principe, les revenus correspondant aux rémunérations dites « à la part » perçues par les artisans-pêcheurs au titre de leur travail personnel sont imposables à l'impôt sur le revenu dans la catégorie des traitements et salaires. L'article 34 du CGI étend cette exception aux rémunérations perçues par les pêcheurs embarqués, associés d'une société de pêche artisanale définie à l'article L 931-2 du code rural et de la pêche maritime et soumise au régime d'imposition prévu à l'article 8 du CGI.
+- L'article 44 nonies du CGI, institue un abattement temporaire de 50 % sur les bénéfices imposables réalisés par les artisans-pêcheurs soumis à un régime réel d'imposition et les pêcheurs associés des sociétés de pêche artisanale relevant du régime fiscal des sociétés de personnes, lorsque ceux-ci s'établissent pour la première fois entre le 1er janvier 1997 et le 31 décembre 2010.
++ I. Champ d'application de l'abattement de 50 % sur le bénéfice imposable des artisans pêcheurs et pêcheurs associés de sociétés de pêche artisanale
+- I. Champ d'application de l'abattement de 50% sur le bénéfice imposable des artisans pêcheurs et pêcheurs associés de sociétés de pêche artisanale
++ Sous réserve du respect des conditions d'application (cf. I-B § 120 et suiv.), l'abattement de 50 % prévu à l'article 44 nonies du CGI est susceptible de concerner, d'une part, les personnes exerçant à titre individuel et de façon artisanale une activité de pêche maritime dont les résultats sont déterminés selon un régime réel d'imposition et, d'autre part, les pêcheurs associés des sociétés de pêche artisanale définies à l'article L. 931-2 du code rural et de la pêche maritime.
++ 1. Artisans pêcheurs
++ Les artisans pêcheurs, au sens de l'article 44 nonies du CGI, s'entendent des exploitants individuels exerçant à titre principal une activité de pêche maritime. Cette condition est remplie si le chiffre d'affaires provenant de cette activité représente au moins 50 % du chiffre d'affaires total de l'entreprise, apprécié hors taxes.
+- Sous réserve du respect des conditions d'application (cf. I B), l'abattement de 50 % prévu à l'article 44 nonies du CGI est susceptible de concerner, d'une part, les personnes exerçant à titre individuel et de façon artisanale une activité de pêche maritime dont les résultats sont déterminés selon un régime réel d'imposition et, d'autre part, les pêcheurs associés des sociétés de pêche artisanale définies à l'article L 931-2 du code rural et de la pêche maritime.
+- 1. Artisans- pêcheurs
+- Les artisans-pêcheurs, au sens de l'article 44 nonies du CGI, s'entendent des exploitants individuels exerçant à titre principal une activité de pêche maritime. Cette condition est remplie si le chiffre d'affaires provenant de cette activité représente au moins 50 % du chiffre d'affaires total de l'entreprise, apprécié hors taxes.
++ Enfin, cet abattement est réservé aux artisans pêcheurs soumis, au titre de cette activité, à un régime réel d'imposition, de plein droit ou sur option. Par suite, les contribuables relevant du régime des micro-entreprises prévu à l'article 50-0 du CGI ne peuvent en bénéficier.
+- Enfin, cet abattement est réservé aux artisans-pêcheurs soumis, au titre de cette activité, à un régime réel d'imposition, de plein droit ou sur option. Par suite, les contribuables relevant du régime des micro-entreprises prévu à l'article 50-0 du CGI ne peuvent en bénéficier.
++ La société de pêche artisanale est définie par l'article L. 931-2 du code rural et de la pêche maritime.
+- La société de pêche artisanale est définie par l'article L 931-2 du code rural et de la pêche maritime.
++ Compte tenu du caractère commercial de l'activité de pêche, une société de pêche artisanale au sens de l'article L. 931-2 du code rural et de la pêche maritime ne peut prendre la forme d'une société civile.
++ De même, les sociétés de fait ou en participation ne peuvent constituer des
+[...]",https://bofip.impots.gouv.fr/bofip/2277-PGP.html
+BOI-BIC-CHG-50-50-30__2015-11-04,entrainement,bruit,important,0.841,actu_formelle,0.6364,,"+ Les valeurs trimestrielles de ces taux effectifs moyens sont établies par la direction générale du Trésor et publiées dans les « avis divers » au Journal officiel de manière distincte au tableau fixant les taux de l’usure conformément à l'article L. 313-3 du code de la consommation et à l'article L. 313-5-1 du code monétaire et financier (CoMoFi) concernant l’usure.
++ Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er octobre 2014 au 30 septembre 2015.
+- Les valeurs trimestrielles de ces taux effectifs moyens sont établies par la direction générale du Trésor et publiées dans les «avis divers» au Journal officiel de manière distincte au tableau fixant les taux de l’usure conformément à l'article L. 313-3 du code de la consommation et à l'article L. 313-5-1 du code monétaire et financier (CoMoFi) concernant l’usure.
+- Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er juillet 2014 au 30 juin 2015.
+- 3ème trimestre 2014
+- 3ème trimestre 2014
+- 2,79 %
+- 2,79 %
++ 2ème trimestre 2015
++ 2ème trimestre 2015
++ 2,11 %
++ 2,11 %
++ 3éme trimestre 2015
++ 3éme trimestre 2015
++ 2,11 %
++ 2,11 %
++ Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 septembre 2015 au 30 décembre 2015 inclusivement.
+- 2éme trimestre 2015
+- 2éme trimestre 2015
+- 2,11%
+- 2,11%
+- Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 juin 2015 au 29 septembre 2015 inclusivement.
++ entre le 30 septembre 2015 et le 30 octobre 2015
++ entre le 30 septembre 2015 et le 30 octobre 2015
++ 2,25 %
++ 2,25 %
++ entre le 31 octobre 2015 et le 29 novembre 2015
++ entre le 31 octobre 2015 et le 29 novembre 2015
++ 2,21 %
++ 2,21 %
++ entre le 30 novembre 2015 et le 30 décembre 2015
++ entre le 30 novembre 2015 et le 30 décembre 2015
++ 2,18 %
++ 2,18 %
+- entre le 30 juin 2015 et le 30 juillet 2015
+- entre le 30 juin 2015 et le 30 juillet 2015
+- 2,42 %
+- 2,42 %
+- entre le 31 juillet 2015 et le 30 août 2015
+- entre le 31 juillet 2015 et le 30 août 2015
+- 2,36 %
+- 2,36 %
+- entre le 31 août 2015 et le 29 septembre 2015
+- entre le 31 août 2015 et le 29 septembre 2015
+- 2,30 %
+- 2,30 %
++ taux maximal des intérêts déductibles = (t1 + t2 + t3 + t4) / 4
+- Taux maximal des intérêts déductibles = (t1 + t2 + t3 + t4) / 4
++ (5,7 % + 5,6 % + 5,5 % + 5,4 %) / 4 = 5,55 %.
+- ((5,7 % + 5,6 % + 5,5 % + 5,4 %) / 4) = 5,55 %
++ Par hypothèse, les taux des 1er au 4ème trimestres de l'année N s'élèvent respectivement à 5,7 %, 5,6 %, 5,5 % et 5,4 %. Pour l'année N+1, les taux sont respectivement de 5,3 %, 5,1 %, 5 % et 4,8 %.
++ Une société clôture le 28 février de l'année N+1 un exercice de douze mois. Le taux plafonnant la déduction des intérêts ressort à :
++ (1 × 5,7 % + 3 × 5,6 % + 3 × 5,5 % + 5 × 5,4 %) / 12 = 5,50 %.
+- Par hypothèse, les taux des 1er au 4ème trimestres de l'année N s'élèvent respectivement à 5,7 %, 5,6 %, 5,5 % et 5,4 %. Pour l'année N + 1, les taux sont respectivement de 5,3 %, 5,1 %, 5 % et 4,8 %.
+- Une société clôture le 28 février de l'année N + 1 un exercice de douze mois. Le taux plafonnant la déduction des intérêts ressort à :
+- (1 × 5,7 % + 3 × 5,6 % + 3 × 5,5 % + 5 × 5,4 %) / 12 = 5,50 %
++ Par hypothèse, dans les exemples qui suivent, les taux des 1er au 4ème trimestres de l'année N s'élèvent respectivement à 5,7 %, 5,6 %, 5,5 % et 5,4 %. Pour l'année N+1, les taux sont respectivement de 5,3 %, 5,1 %, 5 % et 4,8 %.
+- Par hypothèse, dans les exemples qui suivent, les taux des 1er au 4ème trimestres de l'année N s'élèvent respectivement à 5,7 %, 5,6 %, 5,5 % et 5,4 %. Pour l'année N + 1, les taux sont respectivement de 5,3 %, 5,1 %, 5 % et 4,8 %.
++ Soit une société, dont l'exercice comptable d'une durée de neuf mois est ouvert le 1er mai N et clos le 31 janvier N+1. Les intérêts dus par cette société, au titre de l'exercice, à ses associés sont déductibles dans la limite du taux calculé de la manière suivante :
++ (2 × 5,6 % + 3 × 5,5 % + 4 × 5,4 %) / 9 = 5,4777 % arrondis à 5,48 %.
+- Soit une société, dont l'exercice comptable d'une durée de neuf mois est ouvert le 1er mai N et clos le 31 janvier N + 1. Les intérêts dus par cette société, au titre de l'exercice, à ses associés sont déductibles dans la limite du taux calculé de la manière suivante :
+- (2 × 5,6 % + 3 × 5,5 % + 4 × 5,4 %) / 9 = 5,4777 % arrondis à 5,48 %
++ (3 × (5,7 % + 5,6 % + 5,5 %)) / 9 = 5,6 %.
+- (3 × (5,7 % + 5,6 % + 5,5 %)) / 9 = 5,6 %
++ taux maximal = ((M1 × t1) + Σ (3 × ti) + (Mn × tn) / nombre de mois de l'exercice)
+- Taux maximal = ((M1 × t1) + Σ (3 × ti) + (Mn × tn) / nombre de mois de l'exercice)
++ Par hypothèse, dans les exemples qui suivent, les taux des 1er au 4ème trimestres de l'année N s'élèvent respectivement à 5,7 %, 5,6 %, 5,5 % et 5,4 %. Pour l'année N+1, les taux sont respectivement de 5,3 %, 5,1 %, 5 % et 4,8 %.
+- Par hypothèse, dans les exemples qui suivent, les taux des 1er au 4ème trimestres de l'année N s'élèvent respectivement à 5,7 %, 5,6 %, 5,5 % et 5,4 %. Pour l'année N + 1, les taux sont respectivement de 5,3 %, 5,1 %, 5 % et 4,8 %.
++ (3 × (5,5 % + 5,4 % + 5,3 % + 5,1 % + 5 % + 4,8 %) / 18) = 5,1833 % arrondis à 5,18 %.
+- (3 × (5,5 % + 5,4 % + 5,3 % + 5,1 % + 5 % + 4,8 %) / 18) = 5,1833 % arrondis à 5,18 %
++ (2 × 5,6 % + 3 × (5,5 % + 5,4 % + 5,3 %) + 4 × 5,1 %) / 15 = 5,3467 % arrondis à 5,35 %.
+- (2 × 5,6 % + 3 × (5,5 % + 5,4 % + 5,3 %) + 4 × 5,1 %) / 15) = 5,3467 % arrondis à 5,35 %
++ Si une entreprise établit au 31 décembre d'une année civile une situation provisoire en application des dispositions de l'article 37 du CGI, elle doit appliquer successivement deux taux de référence déterminés à partir de deux moyennes annuelles : le premier pour la période cou
+[...]",https://bofip.impots.gouv.fr/bofip/5505-PGP.html
+BOI-RES-IS-000035__2020-04-15,entrainement,bruit,important,0.861,actu_formelle,0.381,,"+ Le taux réduit de 1 % de la quote-part de frais et charges du régime mères-filles, prévu à l'article 145 du code général des impôts (CGI) et à l'article 216 du CGI, s'applique t-il aux produits de participation perçus de sociétés soumises au Royaume-Uni à un impôt équivalent à l'impôt sur les sociétés, au titre de l'exercice au cours duquel cet État se retire de l'Union européenne et de l'accord sur l'Espace économique européen, ou durant la transition prévue par l’accord de retrait du Royaume-Uni de l’Union européenne ?
++ Lorsqu'ils n'ouvrent pas droit à l'application du régime mères-filles, les produits de participation provenant de telles sociétés sont-ils retranchés du résultat à hauteur de 99 % de leur montant, en application des dispositions du deuxième alinéa de l'article 223 B du CGI, lorsqu'ils sont perçus au cours de l'exercice du retrait du Royaume-Uni de l'Union européenne et de l'accord sur l'Espace économique européen, ou durant la transition prévue par l’accord de retrait du Royaume-Uni de l’Union européenne ?
+- Le taux réduit de 1 % de la quote-part de frais et charges du régime mères-filles, prévu à l'article 145 du code général des impôts (CGI) et à l'article 216 du CGI, s'applique t-il aux produits de participation perçus de sociétés soumises au Royaume-Uni à un impôt équivalent à l'impôt sur les sociétés, au titre de l'exercice au cours duquel cet État se retire de l'Union européenne et de l'accord sur l'Espace économique européen ?
+- Lorsqu'ils n'ouvrent pas droit à l'application du régime mères-filles, les produits de participation provenant de telles sociétés sont-ils retranchés du résultat à hauteur de 99 % de leur montant, en application des dispositions du deuxième alinéa de l'article 223 B du CGI, lorsqu'ils sont perçus au cours de l'exercice du retrait du Royaume-Uni de l'Union européenne et de l'accord sur l'Espace économique européen ?
++ Pour la détermination du résultat des sociétés soumises à l'impôt sur les sociétés, les dispositions de l'article 216 du CGI concernant le régime mères-filles et celles de l'article 223 B du CGI concernant le régime des groupes fiscaux, assimilent, sous certaines conditions, aux produits de participation distribués entre sociétés membres d'un groupe (au sens des dispositions de l'article 223 A du CGI ou de l'article 223 A bis du CGI), ceux distribués par une société soumise à un impôt équivalent à l'impôt sur les sociétés dans un État membre de l'Union européenne ou dans un autre État partie à l'accord sur l'Espace économique européen ayant conclu avec la France une convention d'assistance administrative en vue de lutter contre la fraude et l'évasion fiscales (une « société européenne »). Ainsi, s'agissant de produits de participation distribués par une société établie hors de France, sous réserve des conditions prévues, selon le cas, à l'article 145 du CGI et à l'article 216 du CGI, ou au deuxième alinéa de l'article 223 B du CGI :
+- Pour la détermination du résultat des sociétés soumises à l'impôt sur les sociétés, les dispositions de l'article 216 du CGI concernant le régime mères-filles et celles de l'article 223 B du même code concernant le régime des groupes fiscaux, assimilent, sous certaines conditions, aux produits de participation distribués entre sociétés membres d'un groupe (au sens des dispositions de l'article 223 A du CGI ou de l'article 223 A bis du CGI), ceux distribués par une société soumise à un impôt équivalent à l'impôt sur les sociétés dans un État membre de l'Union européenne ou dans un autre État partie à l'accord sur l'Espace économique européen ayant conclu avec la France une convention d'assistance administrative en vue de lutter contre la fraude et l'évasion fiscales (une « société européenne »). Ainsi, s'agissant de produits de participation distribués par une société établie hors de France, sous réserve des conditions prévues, selon le cas, à l'article 145 du CGI et à l'article 216 du CGI, ou au deuxième alinéa de l'article 223 B du CGI :
++ Du fait du retrait du Royaume-Uni de l'Union européenne et de l'accord sur l'Espace économique européen intervenu le 31 janvier 2020, les conditions d'application de ces dispositifs prévus à l'article 216 du CGI et au deuxième alinéa de l'article 223 B du CGI ne sont plus satisfaites par les « sociétés européennes » établies au Royaume-Uni du seul fait de cet évènement. Néanmoins, il est admis que les produits perçus à raison de participations dans de telles sociétés jusqu'à la clôture, par la société bénéficiaire de la distribution, de l'exercice clos le 31 décembre 2020 ou en cours à cette date, seront réputés provenir de sociétés établies dans l'Union européenne.
++ Documents liés :
++ BOI-IS-BASE-10-15 : IS - Base d'imposition - Produits - Produits de participation non éligibles au régime fiscal des sociétés mères et filiales perçus de filiales européennes
++ BOI-IS-BASE-10-10-20 : IS - Base d'imposition - Produits de participation reçus de filiales et abandons de créances reçus de la mère dans le cadre du régime fiscal des sociétés mères et filiales - Définition des produits en cause et modalités de prise en compte des charges y afférentes
++ BOI-IS-GPE-20-20-20-10 : IS - Régime fiscal des groupes de sociétés - Détermination du résultat d'ensemble et de la plus ou moins-value d'ensemble - Retraitements nécessaires à la détermination du résultat et de la plus ou moins-value d'ensemble - Retraitements relatifs aux produits de participation intragroupe - Règles générales de retraitement des produits de participation intragroupe
++ BOI-IS-GPE-50-60-40 : IS - Régime fiscal des groupes de sociétés - Opérations de restructurations du groupe - Cas particuliers - Retrait de l'Union européenne ou de l'accord sur l'Espace économique européen de l'Etat dans lequel est établie une société participant au chaînage capitalistique d'un groupe fiscal
+- En cas de retrait du Royaume-Uni de l'Union européenne et de l'accord sur l'Espace économique européen, les conditions d'ap
+[...]",https://bofip.impots.gouv.fr/bofip/11745-PGP.html
+BOI-BIC-CHG-50-50-30__2012-11-21,entrainement,bruit,important,0.871,actu_formelle,0.6526,,"+ Conformément aux dispositions du premier alinéa du 3° du 1 de l’article 39 du code général des impôts (CGI) et de l'article 212 du CGI, les intérêts servis aux associés ou actionnaires à raison des sommes qu'ils laissent ou mettent à la disposition de la société en sus de leur part du capital, ne sont déductibles, quelle que soit la forme de la société, que dans une certaine limite pour la détermination du résultat fiscal.
+- Conformément aux dispositions des articles 39-1-3°, alinéa premier, du code général des impôts (CGI) et 212 du CGI, les intérêts servis aux associés ou actionnaires à raison des sommes qu'ils laissent ou mettent à la disposition de la société en sus de leur part du capital, ne sont déductibles, quelle que soit la forme de la société, que dans une certaine limite pour la détermination du résultat fiscal.
++ Les valeurs trimestrielles de ces taux effectifs moyens sont établies par la direction générale du Trésor et publiées dans les «avis divers» au Journal officiel de manière distincte au tableau fixant les taux de l’usure conformément aux articles L.313-3 du code de la consommation et L.313-5-1 du code monétaire et financier (Comofi) concernant l’usure.
++ Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er octobre 2011 au 30 septembre 2012.
+- Les valeurs trimestrielles de ces taux effectifs moyens sont établies par la direction générale du Trésor et publiées dans les «avis divers» au Journal officiel de manière distincte au tableau fixant les taux de l’usure conformément aux articles L313-3 du code de la consommation et L313-5-1 du code monétaire et financier concernant l’usure.
+- Le tableau ci-dessous donne les taux correspondants pour la période courant du 1er juillet 2011 au 30 juin 2012.
+- 3ème trimestre 2011
+- 3ème trimestre 2011
+- 4,14 %
+- 4,14 %
++ 3ème trimestre 2012
++ 3ème trimestre 2012
++ 3,07 %
++ 3,07 %
++ Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 septembre 2012 au 30 décembre 2012 inclusivement.
+- Le tableau ci-dessous indique, par lecture directe, les taux de référence que pourront utiliser les entreprises pour le plafonnement de la déductibilité des intérêts versés au cours d'exercices de douze mois clos du 30 juin 2012 au 29 septembre 2012 inclusivement.
++ entre le 30 septembre 2012 et le 30 octobre 2012
++ entre le 30 septembre 2012 et le 30 octobre 2012
++ 3,66 %
++ 3,66 %
++ entre le 31 octobre 2012 et le 29 novembre 2012
++ entre le 31 octobre 2012 et le 29 novembre 2012
++ 3,58 %
++ 3,58 %
++ entre le 30 novembre 2012 et le 30 décembre 2012
++ entre le 30 novembre 2012 et le 30 décembre 2012
++ 3,49 %
++ 3,49 %
++ Toutefois, il est rappelé que lorsque les délais de publication au Journal officiel des taux effectifs moyens le permettent, les entreprises peuvent utiliser, pour déterminer ces taux de référence pour les fractions de trimestres civils comprises dans leur exercice, les taux moyens correspondants.
++ Les développements suivants précisent les modalités pratiques de détermination du taux de référence, notamment pour les entreprises dont la durée d'exercice n'est pas de douze mois ou dont le début ou la fin de l'exercice ne coïncide pas avec le début ou la fin du trimestre civil.
+- entre le 30 juin 2012 et le 30 juillet 2012
+- entre le 30 juin 2012 et le 30 juillet 2012
+- 3,93 %
+- 3,93 %
+- entre le 31 juillet 2012 et le 30 août 2012
+- entre le 31 juillet 2012 et le 30 août 2012
+- 3,87 %
+- 3,87 %
+- entre le 31 août 2012 et le 29 septembre 2012
+- entre le 31 août 2012 et le 29 septembre 2012
+- 3,82%
+- 3,82%
+- Toutefois, il est rappelé que lorsque les délais de publication au Journal officiel des taux effectifs moyens le permettent, les entreprises peuvent utiliser, pour déterminer ces taux de référence pour les fractions de trimestres civils comprises dans leur exrcice, les taux moyens correspondants.
+- Les developpements suivants précisent les modalités pratiques de determination du taux de référence, notamment pour les entreprises dont la durée d'exercice n'est pas de douze mois ou dont le début ou la fin de l'exercice ne coïncide pas avec le début ou la fin du trimestre civil.
++ Il convient d'appliquer la formule prévue pour les exercices comptables ne coïncidant pas avec l'année civile telle qu'elle est indiquée au I-A-2. Dans ce cas, M2 correspond au nombre de mois entiers compris entre le début du dernier trimestre civil dont le taux est connu et la clôture de l'exercice comptable, le dénominateur étant égal au nombre de mois de l'exercice comptable.
+- Il convient d'appliquer la formule prévue pour les exercices comptables ne coïncidant pas avec l'année civile telle qu'elle est indiquée au I-A-2. Dans ce cas, M2 correspond au nombre de mois entiers compris entre le début du dernier trimestre civil dont le taux est connu et la clôture de l'exercice comptable, le dénominateur étant égal au nombre de mois de l'exercice comptable..
++ Les intérêts dus par les filiales à raison des sommes collectées pour leur compte par leur société mère sont soumis à la limitation prévue au premier alinéa du 3° du 1 de l'article 39 du CGI.
++ (150)
++ (160)
++ (170)
++ (180)
++ (190)
++ IV. Modalités de l'application de l'article 131 quater du CGI aux centrales de trésoreries
+- Les intérêts dus par des filiales à raison des sommes collectées pour leur compte par leur société mère dans les conditions exposées ci-dessous sont soumis à la limitation prévue à l'article 39-1-3° alinéa 1 du CGI.
+- A. Sociétés concernées
+- Le régime de déduction prévu à l'article 39-1-3° alinéa 1 du CGI s'applique aux intérêts supportés par une filiale au titre des avances qui lui sont consenties par une société possédant à son égard la qualité de société mère au sens de l'article 145 du CGI .
+- B. Origine des ressources collectées par la société mère pour le compte de sa ou de ses filiales
+- Pour
+[...]",https://bofip.impots.gouv.fr/bofip/5505-PGP.html
