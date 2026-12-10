@@ -1,0 +1,13 @@
+# Dependabot : propose automatiquement une pull request quand une dependance
+# Python ou une action GitHub a une mise a jour de securite.
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
