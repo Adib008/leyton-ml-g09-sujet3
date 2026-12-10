@@ -7,7 +7,7 @@ Encadrant : Youssef Mekouar
 | Nom        | Prénom | Classe |
 Ouyachchi     Adib      A
 El Ouaghlidi  Kenza     A
-Benyahya      Aya       A
+Benyahia      Aya       A
 
 ## Sujet
 Surveiller les sources officielles (BOFiP, Légifrance), détecter les changements
