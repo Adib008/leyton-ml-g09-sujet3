@@ -6,9 +6,11 @@ Origine du niveau final, par ordre de priorite :
                                   d'impact -> servent de REFERENCE d'evaluation ;
 2. reannotation_methode_b.csv   : lignes de confiance basse des regles,
                                   re-annotees avec la meme grille ;
-3. jeu_or_preannote.csv         : niveau des regles v2 quand leur confiance est
-                                  haute ou moyenne (environ 75 % d'accord avec
-                                  la grille lors de l'audit).
+3. reannotation_regles_methode_b.csv : lignes de confiance haute ou moyenne,
+                                  re-annotees elles aussi avec la grille
+                                  (decembre 2026) ;
+4. jeu_or_preannote.csv         : niveau des regles v2, seulement pour une ligne
+                                  qui ne serait dans aucun fichier ci-dessus.
 
 Sortie : data/annotation/jeu_or_final.csv
 
@@ -27,6 +29,9 @@ def main():
     regles = pd.read_csv(DOSSIER / "jeu_or_preannote.csv", dtype=str, keep_default_na=False)
     audit = pd.read_csv(DOSSIER / "audit_methode_b.csv", dtype=str, keep_default_na=False)
     reannot = pd.read_csv(DOSSIER / "reannotation_methode_b.csv", dtype=str, keep_default_na=False)
+    chemin_regles = DOSSIER / "reannotation_regles_methode_b.csv"
+    reannot_regles = (pd.read_csv(chemin_regles, dtype=str, keep_default_na=False)
+                      if chemin_regles.exists() else reannot.iloc[0:0])
 
     final = regles[["change_id", "groupe", "doc_id", "titre", "date_old", "date_new",
                     "actu_titre", "source_url", "niveau_ia", "confiance", "justification"]].copy()
@@ -34,7 +39,8 @@ def main():
     final["origine"] = "regles_v2_confiance_" + final["confiance"]
     final["usage"] = "entrainement"
 
-    for fichier, origine, usage in [(reannot, "grille_reannotation", "entrainement"),
+    for fichier, origine, usage in [(reannot_regles, "grille_reannotation_regles", "entrainement"),
+                                    (reannot, "grille_reannotation", "entrainement"),
                                     (audit, "grille_audit_aveugle", "reference")]:
         valeurs = fichier.set_index("change_id")
         masque = final["change_id"].isin(valeurs.index)
@@ -44,9 +50,9 @@ def main():
         final.loc[masque, "origine"] = origine
         final.loc[masque, "usage"] = usage
 
-    reste_basse = (final["origine"] == "regles_v2_confiance_basse").sum()
-    if reste_basse:
-        print(f"Attention : {reste_basse} lignes de confiance basse n'ont pas été ré-annotées")
+    reste = final["origine"].str.startswith("regles").sum()
+    if reste:
+        print(f"Attention : {reste} lignes gardent le niveau des règles (non ré-annotées)")
 
     colonnes = ["change_id", "groupe", "doc_id", "titre", "date_old", "date_new", "actu_titre",
                 "niveau_final", "origine", "usage", "justification", "source_url"]
