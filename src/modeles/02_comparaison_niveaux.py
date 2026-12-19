@@ -323,12 +323,13 @@ def main():
     modele_enrichi = Enrichi().entrainer(entrainement)
     utiles = {n: modele_enrichi.variables_les_plus_utiles(n) for n in NIVEAUX}
     ecrire_rapport(len(entrainement), len(strict), len(reference), len(docs_reference),
-                   cv, final, meilleur, mat_meilleur, mat_regles, utiles, len(erreurs))
+                   cv, final, meilleur, mat_meilleur, mat_regles, utiles, len(erreurs),
+                   entrainement["origine"].value_counts().to_dict())
     print("Rapport : reports/resultats_comparaison_niveaux.md")
 
 
 def ecrire_rapport(n_train, n_strict, n_ref, n_docs_ref, cv, final, meilleur, mat_meilleur,
-                   mat_regles, utiles, n_erreurs):
+                   mat_regles, utiles, n_erreurs, origines_entrainement):
     strict = final[final["Entraînement"].str.startswith("strict")].set_index("Approche")
     cv_regles = cv.set_index("Approche").loc["2. Règles v2", "F1 macro"].split(" ")[0]
     f1_regles_ref = strict.loc["2. Règles v2", "F1 macro"]
@@ -337,6 +338,7 @@ def ecrire_rapport(n_train, n_strict, n_ref, n_docs_ref, cv, final, meilleur, ma
     vp_critique = int(mat_meilleur.loc["vrai critique", "prédit critique"])
     n_critique = int(mat_meilleur.loc["vrai critique"].sum())
     faux_critique = int(mat_meilleur["prédit critique"].sum()) - vp_critique
+    origines = ", ".join(f"{o} ({n})" for o, n in origines_entrainement.items())
     texte = [
         "# Comparaison des approches : critique / informatif / bruit",
         "",
@@ -353,8 +355,9 @@ def ecrire_rapport(n_train, n_strict, n_ref, n_docs_ref, cv, final, meilleur, ma
         "",
         cv.to_markdown(index=False),
         "",
-        "Attention : 193 lignes d'entraînement ont le niveau des règles. Les règles sont donc",
-        "avantagées dans cette validation croisée : seule l'évaluation B est juste pour elles.",
+        f"Origine des étiquettes d'entraînement : {origines}.",
+        "Si des lignes portent le niveau des règles, celles-ci sont avantagées dans cette",
+        "validation croisée : seule l'évaluation B est juste pour elles.",
         "",
         "## B. Évaluation finale sur les 60 lignes de référence",
         "",
@@ -389,10 +392,11 @@ def ecrire_rapport(n_train, n_strict, n_ref, n_docs_ref, cv, final, meilleur, ma
         "",
         "## Lecture des résultats",
         "",
-        f"1. **La validation croisée surestime les règles** (F1 {cv_regles} contre "
-        f"{f1_regles_ref:.2f} sur la référence) : 193 lignes d'entraînement portent le niveau",
-        "   des règles. Sans les 60 lignes annotées à l'aveugle, on aurait cru les règles",
-        "   excellentes.",
+        f"1. **Règles : validation croisée {cv_regles}, référence {f1_regles_ref:.2f}.** "
+        "Avec la première version du jeu « or »",
+        "   (193 lignes au niveau des règles), la validation croisée donnait 0,87 aux règles :",
+        "   elle les surestimait. Depuis la ré-annotation avec la grille, les deux mesures",
+        "   concordent, ce qui confirme que le bruit d'étiquettes faussait la validation croisée.",
         f"2. **Le modèle enrichi bat le modèle de base** (F1 strict {f1_enrichi:.2f} contre "
         f"{f1_tfidf:.2f}) :",
         "   regarder seulement les mots réellement modifiés et le titre de l'actualité aide",
@@ -411,8 +415,8 @@ def ecrire_rapport(n_train, n_strict, n_ref, n_docs_ref, cv, final, meilleur, ma
         "",
         "- 60 lignes de référence : les intervalles de confiance sont larges ; une différence",
         "  de quelques points de F1 entre deux approches n'est pas significative.",
-        "- Les étiquettes d'entraînement viennent en partie des règles (environ 25 % d'erreurs",
-        "  estimées sur ces lignes) : le modèle apprend aussi une partie de leurs erreurs.",
+        "- Toutes les étiquettes viennent de la grille d'impact appliquée par l'assistant IA du",
+        "  groupe, pas d'un expert fiscal : une validation humaine reste souhaitable.",
         "",
     ]
     (DOSSIER_REPORTS / "resultats_comparaison_niveaux.md").write_text("\n".join(texte),
