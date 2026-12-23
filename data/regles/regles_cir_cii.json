@@ -1,0 +1,106 @@
+{
+  "description": "Paramètres datés du CIR et du CII utilisés par le simulateur. Chaque régime s'applique aux dépenses exposées entre 'debut' et 'fin' (inclus). Chaque paramètre renvoie à sa source. statut = 'verifie' (lu dans la source citée) ou 'a_confirmer' (source secondaire ou version antérieure non relue).",
+  "mise_a_jour": "2026-12-19",
+  "cir": [
+    {
+      "id": "CIR_2015_2019",
+      "nom": "Règles 2015 – 2019",
+      "debut": "2015-01-01",
+      "fin": "2019-12-31",
+      "taux": 0.30, "taux_dom": 0.50, "seuil_taux_reduit": 100000000, "taux_au_dela_seuil": 0.05,
+      "forfait_personnel": 0.50,
+      "forfait_amortissements": 0.75,
+      "jeunes_docteurs_regime_special": true,
+      "brevets_eligibles": true,
+      "veille_eligible": true, "plafond_veille": 60000,
+      "sources": {
+        "forfait_personnel": {"texte": "50 % des dépenses de personnel", "boi": "BOI-BIC-RICI-10-10-20-25 (version du 06/07/2016)", "statut": "verifie"},
+        "forfait_amortissements": {"texte": "75 % des dotations aux amortissements des immobilisations affectées directement à la réalisation d'opérations de recherche", "boi": "BOI-BIC-RICI-10-10-20-25", "statut": "verifie"},
+        "jeunes_docteurs": {"texte": "dépenses de personnel des jeunes docteurs prises pour le double de leur montant pendant les 24 premiers mois (CDI, effectif non diminué) ; dépenses de fonctionnement au taux forfaitaire de 200 % du montant réellement engagé", "boi": "BOI-BIC-RICI-10-10-20-20 et BOI-BIC-RICI-10-10-20-25 (versions 2016 et 2021)", "statut": "verifie"},
+        "taux": {"texte": "30 % jusqu'à 100 M€ de dépenses, 5 % au-delà ; 50 % dans les DOM", "boi": "BOI-BIC-RICI-10-10-30-10", "statut": "verifie"},
+        "plafond_veille": {"texte": "dépenses de veille technologique retenues dans la limite de 60 000 € par an (CGI, art. 244 quater B, II-j, avant la loi n° 2025-127)", "boi": "CGI art. 244 quater B (ancienne rédaction)", "statut": "a_confirmer"}
+      }
+    },
+    {
+      "id": "CIR_2020_2025",
+      "nom": "Règles du 01/01/2020 au 14/02/2025",
+      "debut": "2020-01-01",
+      "fin": "2025-02-14",
+      "taux": 0.30, "taux_dom": 0.50, "seuil_taux_reduit": 100000000, "taux_au_dela_seuil": 0.05,
+      "forfait_personnel": 0.43,
+      "forfait_amortissements": 0.75,
+      "jeunes_docteurs_regime_special": true,
+      "brevets_eligibles": true,
+      "veille_eligible": true, "plafond_veille": 60000,
+      "sources": {
+        "forfait_personnel": {"texte": "L'article 130 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 a abaissé à 43 % le taux applicable aux dépenses de personnel au titre des dépenses éligibles exposées à compter du 1er janvier 2020", "boi": "BOI-BIC-RICI-10-10-20-25 (version du 13/07/2021)", "statut": "verifie"},
+        "exemple_officiel": {"texte": "1 000 000 x 43 % = 430 000 €", "boi": "BOI-BIC-RICI-10-10-20-25 (version du 13/07/2021)", "statut": "verifie"},
+        "taux": {"texte": "30 % jusqu'à 100 M€, 5 % au-delà ; 50 % dans les DOM", "boi": "BOI-BIC-RICI-10-10-30-10", "statut": "verifie"}
+      }
+    },
+    {
+      "id": "CIR_2025",
+      "nom": "Règles depuis le 15/02/2025 (loi de finances pour 2025)",
+      "debut": "2025-02-15",
+      "fin": "2099-12-31",
+      "taux": 0.30, "taux_dom": 0.50, "seuil_taux_reduit": 100000000, "taux_au_dela_seuil": 0.05,
+      "forfait_personnel": 0.40,
+      "forfait_amortissements": 0.75,
+      "jeunes_docteurs_regime_special": false,
+      "brevets_eligibles": false,
+      "veille_eligible": false, "plafond_veille": 0,
+      "sources": {
+        "forfait_personnel": {"texte": "abaisse le taux applicable aux dépenses de personnel de 43 % à 40 % pour les dépenses exposées à compter du 15 février 2025", "boi": "BOI-BIC-RICI-10-10-20-25 (version du 13/08/2025)", "url": "https://bofip.impots.gouv.fr/doctrine/BOI-BIC-RICI-10-10-20-25", "statut": "verifie"},
+        "brevets": {"texte": "l'article 55 de la loi n° 2025-127 du 14 février 2025 supprime l'éligibilité des dépenses de brevets et de certificats d'obtention végétale exposées à compter du 15 février 2025", "boi": "BOI-BIC-RICI-10-10-20 (version du 13/08/2025)", "url": "https://bofip.impots.gouv.fr/doctrine/BOI-BIC-RICI-10-10-20", "statut": "verifie"},
+        "veille_et_jeunes_docteurs": {"texte": "pour la veille technologique, les brevets et COV et les dépenses de personnel des jeunes docteurs, seules les dépenses exposées jusqu'au 14 février 2025 peuvent être retenues", "boi": "impots.gouv.fr – Puis-je prétendre au crédit d'impôt recherche ?", "url": "https://www.impots.gouv.fr/portail/node/4624", "statut": "verifie"},
+        "taux": {"texte": "30 % sur la fraction des dépenses de recherche inférieure ou égale à 100 M€ et 5 % au-delà ; 50 % dans les DOM", "boi": "BOI-BIC-RICI-10-10-30-10 (version du 13/08/2025)", "url": "https://bofip.impots.gouv.fr/doctrine/BOI-BIC-RICI-10-10-30-10", "statut": "verifie"}
+      }
+    }
+  ],
+  "sous_traitance": {
+    "plafond_avec_lien_dependance": 2000000,
+    "plafond_sans_lien_dependance": 10000000,
+    "source": {"texte": "2 M€ par an s'il existe un lien de dépendance, 10 M€ dans le cas contraire", "boi": "BOI-BIC-RICI-10-10-20-30 (version du 13/08/2025)", "url": "https://bofip.impots.gouv.fr/doctrine/BOI-BIC-RICI-10-10-20-30", "statut": "verifie"},
+    "remarque": "Plafonds de la version en vigueur, appliqués à tous les régimes du simulateur (simplification)."
+  },
+  "cii": [
+    {
+      "id": "CII_2015_2022",
+      "nom": "CII 2015 – 2022",
+      "debut": "2015-01-01",
+      "fin": "2022-12-31",
+      "taux": 0.20, "taux_dom": 0.40, "plafond_depenses": 400000,
+      "fonctionnement_inclus": true,
+      "sources": {
+        "taux": {"texte": "montant maximum de crédit d'impôt : 80 000 € (soit 400 000 € x 20 %) ou 160 000 € (soit 400 000 € x 40 %) [DOM, dépenses exposées à compter du 1er janvier 2015]", "boi": "BOI-BIC-RICI-10-10-45-20 (versions 2016-2017)", "statut": "verifie"},
+        "fonctionnement": {"texte": "les dépenses exposées jusqu'au 31 décembre 2022 peuvent inclure les autres dépenses de fonctionnement", "boi": "impots.gouv.fr – Puis-je prétendre au crédit d'impôt recherche ?", "statut": "verifie"}
+      }
+    },
+    {
+      "id": "CII_2023_2024",
+      "nom": "CII 2023 – 2024",
+      "debut": "2023-01-01",
+      "fin": "2024-12-31",
+      "taux": 0.30, "taux_dom": 0.60, "plafond_depenses": 400000,
+      "fonctionnement_inclus": false,
+      "sources": {
+        "taux_dom": {"texte": "Le taux de 60 % s'applique aux dépenses exposées dans des exploitations situées dans les DOM à compter du 1er janvier 2023 (loi n° 2021-1900, art. 83)", "boi": "BOI-BIC-RICI-10-10-45-20 (version du 13/08/2025)", "statut": "verifie"},
+        "taux": {"texte": "taux de 30 % pour les dépenses exposées en 2023 et 2024 (loi n° 2021-1900, art. 83)", "boi": "BOI-BIC-RICI-10-10-45-20 (version du 16/02/2022, non relue)", "statut": "a_confirmer"}
+      }
+    },
+    {
+      "id": "CII_2025",
+      "nom": "CII depuis 2025 (loi de finances pour 2025)",
+      "debut": "2025-01-01",
+      "fin": "2027-12-31",
+      "taux": 0.20, "taux_dom": 0.60, "plafond_depenses": 400000,
+      "fonctionnement_inclus": false,
+      "sources": {
+        "taux": {"texte": "Le taux de 20 % s'applique aux dépenses exposées à compter du 1er janvier 2025 (loi n° 2025-127 du 14 février 2025, art. 56)", "boi": "BOI-BIC-RICI-10-10-45-20 (version du 13/08/2025)", "url": "https://bofip.impots.gouv.fr/doctrine/BOI-BIC-RICI-10-10-45-20", "statut": "verifie"},
+        "plafond": {"texte": "Les dépenses entrent dans la base de calcul du crédit d'impôt dans la limite globale de 400 000 € par an", "boi": "BOI-BIC-RICI-10-10-45-20", "statut": "verifie"},
+        "fin": {"texte": "Ce crédit d'impôt s'applique aux dépenses exposées jusqu'au 31 décembre 2027", "boi": "BOI-BIC-RICI-10-10-45", "statut": "verifie"},
+        "ecart_sources": {"texte": "impots.gouv.fr indique un taux de 20 % « à compter du 16 février 2025 » ; le simulateur suit le BOFiP (1er janvier 2025), opposable à l'administration", "statut": "a_confirmer"}
+      }
+    }
+  ]
+}
