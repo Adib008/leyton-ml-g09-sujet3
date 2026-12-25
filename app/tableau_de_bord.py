@@ -61,6 +61,15 @@ def euros(montant):
     return f"{montant:,.0f} €".replace(",", " ")
 
 
+def euros_court(montant):
+    """Montant court pour les cartes (ex. -4,42 M€) : il tient sur les petits écrans."""
+    if abs(montant) >= 1e6:
+        return f"{montant / 1e6:.2f} M€".replace(".", ",")
+    if abs(montant) >= 1e3:
+        return f"{montant / 1e3:.0f} k€"
+    return euros(montant)
+
+
 # ---------------------------------------------------------------- en-tete
 st.title("📑 Copilote de veille réglementaire")
 st.caption("Projet industriel ESISA × Leyton CognitX – Groupe 09 · Changements de la doctrine "
@@ -113,7 +122,8 @@ with onglet_agent:
                    f"{e['comprendre']['f1']:.2f} (évaluation à l'aveugle)")
     with etapes[2].container(border=True):
         st.markdown("**3 · CALCULER**")
-        st.metric("Loi de finances 2025", euros(e["calculer"]["impact"]))
+        st.metric("Loi de finances 2025", euros_court(e["calculer"]["impact"]),
+                  help=euros(e["calculer"]["impact"]))
         st.caption(f"Impact sur {e['calculer']['clients_touches']} clients fictifs · "
                    f"{e['calculer']['alertes_chiffrees']} alertes chiffrées en euros")
     with etapes[3].container(border=True):
@@ -148,7 +158,7 @@ with onglet_impact:
     tableau_impact = agent.tableau_portefeuille(clients, reforme)
     total = tableau_impact["ecart_total"].sum()
     haut = st.columns(3)
-    haut[0].metric("Impact sur le portefeuille", euros(total))
+    haut[0].metric("Impact sur le portefeuille", euros_court(total), help=euros(total))
     haut[1].metric("Clients touchés", int((tableau_impact["ecart_total"].abs() >= 1).sum()))
     haut[2].metric("Risque de contrôle élevé (déclarations 2025)",
                    int((tableau_impact["risque"] == "Élevé").sum()))
