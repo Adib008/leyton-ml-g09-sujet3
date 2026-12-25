@@ -1,0 +1,74 @@
+client_id,client,consultant_id,annee,risque,montant_en_jeu,niveau,constat,detail,montant,source
+CL01,Client fictif 01,C01,2025,Moyen,2160.0,anomalie,Mauvais forfait de fonctionnement,"43% utilisé, 40% en vigueur (Règles depuis le 15/02/2025 (loi de finances pour 2025))",2160.0,BOI-BIC-RICI-10-10-20-25 (version du 13/08/2025)
+CL01,Client fictif 01,C01,2025,Moyen,2160.0,anomalie,CIR déclaré supérieur au calcul,"Déclaré 145 335 €, calculé 143 175 €",2160.0,
+CL01,Client fictif 01,C01,2025,Moyen,2160.0,info,Exercice encore contrôlable,Délai de reprise de 3 ans (point de départ à confirmer),0.0,
+CL02,Client fictif 02,C01,2025,Faible,0,info,Exercice encore contrôlable,Délai de reprise de 3 ans (point de départ à confirmer),0.0,
+CL03,Client fictif 03,C07,2025,Élevé,118192.5,anomalie,Mauvais forfait de fonctionnement,"43% utilisé, 40% en vigueur (Règles depuis le 15/02/2025 (loi de finances pour 2025))",709155.0,BOI-BIC-RICI-10-10-20-25 (version du 13/08/2025)
+CL03,Client fictif 03,C07,2025,Élevé,118192.5,a_verifier,Sous-traitance au-dessus de 2 M€,"Vérifier l'absence de lien de dépendance avec les sous-traitants (plafond 2 M€ si lien, 10 M€ sinon)",0.0,BOI-BIC-RICI-10-10-20-30 (version du 13/08/2025)
+CL03,Client fictif 03,C07,2025,Élevé,118192.5,anomalie,CIR déclaré supérieur au calcul,"Déclaré 31 813 342 €, calculé 31 695 150 €",118192.5,
+CL03,Client fictif 03,C07,2025,Élevé,118192.5,info,Exercice encore contrôlable,Délai de reprise de 3 ans (point de départ à confirmer),0.0,
+CL04,Client fictif 04,C01,2025,Élevé,32040.0,anomalie,Mauvais forfait de fonctionnement,"43% utilisé, 40% en vigueur (Règles depuis le 15/02/2025 (loi de finances pour 2025))",32040.0,BOI-BIC-RICI-10-10-20-25 (version du 13/08/2025)
+CL04,Client fictif 04,C01,2025,Élevé,32040.0,anomalie,CIR déclaré supérieur au calcul,"Déclaré 2 160 240 €, calculé 2 128 200 €",32040.0,
+CL04,Client fictif 04,C01,2025,Élevé,32040.0,info,Exercice encore contrôlable,Délai de reprise de 3 ans (point de départ à confirmer),0.0,
+CL05,Client fictif 05,C01,2025,Faible,0,info,Exercice encore contrôlable,Délai de reprise de 3 ans (point de départ à confirmer),0.0,
+CL06,Client fictif 06,C07,2025,Élevé,33585.0,anomalie,Mauvais forfait de fonctionnement,"43% utilisé, 40% en vigueur (Règles depuis le 15/02/2025 (loi de finances pour 2025))",23985.0,BOI-BIC-RICI-10-10-20-25 (version du 13/08/2025)
+CL06,Client fictif 06,C07,2025,Élevé,33585.0,anomalie,Veille technologique déclarée alors qu'elle est exclue,Exclue pour les dépenses exposées depuis le 15/02/2025,9600.0,impots.gouv.fr – Puis-je prétendre au crédit d'impôt recherche ?
+CL06,Client fictif 06,C07,2025,Élevé,33585.0,anomalie,CIR déclaré supérieur au calcul,"Déclaré 1 376 385 €, calculé 1 342 800 €",33585.0,
+CL06,Client fictif 06,C07,2025,Élevé,33585.0,info,Exercice encore contrôlable,Délai de reprise de 3 ans (point de départ à confirmer),0.0,
+CL07,Client fictif 07,C07,2025,Élevé,658890.0,anomalie,Mauvais forfait de fonctionnement,"43% utilisé, 40% en vigueur (Règles depuis le 15/02/2025 (loi de finances pour 2025))",658890.0,BOI-BIC-RICI-10-10-20-25 (version du 13/08/2025)
+CL07,Client fictif 07,C07,2025,Élevé,658890.0,a_verifier,Sous-traitance au-dessus de 2 M€,"Vérifier l'absence de lien de dépendance avec les sous-traitants (plafond 2 M€ si lien, 10 M€ sinon)",0.0,BOI-BIC-RICI-10-10-20-30 (version du 13/08/2025)
+CL07,Client fictif 07,C07,2025,Élevé,658890.0,anomalie,CIR déclaré supérieur au calcul,"Déclaré 33 151 402 €, calculé 32 492 512 €",658890.0,
+CL07,Client fictif 07,C07,2025,Élevé,658890.0,info,Exercice encore contrôlable,Délai de reprise de 3 ans (point de départ à confirmer),0.0,
+CL08,Client fictif 08,C02,2025,Faible,0,info,Exercice encore contrôlable,Délai de reprise de 3 ans (point de départ à confirmer),0.0,
+CL09,Client fictif 09,C02,2025,Élevé,60675.0,anomalie,Mauvais forfait de fonctionnement,"43% utilisé, 40% en vigueur (Règles depuis le 15/02/2025 (loi de finances pour 2025))",4275.0,BOI-BIC-RICI-10-10-20-25 (version du 13/08/2025)
+CL09,Client fictif 09,C02,2025,Élevé,60675.0,anomalie,Brevets déclarés alors qu'ils sont exclus,Dépenses de brevets exclues pour les dépenses exposées depuis le 15/02/2025,6900.0,BOI-BIC-RICI-10-10-20 (version du 13/08/2025)
+CL09,Client fictif 09,C02,2025,Élevé,60675.0,anomalie,Veille technologique déclarée alors qu'elle est exclue,Exclue pour les dépenses exposées depuis le 15/02/2025,6600.0,impots.gouv.fr – Puis-je prétendre au crédit d'impôt recherche ?
+CL09,Client fictif 09,C02,2025,Élevé,60675.0,anomalie,Jeunes docteurs encore comptés au double,Régime spécial supprimé pour les dépenses exposées depuis le 15/02/2025,42900.0,impots.gouv.fr – Puis-je prétendre au crédit d'impôt recherche ?
+CL09,Client fictif 09,C02,2025,Élevé,60675.0,anomalie,CIR déclaré supérieur au calcul,"Déclaré 330 150 €, calculé 269 475 €",60675.0,
+CL09,Client fictif 09,C02,2025,Élevé,60675.0,info,Exercice encore contrôlable,Délai de reprise de 3 ans (point de départ à confirmer),0.0,
+CL10,Client fictif 10,C04,2025,Moyen,6795.0,anomalie,Mauvais forfait de fonctionnement,"43% utilisé, 40% en vigueur (Règles depuis le 15/02/2025 (loi de finances pour 2025))",6795.0,BOI-BIC-RICI-10-10-20-25 (version du 13/08/2025)
+CL10,Client fictif 10,C04,2025,Moyen,6795.0,anomalie,CIR déclaré supérieur au calcul,"Déclaré 356 145 €, calculé 349 350 €",6795.0,
+CL10,Client fictif 10,C04,2025,Moyen,6795.0,info,Exercice encore contrôlable,Délai de reprise de 3 ans (point de départ à confirmer),0.0,
+CL11,Client fictif 11,C04,2025,Faible,0,info,Exercice encore contrôlable,Délai de reprise de 3 ans (point de départ à confirmer),0.0,
+CL12,Client fictif 12,C02,2025,Élevé,24450.0,anomalie,Mauvais forfait de fonctionnement,"43% utilisé, 40% en vigueur (Règles depuis le 15/02/2025 (loi de finances pour 2025))",3150.0,BOI-BIC-RICI-10-10-20-25 (version du 13/08/2025)
+CL12,Client fictif 12,C02,2025,Élevé,24450.0,anomalie,Brevets déclarés alors qu'ils sont exclus,Dépenses de brevets exclues pour les dépenses exposées depuis le 15/02/2025,5700.0,BOI-BIC-RICI-10-10-20 (version du 13/08/2025)
+CL12,Client fictif 12,C02,2025,Élevé,24450.0,anomalie,Jeunes docteurs encore comptés au double,Régime spécial supprimé pour les dépenses exposées depuis le 15/02/2025,15600.0,impots.gouv.fr – Puis-je prétendre au crédit d'impôt recherche ?
+CL12,Client fictif 12,C02,2025,Élevé,24450.0,anomalie,CIR déclaré supérieur au calcul,"Déclaré 187 725 €, calculé 163 275 €",24450.0,
+CL12,Client fictif 12,C02,2025,Élevé,24450.0,info,Exercice encore contrôlable,Délai de reprise de 3 ans (point de départ à confirmer),0.0,
+CL13,Client fictif 13,C05,2025,Moyen,5535.0,anomalie,Mauvais forfait de fonctionnement,"43% utilisé, 40% en vigueur (Règles depuis le 15/02/2025 (loi de finances pour 2025))",5535.0,BOI-BIC-RICI-10-10-20-25 (version du 13/08/2025)
+CL13,Client fictif 13,C05,2025,Moyen,5535.0,anomalie,CIR déclaré supérieur au calcul,"Déclaré 305 835 €, calculé 300 300 €",5535.0,
+CL13,Client fictif 13,C05,2025,Moyen,5535.0,info,Exercice encore contrôlable,Délai de reprise de 3 ans (point de départ à confirmer),0.0,
+CL14,Client fictif 14,C05,2025,Faible,0,info,Exercice encore contrôlable,Délai de reprise de 3 ans (point de départ à confirmer),0.0,
+CL15,Client fictif 15,C03,2025,Élevé,12150.0,anomalie,Mauvais forfait de fonctionnement,"43% utilisé, 40% en vigueur (Règles depuis le 15/02/2025 (loi de finances pour 2025))",7650.0,BOI-BIC-RICI-10-10-20-25 (version du 13/08/2025)
+CL15,Client fictif 15,C03,2025,Élevé,12150.0,anomalie,Veille technologique déclarée alors qu'elle est exclue,Exclue pour les dépenses exposées depuis le 15/02/2025,4500.0,impots.gouv.fr – Puis-je prétendre au crédit d'impôt recherche ?
+CL15,Client fictif 15,C03,2025,Élevé,12150.0,anomalie,CIR déclaré supérieur au calcul,"Déclaré 461 025 €, calculé 448 875 €",12150.0,
+CL15,Client fictif 15,C03,2025,Élevé,12150.0,info,Exercice encore contrôlable,Délai de reprise de 3 ans (point de départ à confirmer),0.0,
+CL16,Client fictif 16,C03,2025,Moyen,2070.0,anomalie,Mauvais forfait de fonctionnement,"43% utilisé, 40% en vigueur (Règles depuis le 15/02/2025 (loi de finances pour 2025))",2070.0,BOI-BIC-RICI-10-10-20-25 (version du 13/08/2025)
+CL16,Client fictif 16,C03,2025,Moyen,2070.0,anomalie,CIR déclaré supérieur au calcul,"Déclaré 110 295 €, calculé 108 225 €",2070.0,
+CL16,Client fictif 16,C03,2025,Moyen,2070.0,info,Exercice encore contrôlable,Délai de reprise de 3 ans (point de départ à confirmer),0.0,
+CL17,Client fictif 17,C03,2025,Faible,0,info,Exercice encore contrôlable,Délai de reprise de 3 ans (point de départ à confirmer),0.0,
+CL18,Client fictif 18,C03,2025,Élevé,49350.0,anomalie,Mauvais forfait de fonctionnement,"43% utilisé, 40% en vigueur (Règles depuis le 15/02/2025 (loi de finances pour 2025))",4050.0,BOI-BIC-RICI-10-10-20-25 (version du 13/08/2025)
+CL18,Client fictif 18,C03,2025,Élevé,49350.0,anomalie,Veille technologique déclarée alors qu'elle est exclue,Exclue pour les dépenses exposées depuis le 15/02/2025,2400.0,impots.gouv.fr – Puis-je prétendre au crédit d'impôt recherche ?
+CL18,Client fictif 18,C03,2025,Élevé,49350.0,anomalie,Jeunes docteurs encore comptés au double,Régime spécial supprimé pour les dépenses exposées depuis le 15/02/2025,42900.0,impots.gouv.fr – Puis-je prétendre au crédit d'impôt recherche ?
+CL18,Client fictif 18,C03,2025,Élevé,49350.0,anomalie,CIR déclaré supérieur au calcul,"Déclaré 312 825 €, calculé 263 475 €",49350.0,
+CL18,Client fictif 18,C03,2025,Élevé,49350.0,info,Exercice encore contrôlable,Délai de reprise de 3 ans (point de départ à confirmer),0.0,
+CL19,Client fictif 19,C04,2025,Moyen,7290.0,anomalie,Mauvais forfait de fonctionnement,"43% utilisé, 40% en vigueur (Règles depuis le 15/02/2025 (loi de finances pour 2025))",7290.0,BOI-BIC-RICI-10-10-20-25 (version du 13/08/2025)
+CL19,Client fictif 19,C04,2025,Moyen,7290.0,anomalie,CIR déclaré supérieur au calcul,"Déclaré 477 690 €, calculé 470 400 €",7290.0,
+CL19,Client fictif 19,C04,2025,Moyen,7290.0,info,Exercice encore contrôlable,Délai de reprise de 3 ans (point de départ à confirmer),0.0,
+CL20,Client fictif 20,C04,2025,Faible,0,info,Exercice encore contrôlable,Délai de reprise de 3 ans (point de départ à confirmer),0.0,
+CL21,Client fictif 21,C05,2025,Élevé,11175.0,anomalie,Mauvais forfait de fonctionnement,"43% utilisé, 40% en vigueur (Règles depuis le 15/02/2025 (loi de finances pour 2025))",11175.0,BOI-BIC-RICI-10-10-20-25 (version du 13/08/2025)
+CL21,Client fictif 21,C05,2025,Élevé,11175.0,anomalie,CIR déclaré supérieur au calcul,"Déclaré 792 050 €, calculé 780 875 €",11175.0,
+CL21,Client fictif 21,C05,2025,Élevé,11175.0,info,Exercice encore contrôlable,Délai de reprise de 3 ans (point de départ à confirmer),0.0,
+CL22,Client fictif 22,C05,2025,Moyen,7065.0,anomalie,Mauvais forfait de fonctionnement,"43% utilisé, 40% en vigueur (Règles depuis le 15/02/2025 (loi de finances pour 2025))",7065.0,BOI-BIC-RICI-10-10-20-25 (version du 13/08/2025)
+CL22,Client fictif 22,C05,2025,Moyen,7065.0,anomalie,CIR déclaré supérieur au calcul,"Déclaré 474 015 €, calculé 466 950 €",7065.0,
+CL22,Client fictif 22,C05,2025,Moyen,7065.0,info,Exercice encore contrôlable,Délai de reprise de 3 ans (point de départ à confirmer),0.0,
+CL23,Client fictif 23,C07,2025,Faible,0,info,Exercice encore contrôlable,Délai de reprise de 3 ans (point de départ à confirmer),0.0,
+CL24,Client fictif 24,C02,2025,Élevé,128820.0,anomalie,Mauvais forfait de fonctionnement,"43% utilisé, 40% en vigueur (Règles depuis le 15/02/2025 (loi de finances pour 2025))",7020.0,BOI-BIC-RICI-10-10-20-25 (version du 13/08/2025)
+CL24,Client fictif 24,C02,2025,Élevé,128820.0,anomalie,Brevets déclarés alors qu'ils sont exclus,Dépenses de brevets exclues pour les dépenses exposées depuis le 15/02/2025,6000.0,BOI-BIC-RICI-10-10-20 (version du 13/08/2025)
+CL24,Client fictif 24,C02,2025,Élevé,128820.0,anomalie,Veille technologique déclarée alors qu'elle est exclue,Exclue pour les dépenses exposées depuis le 15/02/2025,2700.0,impots.gouv.fr – Puis-je prétendre au crédit d'impôt recherche ?
+CL24,Client fictif 24,C02,2025,Élevé,128820.0,anomalie,Jeunes docteurs encore comptés au double,Régime spécial supprimé pour les dépenses exposées depuis le 15/02/2025,113100.0,impots.gouv.fr – Puis-je prétendre au crédit d'impôt recherche ?
+CL24,Client fictif 24,C02,2025,Élevé,128820.0,anomalie,CIR déclaré supérieur au calcul,"Déclaré 671 820 €, calculé 543 000 €",128820.0,
+CL24,Client fictif 24,C02,2025,Élevé,128820.0,info,Exercice encore contrôlable,Délai de reprise de 3 ans (point de départ à confirmer),0.0,
+CL25,Client fictif 25,C01,2025,Moyen,6225.0,anomalie,Mauvais forfait de fonctionnement,"43% utilisé, 40% en vigueur (Règles depuis le 15/02/2025 (loi de finances pour 2025))",6225.0,BOI-BIC-RICI-10-10-20-25 (version du 13/08/2025)
+CL25,Client fictif 25,C01,2025,Moyen,6225.0,anomalie,CIR déclaré supérieur au calcul,"Déclaré 352 975 €, calculé 346 750 €",6225.0,
+CL25,Client fictif 25,C01,2025,Moyen,6225.0,info,Exercice encore contrôlable,Délai de reprise de 3 ans (point de départ à confirmer),0.0,
