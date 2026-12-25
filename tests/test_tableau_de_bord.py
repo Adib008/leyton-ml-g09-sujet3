@@ -60,3 +60,10 @@ def test_l_application_se_lance_sans_erreur():
     assert len(application.tabs) == 6
     labels = [m.label for m in application.metric]
     assert "Critiques" in labels and "Clients à risque élevé" in labels
+
+
+def test_deuxieme_avis_ne_supprime_aucune_alerte(changements):
+    assert set(changements["deuxieme_avis"]) <= {"", "confirmé", "à revoir"}
+    relus = changements[changements["deuxieme_avis"] != ""]
+    assert (relus["niveau_predit"] == "critique").all()
+    assert (changements["deuxieme_avis"] == "à revoir").any()
