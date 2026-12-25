@@ -42,6 +42,22 @@ métier), ensuite le meilleur F1 macro.
 
 Détails : `reports/resultats_comparaison_niveaux.md`.
 
+### Deuxième avis d'un modèle de langage (Gemini, offre gratuite)
+
+Chaque alerte critique du modèle Prudent est relue par `gemini-3.5-flash-lite` avec notre
+grille (`src/modeles/05_deuxieme_avis_llm.py`). Si le modèle de langage n'est pas d'accord,
+l'alerte **n'est pas supprimée** : elle est marquée « à revoir » et passe en priorité basse.
+
+| Approche | F1 macro | Rappel critique | Précision critique | Fausses alertes |
+|---|---|---|---|---|
+| Prudent seul | 0,69 | 0,86 (18 / 21) | 0,56 | 14 |
+| Prudent + deuxième avis | **0,80** | 0,81 (17 / 21) | **0,85** | **3** |
+
+Choix assumé : on divise les fausses alertes par 4 pour un changement critique de moins
+(BOI-BIC-CHAMP-80-10-80, 2014), qui reste visible « à revoir ». L'exigence métier
+(rappel critique ≥ 0,80) est respectée. Mesuré une seule fois sur la référence, sans réglage.
+Sur les 60 alertes critiques actuelles, 49 sont confirmées et 11 passent « à revoir ».
+
 ## 5. Erreurs connues et choix assumé
 
 - **14 fausses alertes** sur 60 (11 changements informatifs et 3 bruits classés critiques) :
@@ -49,6 +65,8 @@ Détails : `reports/resultats_comparaison_niveaux.md`.
 - **3 changements critiques ratés** : c'est l'erreur la plus coûteuse (client mal conseillé),
   donc le modèle est réglé pour la limiter, au prix de plus de fausses alertes.
 - **Petit jeu de référence** (60 lignes) : l'intervalle de confiance du F1 est large.
+- **Étiquettes de référence** produites avec l'aide d'un modèle de langage (Claude) : une
+  vérification humaine des 60 lignes rendrait la comparaison avec Gemini plus solide.
 - Les règles simples n'étaient d'accord avec la grille que dans 64 % des cas : nous avons
   ré-annoté 193 lignes avant d'entraîner (`reports/reannotation_regles.md`).
 - **Apprentissage actif** : 218 changements de plus ont été annotés avec la même grille
@@ -60,7 +78,7 @@ Détails : `reports/resultats_comparaison_niveaux.md`.
 
 | Garantie | Mise en œuvre |
 |---|---|
-| 100 % local | Aucun texte ni chiffre client envoyé à un service externe |
+| Données clients locales | Aucune donnée client envoyée à un service externe ; seul le deuxième avis envoie des **textes publics du BOFiP** à Gemini |
 | Explicable | Chaque alerte affiche la raison (règle ou modèle), la probabilité et la source BOFiP |
 | Traçable | Journal des alertes chaîné par empreintes SHA-256 (`src/securite/journal_alertes.py`) |
 | Validation humaine | Aucune note client n'est envoyée sans la validation du consultant |
