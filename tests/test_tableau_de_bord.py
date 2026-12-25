@@ -57,5 +57,6 @@ def test_l_application_se_lance_sans_erreur():
     application = AppTest.from_file(str(RACINE / "app" / "tableau_de_bord.py"),
                                     default_timeout=60).run()
     assert not application.exception
-    assert len(application.tabs) == 4
-    assert application.metric[1].label == "Critiques"
+    assert len(application.tabs) == 6
+    labels = [m.label for m in application.metric]
+    assert "Critiques" in labels and "Clients à risque élevé" in labels
