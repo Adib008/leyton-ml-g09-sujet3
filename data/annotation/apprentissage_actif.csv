@@ -1,0 +1,219 @@
+change_id,doc_id,date_old,date_new,niveau_regles,niveau_modele,marge_modele,niveau_methode_b,justification_b,lot
+BOI-BIC-PVMV-20-20-30__2018-07-04,BOI-BIC-PVMV-20-20-30,2012-09-12,2018-07-04,critique,informatif,0.003,critique,"Taux réduit des plus-values à long terme de 16 % à 12,8 %",incertitude
+BOI-BIC-CHAMP-40-20__2016-07-06,BOI-BIC-CHAMP-40-20,2016-02-03,2016-07-06,informatif,critique,0.004,critique,Gîtes ruraux retirés du régime des meublés de tourisme (champ modifié),incertitude
+BOI-BIC-AMT-10-30-30-10__2014-02-19,BOI-BIC-AMT-10-30-30-10,2012-09-12,2014-02-19,critique,informatif,0.005,informatif,Renvois réécrits et une taxe ajoutée à la liste,incertitude
+BOI-BIC-PROV-60-80-10__2014-10-20,BOI-BIC-PROV-60-80-10,2012-09-12,2014-10-20,bruit,informatif,0.009,bruit,Renvois au CGI réécrits,incertitude
+BOI-BIC-AMT-10-40-20__2017-01-04,BOI-BIC-AMT-10-40-20,2012-09-12,2017-01-04,critique,bruit,0.01,bruit,Espace ajoutée avant le signe %,incertitude
+BOI-BIC-PROV-30-30-30__2013-12-16,BOI-BIC-PROV-30-30-30,2012-09-12,2013-12-16,critique,informatif,0.01,informatif,Texte réécrit avec une remarque de renvoi,incertitude
+BOI-BIC-PROV-60-60-10__2018-04-04,BOI-BIC-PROV-60-60-10,2017-08-02,2018-04-04,critique,informatif,0.012,critique,Prorogation de la provision des entreprises de presse (date des exercices),incertitude
+BOI-RES-TVA-000075__2022-10-26,BOI-RES-TVA-000075,2021-04-21,2022-10-26,informatif,bruit,0.015,informatif,Rescrit TVA reformulé,incertitude
+BOI-BIC-CHAMP-80-10-20-10__2014-06-25,BOI-BIC-CHAMP-80-10-20-10,2012-11-02,2014-06-25,critique,bruit,0.017,informatif,"Présentation des ZFU réécrite, sigle ZFU",incertitude
+BOI-BIC-PVMV-40-20-40__2016-02-03,BOI-BIC-PVMV-40-20-40,2012-09-12,2016-02-03,critique,informatif,0.02,critique,Abrogation de l'exonération (débits de boissons),incertitude
+BOI-BIC-CHG-20-10-20__2016-02-03,BOI-BIC-CHG-20-10-20,2012-11-12,2016-02-03,informatif,bruit,0.023,bruit,« req. » supprimé des références de jurisprudence,incertitude
+BOI-BIC-CHAMP-80-10__2026-07-29,BOI-BIC-CHAMP-80-10,2022-08-10,2026-07-29,critique,informatif,0.024,critique,"Nouvelles exonérations (FRR) ajoutées, régimes clos",incertitude
+BOI-BIC-RICI-20-10-20-20__2016-06-01,BOI-BIC-RICI-20-10-20-20,2015-07-08,2016-06-01,critique,bruit,0.024,critique,"Taux de rétrocession de 66 % à 56 %, taux de réduction modifiés",incertitude
+BOI-BIC-PVMV-40-10-70__2012-11-19,BOI-BIC-PVMV-40-10-70,2012-09-12,2012-11-19,informatif,bruit,0.025,bruit,Mise en forme d'un exemple chiffré,incertitude
+BOI-BIC-RICI-20-30-10-20__2016-08-03,BOI-BIC-RICI-20-30-10-20,2015-08-05,2016-08-03,critique,informatif,0.026,informatif,Exemple ajouté et commentaires mis en consultation publique,incertitude
+BOI-BIC-RICI-10-110-30__2016-05-04,BOI-BIC-RICI-10-110-30,2015-03-04,2016-05-04,critique,informatif,0.03,critique,Délai porté à trois ans à compter du 1er janvier 2016,incertitude
+BOI-BIC-RICI-10-50__2023-02-08,BOI-BIC-RICI-10-50,2022-03-30,2023-02-08,critique,informatif,0.031,critique,"Crédit formation des dirigeants prorogé, condition de doublement",incertitude
+BOI-BIC-CHAMP-40-20__2017-04-05,BOI-BIC-CHAMP-40-20,2016-07-06,2017-04-05,critique,informatif,0.037,critique,Location meublée occasionnelle : nouvelle règle (LF rectificative 2016),incertitude
+BOI-BIC-CHAMP-40-20__2018-02-07,BOI-BIC-CHAMP-40-20,2017-04-05,2018-02-07,informatif,critique,0.038,informatif,Rédaction du seuil des meublés de tourisme précisée,incertitude
+BOI-RES-IR-000101__2024-08-22,BOI-RES-IR-000101,2022-03-02,2024-08-22,bruit,informatif,0.041,bruit,Changements de forme,incertitude
+BOI-BIC-BASE-80-20__2014-02-18,BOI-BIC-BASE-80-20,2012-09-12,2014-02-18,bruit,informatif,0.043,informatif,"Jurisprudence citée, sans nouveauté doctrinale",incertitude
+BOI-BIC-RICI-20-30-10-10__2021-02-03,BOI-BIC-RICI-20-30-10-10,2019-08-07,2021-02-03,critique,informatif,0.046,critique,Plafond mécénat de 10 000 € à 20 000 €,incertitude
+BOI-BIC-AMT-10-50-20__2012-12-03,BOI-BIC-AMT-10-50-20,2012-09-12,2012-12-03,informatif,bruit,0.049,bruit,Références CERFA mises en forme,incertitude
+BOI-BIC-BASE-10__2021-05-12,BOI-BIC-BASE-10,2016-07-06,2021-05-12,bruit,critique,0.049,bruit,Diff vide,incertitude
+BOI-BIC-PVMV-40-20-20-20__2014-03-25,BOI-BIC-PVMV-40-20-20-20,2012-09-12,2014-03-25,informatif,bruit,0.055,bruit,Renvoi ajouté,incertitude
+BOI-BIC-DECLA-10-40-10__2018-05-09,BOI-BIC-DECLA-10-40-10,2013-05-17,2018-05-09,critique,informatif,0.056,critique,EURL éligibles au micro-BIC à compter de 2016,incertitude
+BOI-BIC-RICI-10-150-10__2017-03-01,BOI-BIC-RICI-10-150-10,2013-11-26,2017-03-01,bruit,informatif,0.059,bruit,Paragraphes déplacés,incertitude
+BOI-BIC-AMT-10-10__2022-06-08,BOI-BIC-AMT-10-10,2012-09-12,2022-06-08,bruit,informatif,0.059,bruit,Aucun changement de fond,incertitude
+BOI-BIC-RICI-10-150-30-10__2019-06-05,BOI-BIC-RICI-10-150-30-10,2016-06-01,2019-06-05,informatif,bruit,0.061,bruit,« droit communautaire » remplacé par « droit de l'UE »,incertitude
+BOI-BIC-CHG-70-10__2021-02-03,BOI-BIC-CHG-70-10,2019-08-07,2021-02-03,informatif,critique,0.061,informatif,Présentation du mécénat réécrite,incertitude
+BOI-BIC-BASE__2019-03-06,BOI-BIC-BASE,2015-04-21,2019-03-06,bruit,critique,0.064,bruit,Intitulé d'un titre du sommaire modifié,incertitude
+BOI-BIC-PTP-10-10-20-20__2017-08-02,BOI-BIC-PTP-10-10-20-20,2015-02-04,2017-08-02,critique,informatif,0.064,informatif,Liste des provisions complétée dans la rédaction,incertitude
+BOI-BIC-RICI-10-150-30-20__2016-04-06,BOI-BIC-RICI-10-150-30-20,2015-02-04,2016-04-06,informatif,critique,0.069,bruit,« imprimé » remplacé par « formulaire »,incertitude
+BOI-RES-TVA-000107__2024-12-11,BOI-RES-TVA-000107,2022-05-11,2024-12-11,informatif,critique,0.071,critique,Commentaires retirés (fin de la doctrine applicable),incertitude
+BOI-BIC-PROV-60-60-10__2014-02-19,BOI-BIC-PROV-60-60-10,2012-09-12,2014-02-19,informatif,critique,0.071,bruit,Changements de forme,incertitude
+BOI-BIC-RICI-20-30-40__2021-02-03,BOI-BIC-RICI-20-30-40,,2021-02-03,critique,informatif,0.076,informatif,Nouveau document : commentaires déplacés depuis un autre BOI,incertitude
+BOI-BIC-CHAMP-80-10-20__2014-06-25,BOI-BIC-CHAMP-80-10-20,2012-09-12,2014-06-25,critique,bruit,0.077,informatif,"Présentation réécrite, règle inchangée",incertitude
+BOI-BIC-RICI-10-70-20__2013-05-31,BOI-BIC-RICI-10-70-20,2012-09-12,2013-05-31,informatif,critique,0.08,informatif,Précision ajoutée sur deux situations d'associés,incertitude
+BOI-BIC-DECLA-10-40-30__2018-05-09,BOI-BIC-DECLA-10-40-30,2012-09-12,2018-05-09,critique,informatif,0.08,critique,Nouvelles conséquences du dépassement des seuils (loi ACTPE 2014),incertitude
+BOI-BIC-CHG-20-20-10__2019-01-09,BOI-BIC-CHG-20-20-10,2013-09-23,2019-01-09,bruit,informatif,0.081,bruit,« n » remplacé par « N »,incertitude
+BOI-BIC-CHAMP-80-10-20-30__2014-06-25,BOI-BIC-CHAMP-80-10-20-30,2012-09-12,2014-06-25,critique,bruit,0.085,bruit,Citation de la loi remise en forme,incertitude
+BOI-BIC-RICI-10-150-10__2013-11-26,BOI-BIC-RICI-10-150-10,2013-03-04,2013-11-26,critique,bruit,0.085,informatif,Précisions sur l'assiette du CICE,incertitude
+BOI-BIC-PVMV-20-10__2015-02-04,BOI-BIC-PVMV-20-10,2014-02-19,2015-02-04,critique,informatif,0.085,informatif,Précision historique ajoutée,incertitude
+BOI-RES-RPPM-000122__2024-05-30,BOI-RES-RPPM-000122,2023-02-15,2024-05-30,informatif,critique,0.09,critique,Commentaires retirés après une décision du Conseil d'État,incertitude
+BOI-BIC-DECLA-30-60-30-20__2014-10-20,BOI-BIC-DECLA-30-60-30-20,2013-01-18,2014-10-20,bruit,informatif,0.091,bruit,Changements de forme,incertitude
+BOI-BIC-RICI-10-60__2017-06-07,BOI-BIC-RICI-10-60,2015-07-01,2017-06-07,critique,informatif,0.1,critique,Taux du crédit d'impôt Corse porté à 30 % pour les TPE,incertitude
+BOI-BIC-CHAMP-80-10-90-20__2019-05-22,BOI-BIC-CHAMP-80-10-90-20,2018-07-04,2019-05-22,bruit,critique,0.105,critique,Nouvelle date d'entrée pour 9 communes (zonage élargi),incertitude
+BOI-BIC-PROV-50__2014-04-16,BOI-BIC-PROV-50,2012-09-12,2014-04-16,informatif,critique,0.106,informatif,Présentation des provisions réécrite,incertitude
+BOI-BIC-RICI-10-150-40__2015-02-04,BOI-BIC-RICI-10-150-40,2013-11-26,2015-02-04,critique,bruit,0.107,critique,Obligation déclarative du CICE modifiée (dispense conditionnelle),incertitude
+BOI-BIC-CHAMP-80-10-30__2019-06-26,BOI-BIC-CHAMP-80-10-30,2018-07-04,2019-06-26,informatif,critique,0.108,bruit,Paragraphe déplacé,incertitude
+BOI-BIC-DECLA-30-60-20__2013-01-18,BOI-BIC-DECLA-30-60-20,2012-09-12,2013-01-18,informatif,bruit,0.109,bruit,Changements de forme,incertitude
+BOI-BIC-RICI-20-30-10-20__2017-02-07,BOI-BIC-RICI-20-30-10-20,2016-08-03,2017-02-07,critique,informatif,0.11,bruit,Majuscule dans un exemple,incertitude
+BOI-BIC-DECLA-10-10-10__2018-06-01,BOI-BIC-DECLA-10-10-10,2018-05-09,2018-06-01,critique,informatif,0.122,critique,Seuils du régime micro-entreprises relevés,incertitude
+BOI-BIC-PTP-10-20-10-20__2016-05-04,BOI-BIC-PTP-10-20-10-20,2015-08-05,2016-05-04,critique,informatif,0.124,critique,Nouveau régime pour les SCOP membres d'un groupement,incertitude
+BOI-BIC-CHAMP-70-20-20__2019-07-10,BOI-BIC-CHAMP-70-20-20,2017-03-01,2019-07-10,critique,informatif,0.125,critique,Droit de renonciation à l'option pour l'IS ajouté,incertitude
+BOI-BIC-PVMV-20-20-20__2014-04-14,BOI-BIC-PVMV-20-20-20,2012-09-12,2014-04-14,informatif,bruit,0.13,bruit,Renvois réécrits,incertitude
+BOI-BIC-RICI-10-110-30__2022-05-04,BOI-BIC-RICI-10-110-30,2017-08-07,2022-05-04,critique,informatif,0.132,bruit,"Sigle éco-PTZ, renvois",incertitude
+BOI-BIC-RICI-10-150-40__2013-02-26,BOI-BIC-RICI-10-150-40,2013-02-05,2013-02-26,critique,informatif,0.132,informatif,"Fin de consultation publique, précision sur les contrats aidés",incertitude
+BOI-BIC-PVMV-30-30__2020-08-06,BOI-BIC-PVMV-30-30,2016-02-03,2020-08-06,bruit,informatif,0.135,bruit,Page sommaire mise à jour,incertitude
+BOI-BIC-DECLA-30-60-30-10__2013-01-18,BOI-BIC-DECLA-30-60-30-10,2012-09-12,2013-01-18,informatif,bruit,0.138,bruit,Tirets ajoutés aux numéros de formulaires,incertitude
+BOI-BIC-PVMV-40-20-20-30__2025-07-23,BOI-BIC-PVMV-40-20-20-30,2022-05-11,2025-07-23,critique,informatif,0.14,critique,Nouvelles conditions d'application de l'exonération (I quater 151 septies A),incertitude
+BOI-BIC-PVMV-20-40-10__2014-06-27,BOI-BIC-PVMV-20-40-10,2012-09-12,2014-06-27,informatif,bruit,0.141,bruit,Renvois au CGI réécrits,incertitude
+BOI-BIC-RICI-10-140-20-20__2016-04-06,BOI-BIC-RICI-10-140-20-20,2015-03-04,2016-04-06,critique,informatif,0.144,critique,Condition de résidence principale limitée aux six premières années,incertitude
+BOI-BIC-BASE-10-30__2016-07-06,BOI-BIC-BASE-10-30,,2016-07-06,critique,informatif,0.146,informatif,Nouveau document avec un exemple d'application (FPI),incertitude
+BOI-BIC-RICI-10-60-20__2017-06-07,BOI-BIC-RICI-10-60-20,2015-07-01,2017-06-07,critique,informatif,0.15,critique,Taux du crédit d'impôt Corse porté à 30 % pour les TPE,incertitude
+BOI-BIC-RICI-20-10-20-40__2016-06-01,BOI-BIC-RICI-20-10-20-40,2015-07-08,2016-06-01,critique,informatif,0.15,bruit,Changements de forme,incertitude
+BOI-BIC-RICI-10-110-30__2024-11-27,BOI-BIC-RICI-10-110-30,2022-05-04,2024-11-27,critique,informatif,0.151,critique,Éco-PTZ : partage des responsabilités et règles réécrites (aménagement),incertitude
+BOI-BIC-RICI-10-150-20__2013-02-26,BOI-BIC-RICI-10-150-20,2013-02-05,2013-02-26,critique,informatif,0.153,informatif,Définition du SMIC annuel et arrondi précisés,incertitude
+BOI-BIC-RICI-10-150-10__2013-02-26,BOI-BIC-RICI-10-150-10,2013-02-05,2013-02-26,informatif,bruit,0.154,informatif,"Fin de consultation, renvoi sur la notion de dirigeant",incertitude
+BOI-BIC-CHAMP-80-10-20-10__2012-11-02,BOI-BIC-CHAMP-80-10-20-10,2012-09-12,2012-11-02,critique,informatif,0.157,bruit,Changements de forme,incertitude
+BOI-BIC-RICI-20-10-10-20__2017-07-05,BOI-BIC-RICI-20-10-10-20,2016-06-01,2017-07-05,critique,informatif,0.159,critique,Nouvelle condition de la réduction d'impôt à compter du 1er janvier 2015,incertitude
+BOI-RES-EAT-000240__2025-12-31,BOI-RES-EAT-000240,2025-12-24,2025-12-31,informatif,critique,0.168,informatif,Rescrit accise : réponse mise à jour,incertitude
+BOI-BIC-PVMV-40-20-50__2014-03-25,BOI-BIC-PVMV-40-20-50,2012-09-12,2014-03-25,informatif,critique,0.174,informatif,Précision sur la condition d'absence de lien (réponse ministérielle),incertitude
+BOI-BIC-RICI-10-150-30-20__2013-11-26,BOI-BIC-RICI-10-150-30-20,2013-03-04,2013-11-26,informatif,bruit,0.183,bruit,Renvois réécrits,incertitude
+BOI-BIC-RICI-10-40__2015-02-04,BOI-BIC-RICI-10-40,2014-04-29,2015-02-04,critique,informatif,0.196,bruit,Majuscule,incertitude
+BOI-BIC-AMT-20-30-50__2014-03-14,BOI-BIC-AMT-20-30-50,2012-09-12,2014-03-14,critique,bruit,0.198,bruit,Temps du verbe modifié,incertitude
+BOI-BIC-CHAMP-80-10-70-20__2018-06-06,BOI-BIC-CHAMP-80-10-70-20,2016-07-06,2018-06-06,critique,informatif,0.204,critique,Clause anti-abus des ZRR assouplie,incertitude
+BOI-BIC-CHAMP-80-10-100-30__2020-04-22,BOI-BIC-CHAMP-80-10-100-30,,2020-04-22,critique,informatif,0.208,critique,Nouveau document : exonération temporaire instaurée,incertitude
+BOI-BIC-RICI-10-150-30-10__2013-03-15,BOI-BIC-RICI-10-150-30-10,2013-03-04,2013-03-15,critique,informatif,0.209,informatif,Précisions sur la comptabilisation du CICE,incertitude
+BOI-BIC-DECLA-10-20__2018-06-01,BOI-BIC-DECLA-10-20,2018-05-09,2018-06-01,critique,informatif,0.209,critique,Régime simplifié et seuils micro modifiés,incertitude
+BOI-BIC-RICI-10-140-20-10__2018-04-04,BOI-BIC-RICI-10-140-20-10,2016-04-06,2018-04-04,informatif,critique,0.217,bruit,Sigle LPF ajouté,incertitude
+BOI-BIC-DECLA-10-40__2018-06-01,BOI-BIC-DECLA-10-40,2018-05-09,2018-06-01,critique,informatif,0.218,bruit,Sigle CGI,incertitude
+BOI-BIC-PVMV-40-20-20-20__2017-04-05,BOI-BIC-PVMV-40-20-20-20,2014-03-25,2017-04-05,critique,informatif,0.223,critique,Nouvelle définition du loueur en meublé professionnel,incertitude
+BOI-BIC-PVMV-40-20-60__2021-06-23,BOI-BIC-PVMV-40-20-60,2012-09-12,2021-06-23,critique,informatif,0.227,critique,Dispositif d'étalement rétabli temporairement (LF 2021),incertitude
+BOI-BIC-DECLA-30-10-20-50__2013-12-16,BOI-BIC-DECLA-30-10-20-50,2012-09-12,2013-12-16,bruit,informatif,0.228,bruit,Renvois réécrits,incertitude
+BOI-BIC-DECLA-30-60-30-30__2013-07-02,BOI-BIC-DECLA-30-60-30-30,2013-01-18,2013-07-02,critique,informatif,0.229,informatif,Mise à jour des téléprocédures pour la campagne 2013,incertitude
+BOI-BIC-AMT-10-30-30-20__2016-03-02,BOI-BIC-AMT-10-30-30-20,2012-09-12,2016-03-02,informatif,critique,0.245,bruit,Renvois réécrits,incertitude
+BOI-BIC-RICI-10-90__2016-02-03,BOI-BIC-RICI-10-90,2012-09-12,2016-02-03,critique,informatif,0.248,informatif,Présentation du crédit d'impôt intéressement réécrite,incertitude
+BOI-BIC-CHG-70-10__2023-05-24,BOI-BIC-CHG-70-10,2021-02-03,2023-05-24,critique,informatif,0.259,bruit,Renvoi mis à jour,incertitude
+BOI-BIC-PROV-20-10-10__2015-02-04,BOI-BIC-PROV-20-10-10,2014-02-19,2015-02-04,critique,informatif,0.259,bruit,Changements de forme,incertitude
+BOI-BIC-CHAMP-80-10-10-20__2015-06-03,BOI-BIC-CHAMP-80-10-10-20,2013-09-17,2015-06-03,bruit,informatif,0.282,bruit,Changements de forme,incertitude
+BOI-BIC-RICI-20-30-10-20__2025-01-08,BOI-BIC-RICI-20-30-10-20,2023-06-21,2025-01-08,informatif,critique,0.283,informatif,Remarque ajoutée pour les bénéfices agricoles,incertitude
+BOI-BIC-PVMV-40-20-30-20__2015-02-04,BOI-BIC-PVMV-40-20-30-20,2014-02-19,2015-02-04,informatif,critique,0.284,bruit,Intitulé de la loi complété,incertitude
+BOI-BIC-RICI-10-110-10__2022-05-04,BOI-BIC-RICI-10-110-10,2019-10-30,2022-05-04,critique,informatif,0.286,critique,Éco-PTZ : nouveaux distributeurs et période 2020-2023,incertitude
+BOI-BIC-PVMV-40-20-30-20__2013-01-28,BOI-BIC-PVMV-40-20-30-20,2012-09-12,2013-01-28,bruit,informatif,0.286,informatif,"Commentaires modifiés sans nouveauté doctrinale, tolérance précisée",incertitude
+BOI-RES-BIC-000017__2025-08-13,BOI-RES-BIC-000017,2021-03-09,2025-08-13,critique,informatif,0.287,critique,"Régime jeunes docteurs supprimé (LF 2025), rescrit retiré",incertitude
+BOI-BIC-PVMV-20-10__2014-02-19,BOI-BIC-PVMV-20-10,2012-09-12,2014-02-19,informatif,critique,0.287,bruit,Accents et références de jurisprudence,incertitude
+BOI-BIC-CHAMP-80-10-50__2018-02-07,BOI-BIC-CHAMP-80-10-50,2015-02-04,2018-02-07,critique,informatif,0.29,bruit,Accent sur « État »,incertitude
+BOI-BIC-CHAMP-80-10-10-20__2018-07-04,BOI-BIC-CHAMP-80-10-10-20,2015-06-03,2018-07-04,critique,informatif,0.291,critique,Nouvelle règle de rattachement pour les exercices clos à compter de 2017,incertitude
+BOI-RES-TVA-000068__2020-05-13,BOI-RES-TVA-000068,2020-04-22,2020-05-13,informatif,bruit,0.298,critique,Période de la tolérance modifiée (à compter du 1er mars 2020),incertitude
+BOI-BIC-CHG-30-10__2017-03-01,BOI-BIC-CHG-30-10,2012-09-12,2017-03-01,critique,informatif,0.3,critique,Ancien plafond de 18 300 € retiré (aménagement du plafond),incertitude
+BOI-BIC-RICI-10-160-40__2017-07-05,BOI-BIC-RICI-10-160-40,2016-06-01,2017-07-05,critique,critique,0.0,critique,Nouvelle mesure de la loi égalité réelle outre-mer (2017),incertitude
+BOI-BIC-CHAMP-80-10-50__2022-03-09,BOI-BIC-CHAMP-80-10-50,2021-05-26,2022-03-09,critique,informatif,0.301,bruit,Sigle BER,incertitude
+BOI-BIC-BASE-100-70__2024-02-21,BOI-BIC-BASE-100-70,2020-07-01,2024-02-21,bruit,bruit,0.003,critique,Déductions exceptionnelles réintroduites : conditions mises à jour,incertitude
+BOI-BIC-BASE-10__2016-07-06,BOI-BIC-BASE-10,2012-10-08,2016-07-06,informatif,informatif,0.005,bruit,Majuscules,incertitude
+BOI-BIC-AMT-10-30-40__2021-06-09,BOI-BIC-AMT-10-30-40,2015-02-04,2021-06-09,critique,informatif,0.306,bruit,Citations de lois réécrites,incertitude
+BOI-BIC-DECLA-30-60-30-20__2013-01-18,BOI-BIC-DECLA-30-60-30-20,2012-09-12,2013-01-18,informatif,bruit,0.307,critique,Pièces exigées pour les transmissions EDI modifiées,incertitude
+BOI-BIC-PTP-10-20-10-20__2015-08-05,BOI-BIC-PTP-10-20-10-20,2013-01-04,2015-08-05,critique,critique,0.009,critique,Nouvelles conditions pour les SCOP d'amorçage (décret 2014),incertitude
+BOI-BIC-CHAMP-80-10-85__2022-11-16,BOI-BIC-CHAMP-80-10-85,2022-03-16,2022-11-16,critique,informatif,0.31,bruit,Changements de forme,incertitude
+BOI-BIC-DECLA-10-30__2018-06-01,BOI-BIC-DECLA-10-30,2018-05-09,2018-06-01,critique,informatif,0.31,critique,Règle transitoire pour les entreprises au régime réel en 2017,incertitude
+BOI-BIC-PVMV-40-20-20-10__2013-11-18,BOI-BIC-PVMV-40-20-20-10,2012-09-12,2013-11-18,bruit,bruit,0.01,informatif,Nouvel exemple ajouté,incertitude
+BOI-BIC-PROV-30-20-30__2014-09-15,BOI-BIC-PROV-30-20-30,2014-06-10,2014-09-15,informatif,informatif,0.01,bruit,"Phrases déplacées, date du règlement ajoutée",incertitude
+BOI-BIC-RICI-10-60-30__2017-06-07,BOI-BIC-RICI-10-60-30,2015-07-01,2017-06-07,critique,informatif,0.313,informatif,Exemple chiffré ajouté,incertitude
+BOI-BIC-CHAMP-70-20-40-20__2014-03-25,BOI-BIC-CHAMP-70-20-40-20,2012-09-12,2014-03-25,informatif,critique,0.313,informatif,Explication ajoutée sur l'objectif du dispositif,incertitude
+BOI-BIC-RICI-10-110-10__2016-05-04,BOI-BIC-RICI-10-110-10,2015-03-04,2016-05-04,informatif,informatif,0.016,bruit,Changements de forme,incertitude
+BOI-BIC-DECLA-30-10-10-30__2015-02-04,BOI-BIC-DECLA-30-10-10-30,2014-12-18,2015-02-04,informatif,informatif,0.017,bruit,Paragraphes déplacés,incertitude
+BOI-BIC-AMT-10-20__2014-03-12,BOI-BIC-AMT-10-20,2012-12-31,2014-03-12,critique,critique,0.018,bruit,Changements de forme,incertitude
+BOI-BIC-CHAMP-80-10-40__2013-02-05,BOI-BIC-CHAMP-80-10-40,2012-09-12,2013-02-05,bruit,informatif,0.319,informatif,Référence à la loi sur la désignation des pôles ajoutée,incertitude
+BOI-BIC-DECLA-10-20__2018-05-09,BOI-BIC-DECLA-10-20,2016-07-06,2018-05-09,critique,informatif,0.319,critique,"EURL éligibles au micro-BIC, condition liée à la TVA",incertitude
+BOI-BIC-DEF-20-10__2017-03-01,BOI-BIC-DEF-20-10,2015-07-08,2017-03-01,bruit,informatif,0.32,informatif,Précision sur les mesures transitoires,incertitude
+BOI-BIC-CHAMP-80-10-90-30__2018-07-04,BOI-BIC-CHAMP-80-10-90-30,,2018-07-04,critique,informatif,0.32,critique,Nouveau document : exonération temporaire instaurée,incertitude
+BOI-BIC-PVMV-40-20-30-20__2014-02-19,BOI-BIC-PVMV-40-20-30-20,2013-01-28,2014-02-19,informatif,informatif,0.021,informatif,Précision sur le redevable de l'imposition,incertitude
+BOI-BIC-CHAMP__2020-02-05,BOI-BIC-CHAMP,2016-07-06,2020-02-05,bruit,bruit,0.022,bruit,Sigle BIC,incertitude
+BOI-BIC-DECLA-30-60-40__2013-01-18,BOI-BIC-DECLA-30-60-40,2012-09-12,2013-01-18,critique,informatif,0.324,critique,Obligations de télérèglement (CVAE) ajoutées,incertitude
+BOI-BIC-RICI-20-10-20-10__2024-08-21,BOI-BIC-RICI-20-10-20-10,2024-07-03,2024-08-21,critique,critique,0.025,informatif,Rescrit rectificatif : tableau corrigé,incertitude
+BOI-BIC-CHAMP-80-10-50__2014-08-28,BOI-BIC-CHAMP-80-10-50,2012-09-12,2014-08-28,critique,critique,0.028,critique,Condition de respect du règlement de minimis ajoutée,incertitude
+BOI-BIC-CHAMP-70-20-30__2019-07-10,BOI-BIC-CHAMP-70-20-30,2012-09-12,2019-07-10,critique,critique,0.028,critique,Droit de renonciation à l'option IS applicable à compter de 2019,incertitude
+BOI-BIC-PROV-60-60-20__2014-02-19,BOI-BIC-PROV-60-60-20,2012-09-12,2014-02-19,critique,critique,0.028,critique,Condition de prix (75 %) pour les publications de presse,incertitude
+BOI-BIC-CHAMP-80-10-70__2026-07-08,BOI-BIC-CHAMP-80-10-70,2019-06-26,2026-07-08,critique,critique,0.029,critique,ZRR remplacées par France Ruralités Revitalisation (LF 2024),incertitude
+BOI-BIC-CHG-70-20__2016-01-06,BOI-BIC-CHG-70-20,2012-09-12,2016-01-06,bruit,informatif,0.329,bruit,Références de jurisprudence réorganisées,incertitude
+BOI-BIC-RICI-10-180__2024-07-03,BOI-BIC-RICI-10-180,,2024-07-03,critique,critique,0.036,critique,Nouveau document : création du crédit d'impôt industrie verte (C3IV),incertitude
+BOI-BIC-PVMV-40-20-20-20__2019-03-20,BOI-BIC-PVMV-40-20-20-20,2017-04-05,2019-03-20,informatif,informatif,0.039,critique,Conditions du loueur en meublé professionnel modifiées (Conseil constitutionnel),incertitude
+BOI-BIC-CHAMP-80-10-100-10__2022-05-11,BOI-BIC-CHAMP-80-10-100-10,2021-06-30,2022-05-11,bruit,bruit,0.041,bruit,Changements de forme,incertitude
+BOI-BIC-BASE-100-40__2020-06-10,BOI-BIC-BASE-100-40,,2020-06-10,critique,critique,0.042,critique,Nouveau document : déduction exceptionnelle pour les navires,incertitude
+BOI-BIC-CESS-40__2013-07-15,BOI-BIC-CESS-40,2012-09-12,2013-07-15,bruit,bruit,0.043,informatif,Rappel historique sur le délai de déclaration,incertitude
+BOI-BIC-CHAMP-80-10-85__2021-10-27,BOI-BIC-CHAMP-80-10-85,2020-02-26,2021-10-27,informatif,critique,0.343,bruit,Renvoi corrigé,incertitude
+BOI-BIC-BASE-10-10__2014-03-14,BOI-BIC-BASE-10-10,2013-03-04,2014-03-14,critique,informatif,0.344,informatif,Jurisprudence ajoutée,incertitude
+BOI-BIC-PVMV-30-30-60-30__2013-01-07,BOI-BIC-PVMV-30-30-60-30,2012-09-12,2013-01-07,bruit,informatif,0.344,informatif,Exemple de soulte réécrit,incertitude
+BOI-BIC-AMT-10-20__2017-03-01,BOI-BIC-AMT-10-20,2014-03-12,2017-03-01,critique,critique,0.044,bruit,« req. » supprimé,incertitude
+BOI-BIC-DECLA-10-30__2022-05-11,BOI-BIC-DECLA-10-30,2018-06-01,2022-05-11,critique,critique,0.045,critique,Délais d'option pour un régime réel allongés à compter de 2022,incertitude
+BOI-BIC-CHG-40-50-30__2014-10-27,BOI-BIC-CHG-40-50-30,2012-09-12,2014-10-27,informatif,informatif,0.045,bruit,Citation de la loi complétée,incertitude
+BOI-BIC-CHAMP-80-10-70-10__2017-09-06,BOI-BIC-CHAMP-80-10-70-10,2017-01-04,2017-09-06,critique,critique,0.046,critique,Date de validité du classement ZRR retirée (réforme des critères),incertitude
+BOI-BIC-DECLA-30-10-10-30__2014-02-11,BOI-BIC-DECLA-30-10-10-30,2013-07-15,2014-02-11,informatif,critique,0.347,bruit,Paragraphes déplacés,incertitude
+BOI-BIC-PVMV-40-10-60__2021-06-09,BOI-BIC-PVMV-40-10-60,2012-09-12,2021-06-09,critique,critique,0.049,critique,Nouveau dispositif temporaire de neutralisation (LF 2021),incertitude
+BOI-BIC-RICI-10-140-10__2021-03-10,BOI-BIC-RICI-10-140-10,2016-04-06,2021-03-10,informatif,informatif,0.05,informatif,Présentation des barèmes du PTZ réécrite,incertitude
+BOI-BIC-RICI-10-70__2014-02-27,BOI-BIC-RICI-10-70,2013-05-31,2014-02-27,critique,bruit,0.353,critique,Crédit maîtres-restaurateurs prorogé jusqu'au 31 décembre 2014,incertitude
+BOI-BIC-AMT-20-20-50__2014-05-30,BOI-BIC-AMT-20-20-50,2012-09-12,2014-05-30,informatif,critique,0.356,informatif,Rappel historique complété,incertitude
+BOI-BIC-RICI-10-60-17__2015-07-01,BOI-BIC-RICI-10-60-17,2012-09-12,2015-07-01,informatif,critique,0.357,informatif,Renvoi ajouté sur les modalités de l'option,incertitude
+BOI-BIC-BASE-100__2024-04-17,BOI-BIC-BASE-100,2020-07-01,2024-04-17,critique,critique,0.058,bruit,Page sommaire mise à jour,incertitude
+BOI-BIC-DECLA-10-40-10__2018-06-01,BOI-BIC-DECLA-10-40-10,2018-05-09,2018-06-01,critique,critique,0.058,critique,Condition de revenu pour le versement libératoire à compter de 2016,incertitude
+BOI-BIC-AMT-20-30-30__2026-08-05,BOI-BIC-AMT-20-30-30,2012-09-12,2026-08-05,critique,critique,0.981,critique,"Régime d'amortissement abrogé, commentaires retirés",domaine_leyton
+BOI-BIC-BASE-100-10__2019-03-06,BOI-BIC-BASE-100-10,,2019-03-06,critique,critique,0.854,critique,Nouveau document : déduction exceptionnelle prorogée et aménagée,domaine_leyton
+BOI-BIC-BASE-100-10__2024-02-21,BOI-BIC-BASE-100-10,2019-03-06,2024-02-21,critique,critique,0.836,critique,"Déductions exceptionnelles réintroduites, nouvel exemple de calcul",domaine_leyton
+BOI-BIC-BASE-110-30__2019-07-17,BOI-BIC-BASE-110-30,,2019-07-17,informatif,informatif,0.997,informatif,Nouveau document mis en consultation publique,domaine_leyton
+BOI-BIC-CHAMP-70-20-40-10__2014-03-25,BOI-BIC-CHAMP-70-20-40-10,2012-09-12,2014-03-25,informatif,informatif,0.198,critique,Liste des fonds éligibles modifiée (ordonnance 2013),domaine_leyton
+BOI-BIC-CHAMP-70-20-40-10__2016-03-02,BOI-BIC-CHAMP-70-20-40-10,2014-03-25,2016-03-02,informatif,informatif,0.159,bruit,Sigle CoMoFi,domaine_leyton
+BOI-BIC-CHAMP-80-10-60__2016-06-01,BOI-BIC-CHAMP-80-10-60,2012-09-12,2016-06-01,critique,informatif,0.772,bruit,Changements de forme,domaine_leyton
+BOI-BIC-CHAMP-80-10-70-30__2016-07-06,BOI-BIC-CHAMP-80-10-70-30,,2016-07-06,critique,critique,0.977,critique,Nouveau document : exonération ZRR prorogée et aménagée,domaine_leyton
+BOI-BIC-CHAMP-80-20__2020-03-04,BOI-BIC-CHAMP-80-20,2012-09-12,2020-03-04,bruit,bruit,0.994,bruit,Renvois du sommaire réécrits,domaine_leyton
+BOI-BIC-DECLA-30-60-30-30__2015-04-01,BOI-BIC-DECLA-30-60-30-30,2015-02-04,2015-04-01,informatif,informatif,0.964,critique,Obligation d'utiliser la procédure TDFC modifiée,domaine_leyton
+BOI-BIC-RICI-10-100__2013-05-07,BOI-BIC-RICI-10-100,2012-09-12,2013-05-07,informatif,bruit,0.628,bruit,Guillemets et majuscules,domaine_leyton
+BOI-BIC-RICI-10-100__2014-03-18,BOI-BIC-RICI-10-100,2013-09-25,2014-03-18,critique,critique,0.029,critique,Plafond de 30 000 € par an et possibilité de rescrit ajoutés,domaine_leyton
+BOI-BIC-RICI-10-100__2017-06-07,BOI-BIC-RICI-10-100,2014-03-18,2017-06-07,informatif,critique,0.387,critique,Aménagement par la loi de finances pour 2017,domaine_leyton
+BOI-BIC-RICI-10-100__2020-03-04,BOI-BIC-RICI-10-100,2017-06-07,2020-03-04,critique,critique,0.805,critique,Crédit métiers d'art prorogé,domaine_leyton
+BOI-BIC-RICI-10-100__2021-03-24,BOI-BIC-RICI-10-100,2020-03-04,2021-03-24,informatif,informatif,0.962,informatif,Renvoi sur les charges sociales de l'assiette,domaine_leyton
+BOI-BIC-RICI-10-100__2024-03-06,BOI-BIC-RICI-10-100,2021-03-24,2024-03-06,informatif,bruit,0.188,critique,Crédit métiers d'art prorogé jusqu'au 31 décembre 2026,domaine_leyton
+BOI-BIC-RICI-10-150__2013-02-26,BOI-BIC-RICI-10-150,2013-02-05,2013-02-26,bruit,bruit,0.996,bruit,Ponctuation de la liste,domaine_leyton
+BOI-BIC-RICI-10-150__2015-07-01,BOI-BIC-RICI-10-150,2013-02-26,2015-07-01,critique,critique,0.994,informatif,Sommaire complété par une présentation du CICE,domaine_leyton
+BOI-BIC-RICI-10-150__2017-03-01,BOI-BIC-RICI-10-150,2015-07-01,2017-03-01,critique,critique,0.731,critique,"Taux du CICE de 6 % pour 2014-2016, taux DOM",domaine_leyton
+BOI-BIC-RICI-10-150__2018-04-04,BOI-BIC-RICI-10-150,2017-03-01,2018-04-04,critique,critique,0.982,critique,Aménagement du champ et baisse du taux du CICE,domaine_leyton
+BOI-BIC-RICI-10-150__2019-06-05,BOI-BIC-RICI-10-150,2018-04-04,2019-06-05,critique,critique,0.608,critique,Suppression du CICE (LF 2018) avec maintien à Mayotte,domaine_leyton
+BOI-BIC-RICI-10-150-10__2013-03-04,BOI-BIC-RICI-10-150-10,2013-02-26,2013-03-04,informatif,bruit,0.194,bruit,Changements de forme,domaine_leyton
+BOI-BIC-RICI-10-150-10__2018-04-04,BOI-BIC-RICI-10-150-10,2017-03-01,2018-04-04,critique,critique,0.831,critique,Micro-BIC et micro-BNC détachés du régime TVA à compter de 2017,domaine_leyton
+BOI-BIC-RICI-10-150-10__2019-06-05,BOI-BIC-RICI-10-150-10,2018-04-04,2019-06-05,critique,critique,0.715,critique,Suppression du CICE (LF 2018),domaine_leyton
+BOI-BIC-RICI-10-150-20__2013-03-04,BOI-BIC-RICI-10-150-20,2013-02-26,2013-03-04,bruit,bruit,0.843,bruit,Changements de forme,domaine_leyton
+BOI-BIC-RICI-10-150-20__2013-11-26,BOI-BIC-RICI-10-150-20,2013-03-04,2013-11-26,critique,informatif,0.051,informatif,Exemple chiffré recalculé et arrondi,domaine_leyton
+BOI-BIC-RICI-10-150-20__2015-07-01,BOI-BIC-RICI-10-150-20,2013-11-26,2015-07-01,critique,critique,0.951,informatif,Nouvel exemple (salarié intérimaire),domaine_leyton
+BOI-BIC-RICI-10-150-20__2016-03-02,BOI-BIC-RICI-10-150-20,2015-07-01,2016-03-02,bruit,bruit,0.254,bruit,Intitulé « Exemple » ajouté,domaine_leyton
+BOI-BIC-RICI-10-150-20__2017-03-01,BOI-BIC-RICI-10-150-20,2016-03-02,2017-03-01,critique,informatif,0.722,critique,Taux majoré soumis au règlement général d'exemption,domaine_leyton
+BOI-BIC-RICI-10-150-20__2018-04-04,BOI-BIC-RICI-10-150-20,2017-03-01,2018-04-04,critique,critique,0.906,informatif,Exemple et rappel sur le taux de 7 %,domaine_leyton
+BOI-BIC-RICI-10-150-20__2019-06-05,BOI-BIC-RICI-10-150-20,2018-04-04,2019-06-05,critique,informatif,0.199,informatif,Exemple mis à jour avec d'autres valeurs du SMIC,domaine_leyton
+BOI-BIC-RICI-10-150-30-10__2013-02-26,BOI-BIC-RICI-10-150-30-10,2013-02-05,2013-02-26,critique,informatif,0.826,critique,Remboursement immédiat ouvert aux exploitants individuels,domaine_leyton
+BOI-BIC-RICI-10-150-30-10__2013-03-04,BOI-BIC-RICI-10-150-30-10,2013-02-26,2013-03-04,informatif,bruit,0.685,bruit,Numérotation des exemples,domaine_leyton
+BOI-BIC-RICI-10-150-30-10__2013-11-26,BOI-BIC-RICI-10-150-30-10,2013-03-18,2013-11-26,informatif,informatif,0.514,bruit,Coquille,domaine_leyton
+BOI-BIC-RICI-10-150-30-10__2014-07-29,BOI-BIC-RICI-10-150-30-10,2013-11-26,2014-07-29,informatif,informatif,0.95,bruit,"Coquille corrigée, paragraphes déplacés",domaine_leyton
+BOI-BIC-RICI-10-150-30-10__2015-02-04,BOI-BIC-RICI-10-150-30-10,2014-07-29,2015-02-04,informatif,informatif,0.915,informatif,Précisions sur l'utilisation de la créance de CICE,domaine_leyton
+BOI-BIC-RICI-10-150-30-10__2016-04-06,BOI-BIC-RICI-10-150-30-10,2015-02-04,2016-04-06,informatif,bruit,0.622,bruit,Majuscules,domaine_leyton
+BOI-BIC-RICI-10-150-30-10__2016-06-01,BOI-BIC-RICI-10-150-30-10,2016-04-06,2016-06-01,bruit,bruit,0.111,informatif,Nouveau règlement européen cité,domaine_leyton
+BOI-BIC-RICI-10-150-30-10__2019-06-12,BOI-BIC-RICI-10-150-30-10,2019-06-05,2019-06-12,informatif,informatif,0.893,bruit,Coquilles,domaine_leyton
+BOI-BIC-RICI-10-150-30-20__2013-02-26,BOI-BIC-RICI-10-150-30-20,2013-02-06,2013-02-26,bruit,bruit,0.581,informatif,"Fin de consultation, explication sur le bilan d'utilisation",domaine_leyton
+BOI-BIC-RICI-10-150-30-20__2013-03-04,BOI-BIC-RICI-10-150-30-20,2013-02-26,2013-03-04,bruit,bruit,0.745,bruit,Numérotation des exemples,domaine_leyton
+BOI-BIC-RICI-10-150-30-20__2014-07-29,BOI-BIC-RICI-10-150-30-20,2013-11-26,2014-07-29,informatif,informatif,0.999,bruit,Majuscules,domaine_leyton
+BOI-BIC-RICI-10-150-30-20__2015-02-04,BOI-BIC-RICI-10-150-30-20,2014-07-29,2015-02-04,informatif,informatif,0.913,bruit,Sigle CGI développé,domaine_leyton
+BOI-BIC-RICI-10-150-30-20__2019-06-05,BOI-BIC-RICI-10-150-30-20,2016-04-06,2019-06-05,informatif,informatif,0.169,bruit,Sigle IS ajouté,domaine_leyton
+BOI-BIC-RICI-10-150-40__2013-03-04,BOI-BIC-RICI-10-150-40,2013-02-26,2013-03-04,bruit,bruit,0.975,bruit,Sigle CGI développé,domaine_leyton
+BOI-BIC-RICI-10-150-40__2013-11-26,BOI-BIC-RICI-10-150-40,2013-03-04,2013-11-26,informatif,informatif,0.602,informatif,Précision sur les contrats aidés,domaine_leyton
+BOI-BIC-RICI-10-150-40__2016-04-06,BOI-BIC-RICI-10-150-40,2015-02-04,2016-04-06,critique,informatif,0.573,critique,Obligations déclaratives du CICE modifiées (déclaration unique),domaine_leyton
+BOI-BIC-RICI-10-150-40__2019-06-05,BOI-BIC-RICI-10-150-40,2016-04-06,2019-06-05,critique,critique,0.21,informatif,Présentation des obligations déclaratives réorganisée,domaine_leyton
+BOI-BIC-RICI-10-160-10__2024-07-03,BOI-BIC-RICI-10-160-10,2018-04-04,2024-07-03,informatif,informatif,0.95,informatif,Rescrit outre-mer : rédaction mise à jour,domaine_leyton
+BOI-BIC-RICI-10-170__2021-06-30,BOI-BIC-RICI-10-170,,2021-06-30,critique,informatif,0.6,critique,Nouveau document : création du crédit d'impôt rénovation énergétique des PME,domaine_leyton
+BOI-BIC-RICI-10-170__2023-02-08,BOI-BIC-RICI-10-170,2021-06-30,2023-02-08,critique,critique,0.694,critique,Crédit d'impôt rénovation énergétique rétabli (LF 2023),domaine_leyton
+BOI-BIC-RICI-10-180-10__2024-07-03,BOI-BIC-RICI-10-180-10,,2024-07-03,critique,critique,0.646,critique,Nouveau document : conditions du crédit d'impôt industrie verte,domaine_leyton
+BOI-BIC-RICI-10-40__2014-04-29,BOI-BIC-RICI-10-40,2012-09-12,2014-04-29,informatif,informatif,0.363,critique,Crédit d'impôt apprentissage recentré (loi de 2013),domaine_leyton
+BOI-BIC-RICI-10-40__2019-04-03,BOI-BIC-RICI-10-40,2019-03-27,2019-04-03,critique,critique,0.933,critique,"Crédit d'impôt apprentissage abrogé, commentaires retirés",domaine_leyton
+BOI-BIC-RICI-10-50__2013-02-11,BOI-BIC-RICI-10-50,2012-09-12,2013-02-11,bruit,informatif,0.27,bruit,Changements de forme,domaine_leyton
+BOI-BIC-RICI-10-50__2026-05-06,BOI-BIC-RICI-10-50,2023-02-08,2026-05-06,critique,critique,0.975,critique,"Crédit formation des dirigeants supprimé (LF 2026), commentaires retirés",domaine_leyton
+BOI-BIC-RICI-10-60__2015-07-01,BOI-BIC-RICI-10-60,2012-09-12,2015-07-01,critique,critique,0.972,critique,"Mobilisation des créances et limites de remboursement (35 %, 300 000 €)",domaine_leyton
+BOI-BIC-RICI-10-60__2019-07-03,BOI-BIC-RICI-10-60,2017-06-07,2019-07-03,critique,critique,0.875,bruit,Numéros de paragraphes,domaine_leyton
+BOI-BIC-RICI-10-60-17__2017-06-07,BOI-BIC-RICI-10-60-17,2015-07-01,2017-06-07,informatif,bruit,0.036,informatif,Modalités de la demande et liste des renseignements,domaine_leyton
+BOI-BIC-RICI-10-60-17__2021-08-25,BOI-BIC-RICI-10-60-17,2019-07-03,2021-08-25,critique,informatif,0.543,informatif,Rédaction de la condition d'option réécrite,domaine_leyton
+BOI-BIC-RICI-10-60-20-10__2015-07-01,BOI-BIC-RICI-10-60-20-10,2012-09-12,2015-07-01,critique,critique,0.49,critique,"Taux réduit de 10 % retiré, crédit Corse prorogé",domaine_leyton
+BOI-BIC-RICI-10-60-20-10__2016-06-01,BOI-BIC-RICI-10-60-20-10,2015-07-01,2016-06-01,critique,informatif,0.452,informatif,Nouveau règlement européen cité,domaine_leyton
+BOI-BIC-RICI-10-60-20-20__2015-07-01,BOI-BIC-RICI-10-60-20-20,2013-04-15,2015-07-01,informatif,informatif,0.661,bruit,Changements de forme,domaine_leyton
+BOI-BIC-RICI-10-60-30__2015-07-01,BOI-BIC-RICI-10-60-30,2012-09-12,2015-07-01,informatif,informatif,0.732,bruit,Changements de forme,domaine_leyton
+BOI-BIC-RICI-10-90__2018-03-07,BOI-BIC-RICI-10-90,2016-04-06,2018-03-07,critique,critique,0.427,critique,Commentaires retirés (crédit intéressement),domaine_leyton
+BOI-RES-BIC-000034__2021-07-13,BOI-RES-BIC-000034,2021-03-09,2021-07-13,critique,informatif,0.685,critique,Rescrit retiré,domaine_leyton
+BOI-RES-BIC-000154__2024-12-04,BOI-RES-BIC-000154,,2024-12-04,informatif,informatif,0.724,informatif,Rescrit : CIR pour les entreprises au régime de la taxation au tonnage,domaine_leyton
+BOI-RES-BIC-000172__2024-12-11,BOI-RES-BIC-000172,,2024-12-11,informatif,informatif,0.901,informatif,Rescrit : participations de fondations dans des JEI,domaine_leyton
