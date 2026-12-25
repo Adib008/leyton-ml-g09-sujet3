@@ -16,6 +16,8 @@ RACINE = Path(__file__).resolve().parents[1]
 if str(RACINE) not in sys.path:
     sys.path.insert(0, str(RACINE))
 
+from src.assistant.questions import EXEMPLES as EXEMPLES_QUESTIONS  # noqa: E402,F401
+from src.assistant.questions import repondre  # noqa: E402,F401
 from src.simulateur.lien_veille import chiffrer_alertes  # noqa: E402
 from src.simulateur.moteur import comparer  # noqa: E402
 from src.simulateur.note_client import generer_note  # noqa: E402

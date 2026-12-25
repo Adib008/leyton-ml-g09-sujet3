@@ -6,7 +6,7 @@ Lancer en local (depuis la racine du depot) :
     streamlit run app/tableau_de_bord.py
 
 6 onglets :
-  - Agent       : les 4 étapes de l'agent (observer, comprendre, calculer, agir) ;
+  - Agent       : les 4 étapes de l'agent et l'assistant de questions ;
   - Impact et risque : impact en euros par client, risque de contrôle, note client ;
   - Alertes     : chiffres cles, filtres, liste des changements et evolution ;
   - Consultants : charge de chaque consultant et son resume periodique ;
@@ -150,6 +150,33 @@ with onglet_agent:
         })
     st.caption("Estimation indicative fondée sur la doctrine publiée (BOFiP). Clients fictifs. "
                "Aucune note n'est envoyée sans la validation d'un consultant.")
+
+    st.markdown("#### 💬 Poser une question à l'agent")
+    st.caption("L'assistant répond à partir des résultats du projet, 100 % en local et sans "
+               "modèle de langage : il cite toujours sa source et dit quand il ne sait pas.")
+    if "conversation" not in st.session_state:
+        st.session_state.conversation = []
+    exemples = st.columns(2)
+    choisie = None
+    for n, exemple in enumerate(agent.EXEMPLES_QUESTIONS[:4]):
+        colonne = exemples[n % 2]
+        if colonne.button(exemple, use_container_width=True):
+            choisie = exemple
+    with st.form("question", clear_on_submit=True):
+        tapee = st.text_input("Votre question", placeholder="Ex. : Donne-moi le détail du client 24")
+        envoyee = st.form_submit_button("Demander")
+    question = choisie or (tapee if envoyee else None)
+    if question:
+        st.session_state.conversation.append((question, agent.repondre(question, clients)))
+    for q, reponse in reversed(st.session_state.conversation[-5:]):
+        with st.chat_message("user"):
+            st.write(q)
+        with st.chat_message("assistant"):
+            st.markdown(reponse["texte"])
+            if reponse["tableau"]:
+                st.dataframe(reponse["tableau"], hide_index=True, use_container_width=True)
+            if reponse["source"]:
+                st.caption(f"Source : {reponse['source']}")
 
 # ---------------------------------------------------------------- impact et risque
 with onglet_impact:
