@@ -77,3 +77,24 @@ docteurs, brevets et veille exclus, CII 30 % → 20 %).
 - Deux points `a_confirmer` : le taux du CII de 30 % en 2023-2024 et le plafond de veille de
   60 000 €. impots.gouv.fr date la baisse du CII au 16/02/2025, le BOFiP au 01/01/2025 :
   le simulateur suit le BOFiP, opposable à l'administration.
+
+## Modules ajoutés (décembre 2026)
+
+| Module | Rôle | Rapport produit |
+|---|---|---|
+| `portefeuille.py` | Impact des lois de finances 2020, 2023 et 2025 sur 25 clients fictifs | `reports/impact_portefeuille.md` |
+| `lien_veille.py` | Donne à chaque alerte critique son impact en euros (si les règles changent entre les deux versions du texte) | `reports/alertes_avec_impact.md` |
+| `verificateur_risque.py` | Compare la déclaration du client au calcul et signale ce qu'un contrôle fiscal relèverait | `reports/risque_controle.md` |
+| `note_client.py` | Note d'impact HTML par client (export PDF par le navigateur), à valider par le consultant | `reports/notes_clients/` |
+
+Commandes :
+
+```
+python -m src.simulateur.portefeuille
+python -m src.simulateur.lien_veille
+python -m src.simulateur.verificateur_risque
+python -m src.simulateur.note_client
+```
+
+Règle importante : aucun envoi automatique au client. Le simulateur et le vérificateur
+aident le consultant ; la décision et la validation restent humaines.
