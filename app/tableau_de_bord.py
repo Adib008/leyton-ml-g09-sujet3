@@ -5,7 +5,9 @@ Lancer en local (depuis la racine du depot) :
     pip install -r requirements.txt
     streamlit run app/tableau_de_bord.py
 
-4 onglets :
+6 onglets :
+  - Agent       : les 4 étapes de l'agent (observer, comprendre, calculer, agir) ;
+  - Impact et risque : impact en euros par client, risque de contrôle, note client ;
   - Alertes     : chiffres cles, filtres, liste des changements et evolution ;
   - Consultants : charge de chaque consultant et son resume periodique ;
   - Modele      : comparaison des approches et matrice de confusion ;
@@ -21,6 +23,7 @@ import pandas as pd
 import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import agent  # noqa: E402
 import donnees  # noqa: E402
 
 COULEURS = {"critique": "#c0392b", "informatif": "#2e86c1", "bruit": "#95a5a6"}
@@ -42,6 +45,20 @@ def charge():
 @st.cache_data
 def modeles():
     return donnees.resultats_modeles()
+
+
+@st.cache_data(show_spinner="Calcul de l'impact sur le portefeuille…")
+def portefeuille():
+    return agent.portefeuille()
+
+
+@st.cache_data
+def alertes_en_euros():
+    return agent.alertes_chiffrees(portefeuille())
+
+
+def euros(montant):
+    return f"{montant:,.0f} €".replace(",", " ")
 
 
 # ---------------------------------------------------------------- en-tete
@@ -72,8 +89,109 @@ debut, fin = (periode if isinstance(periode, tuple) and len(periode) == 2
               else (debut_defaut, date_max))
 choisis = donnees.filtrer(tous, niveaux, dispositifs, debut, fin, recherche)
 
-onglet_alertes, onglet_consultants, onglet_modele, onglet_securite = st.tabs(
-    ["🚨 Alertes", "👥 Consultants", "🧠 Modèle", "🔒 Sécurité"])
+(onglet_agent, onglet_impact, onglet_alertes, onglet_consultants, onglet_modele,
+ onglet_securite) = st.tabs(["🤖 Agent", "💶 Impact et risque", "🚨 Alertes", "👥 Consultants",
+                             "🧠 Modèle", "🔒 Sécurité"])
+REFORMES = list(agent.REFORMES)
+REFORME_2025 = REFORMES[-1]
+
+# ---------------------------------------------------------------- agent
+with onglet_agent:
+    clients = portefeuille()
+    alertes = alertes_en_euros()
+    e = agent.etapes_agent(tous, alertes, clients, REFORME_2025)
+    st.subheader("L'agent lit le BOFiP, comprend, calcule et agit")
+    etapes = st.columns(4)
+    with etapes[0].container(border=True):
+        st.markdown("**1 · OBSERVER**")
+        st.metric("Changements suivis", f"{e['observer']['changements']:,}".replace(",", " "))
+        st.caption(f"{e['observer']['documents']} documents du BOFiP comparés version par version")
+    with etapes[1].container(border=True):
+        st.markdown("**2 · COMPRENDRE**")
+        st.metric("Changements critiques", e["comprendre"]["critiques"])
+        st.caption(f"{e['comprendre']['rappel']:.0%} des critiques détectés · F1 macro "
+                   f"{e['comprendre']['f1']:.2f} (évaluation à l'aveugle)")
+    with etapes[2].container(border=True):
+        st.markdown("**3 · CALCULER**")
+        st.metric("Loi de finances 2025", euros(e["calculer"]["impact"]))
+        st.caption(f"Impact sur {e['calculer']['clients_touches']} clients fictifs · "
+                   f"{e['calculer']['alertes_chiffrees']} alertes chiffrées en euros")
+    with etapes[3].container(border=True):
+        st.markdown("**4 · AGIR**")
+        st.metric("Clients à risque élevé", e["agir"]["risque_eleve"])
+        st.caption(f"{euros(e['agir']['montant_en_jeu'])} déclarés en trop à corriger · "
+                   f"{e['agir']['consultants']} consultants prévenus")
+
+    st.markdown("#### Alertes critiques avec leur impact en euros")
+    chiffrees = alertes[alertes["chiffre"]]
+    st.dataframe(
+        chiffrees[["date_new", "doc_id", "actu_titre", "transition", "nb_clients_touches",
+                   "impact_total", "client_le_plus_touche", "source_url"]],
+        hide_index=True, use_container_width=True, height=320,
+        column_config={
+            "date_new": "Date", "doc_id": "Document",
+            "actu_titre": st.column_config.TextColumn("Réforme", width="large"),
+            "transition": "Changement de règles",
+            "nb_clients_touches": st.column_config.NumberColumn("Clients touchés"),
+            "impact_total": st.column_config.NumberColumn("Impact portefeuille (€)",
+                                                          format="%.0f"),
+            "client_le_plus_touche": "Client le plus touché",
+            "source_url": st.column_config.LinkColumn("BOFiP", display_text="Ouvrir"),
+        })
+    st.caption("Estimation indicative fondée sur la doctrine publiée (BOFiP). Clients fictifs. "
+               "Aucune note n'est envoyée sans la validation d'un consultant.")
+
+# ---------------------------------------------------------------- impact et risque
+with onglet_impact:
+    clients = portefeuille()
+    reforme = st.selectbox("Réforme étudiée", REFORMES, index=len(REFORMES) - 1)
+    tableau_impact = agent.tableau_portefeuille(clients, reforme)
+    total = tableau_impact["ecart_total"].sum()
+    haut = st.columns(3)
+    haut[0].metric("Impact sur le portefeuille", euros(total))
+    haut[1].metric("Clients touchés", int((tableau_impact["ecart_total"].abs() >= 1).sum()))
+    haut[2].metric("Risque de contrôle élevé (déclarations 2025)",
+                   int((tableau_impact["risque"] == "Élevé").sum()))
+    st.dataframe(
+        tableau_impact, hide_index=True, use_container_width=True, height=300,
+        column_config={
+            "client_id": "Id", "client": "Client (fictif)", "secteur": "Secteur",
+            "taille": "Taille", "consultant_id": "Consultant",
+            "credit_avant": st.column_config.NumberColumn("Crédit avant (€)", format="%.0f"),
+            "credit_apres": st.column_config.NumberColumn("Crédit après (€)", format="%.0f"),
+            "ecart_total": st.column_config.NumberColumn("Écart (€)", format="%.0f"),
+            "risque": "Risque contrôle",
+            "montant_en_jeu": st.column_config.NumberColumn("Déclaré en trop (€)", format="%.0f"),
+        })
+
+    choix_client = st.selectbox(
+        "Détail d'un client", tableau_impact["client_id"],
+        format_func=lambda c: tableau_impact.set_index("client_id").loc[c, "client"])
+    d = agent.detail_client(clients, choix_client, reforme)
+    r = d["comparaison"]
+    cartes = st.columns(3)
+    cartes[0].metric("Avant", euros(r["avant"].total))
+    cartes[1].metric("Après", euros(r["apres"].total))
+    cartes[2].metric("Impact", euros(r["ecart_total"]))
+    gauche, droite = st.columns([3, 2])
+    with gauche:
+        st.markdown("**Assiette du CIR ligne par ligne**")
+        st.dataframe(d["lignes"], hide_index=True, use_container_width=True,
+                     column_config={c: st.column_config.NumberColumn(c, format="%.0f")
+                                    for c in ("Avant", "Après", "Écart")})
+    with droite:
+        st.markdown(f"**Vérificateur de risque : {d['verification'].risque}**")
+        if d["constats"].empty:
+            st.success("Aucun point à corriger.")
+        else:
+            st.dataframe(d["constats"][["Niveau", "Constat", "Montant"]], hide_index=True,
+                         use_container_width=True,
+                         column_config={"Montant": st.column_config.NumberColumn(format="%.0f")})
+        st.download_button("Télécharger la note client (HTML, à exporter en PDF)",
+                           d["note_html"].encode("utf-8"),
+                           file_name=f"note_{choix_client}.html", mime="text/html")
+    st.caption("Déclarations 2025 fictives : un client sur trois reprend le modèle de 2024. "
+               "Le consultant relit et valide la note avant tout envoi.")
 
 # ---------------------------------------------------------------- alertes
 with onglet_alertes:
