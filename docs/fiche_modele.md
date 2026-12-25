@@ -51,6 +51,10 @@ Détails : `reports/resultats_comparaison_niveaux.md`.
 - **Petit jeu de référence** (60 lignes) : l'intervalle de confiance du F1 est large.
 - Les règles simples n'étaient d'accord avec la grille que dans 64 % des cas : nous avons
   ré-annoté 193 lignes avant d'entraîner (`reports/reannotation_regles.md`).
+- **Apprentissage actif** : 218 changements de plus ont été annotés avec la même grille
+  (vérification par l'équipe en cours). Aucun gain fiable en validation croisée : le modèle
+  en production ne change pas. Six autres pistes ont été testées sans gain
+  (`reports/apprentissage_actif.md`).
 
 ## 6. Garanties de confiance
 
