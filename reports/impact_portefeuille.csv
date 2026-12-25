@@ -1,0 +1,76 @@
+reforme,client_id,client,secteur,taille,consultant_id,credit_avant,credit_apres,ecart_cir,ecart_cii,ecart_total
+LF 2020 : forfait de fonctionnement 50 % -> 43 %,CL05,Client fictif 05,Énergie,Grand groupe,C01,30081337.5,29329980.0,-751357.5,0.0,-751357.5
+LF 2020 : forfait de fonctionnement 50 % -> 43 %,CL03,Client fictif 03,Industrie,Grand groupe,C07,32089125.0,31813342.5,-275782.5,0.0,-275782.5
+LF 2020 : forfait de fonctionnement 50 % -> 43 %,CL07,Client fictif 07,Automobile,Grand groupe,C07,33664312.5,33408077.5,-256235.0,0.0,-256235.0
+LF 2020 : forfait de fonctionnement 50 % -> 43 %,CL11,Client fictif 11,Numérique,ETI,C04,3039000.0,2933265.0,-105735.0,0.0,-105735.0
+LF 2020 : forfait de fonctionnement 50 % -> 43 %,CL14,Client fictif 14,Santé,ETI,C05,3604950.0,3505410.0,-99540.0,0.0,-99540.0
+LF 2020 : forfait de fonctionnement 50 % -> 43 %,CL04,Client fictif 04,Énergie,ETI,C01,2235000.0,2160240.0,-74760.0,0.0,-74760.0
+LF 2020 : forfait de fonctionnement 50 % -> 43 %,CL20,Client fictif 20,Électronique,ETI,C04,2742150.0,2671485.0,-70665.0,0.0,-70665.0
+LF 2020 : forfait de fonctionnement 50 % -> 43 %,CL06,Client fictif 06,Automobile,ETI,C07,1432350.0,1376385.0,-55965.0,0.0,-55965.0
+LF 2020 : forfait de fonctionnement 50 % -> 43 %,CL02,Client fictif 02,Industrie,ETI,C01,1760700.0,1706520.0,-54180.0,0.0,-54180.0
+LF 2020 : forfait de fonctionnement 50 % -> 43 %,CL21,Client fictif 21,Agroalimentaire,PME,C05,818125.0,792050.0,-26075.0,0.0,-26075.0
+LF 2020 : forfait de fonctionnement 50 % -> 43 %,CL22,Client fictif 22,Agroalimentaire,PME,C05,562000.0,542855.0,-16485.0,-2660.0,-19145.0
+LF 2020 : forfait de fonctionnement 50 % -> 43 %,CL08,Client fictif 08,Numérique,PME,C02,483900.0,465210.0,-18690.0,0.0,-18690.0
+LF 2020 : forfait de fonctionnement 50 % -> 43 %,CL15,Client fictif 15,Startups,PME,C03,478875.0,461025.0,-17850.0,0.0,-17850.0
+LF 2020 : forfait de fonctionnement 50 % -> 43 %,CL19,Client fictif 19,Électronique,PME,C04,552000.0,534990.0,-17010.0,0.0,-17010.0
+LF 2020 : forfait de fonctionnement 50 % -> 43 %,CL24,Client fictif 24,Santé,PME,C02,768200.0,751820.0,-16380.0,0.0,-16380.0
+LF 2020 : forfait de fonctionnement 50 % -> 43 %,CL10,Client fictif 10,Numérique,PME,C04,372000.0,356145.0,-15855.0,0.0,-15855.0
+LF 2020 : forfait de fonctionnement 50 % -> 43 %,CL25,Client fictif 25,Énergie,PME,C01,367500.0,352975.0,-14525.0,0.0,-14525.0
+LF 2020 : forfait de fonctionnement 50 % -> 43 %,CL13,Client fictif 13,Santé,PME,C05,398750.0,385835.0,-12915.0,0.0,-12915.0
+LF 2020 : forfait de fonctionnement 50 % -> 43 %,CL09,Client fictif 09,Numérique,PME,C02,406875.0,394520.0,-9975.0,-2380.0,-12355.0
+LF 2020 : forfait de fonctionnement 50 % -> 43 %,CL17,Client fictif 17,Startups,PME,C03,345875.0,334780.0,-8295.0,-2800.0,-11095.0
+LF 2020 : forfait de fonctionnement 50 % -> 43 %,CL23,Client fictif 23,Industrie,PME,C07,285475.0,275185.0,-7350.0,-2940.0,-10290.0
+LF 2020 : forfait de fonctionnement 50 % -> 43 %,CL18,Client fictif 18,Startups,PME,C03,322275.0,312825.0,-9450.0,0.0,-9450.0
+LF 2020 : forfait de fonctionnement 50 % -> 43 %,CL12,Client fictif 12,Santé,PME,C02,232075.0,223745.0,-7350.0,-980.0,-8330.0
+LF 2020 : forfait de fonctionnement 50 % -> 43 %,CL01,Client fictif 01,Industrie,PME,C01,234275.0,229235.0,-5040.0,0.0,-5040.0
+LF 2020 : forfait de fonctionnement 50 % -> 43 %,CL16,Client fictif 16,Startups,PME,C03,120225.0,115395.0,-4830.0,0.0,-4830.0
+"LF 2023 : taux du CII 20 % -> 30 %, frais de fonctionnement exclus",CL12,Client fictif 12,Santé,PME,C02,223745.0,223725.0,0.0,-20.0,-20.0
+"LF 2023 : taux du CII 20 % -> 30 %, frais de fonctionnement exclus",CL02,Client fictif 02,Industrie,ETI,C01,1706520.0,1706520.0,0.0,0.0,0.0
+"LF 2023 : taux du CII 20 % -> 30 %, frais de fonctionnement exclus",CL03,Client fictif 03,Industrie,Grand groupe,C07,31813342.5,31813342.5,0.0,0.0,0.0
+"LF 2023 : taux du CII 20 % -> 30 %, frais de fonctionnement exclus",CL04,Client fictif 04,Énergie,ETI,C01,2160240.0,2160240.0,0.0,0.0,0.0
+"LF 2023 : taux du CII 20 % -> 30 %, frais de fonctionnement exclus",CL05,Client fictif 05,Énergie,Grand groupe,C01,29329980.0,29329980.0,0.0,0.0,0.0
+"LF 2023 : taux du CII 20 % -> 30 %, frais de fonctionnement exclus",CL06,Client fictif 06,Automobile,ETI,C07,1376385.0,1376385.0,0.0,0.0,0.0
+"LF 2023 : taux du CII 20 % -> 30 %, frais de fonctionnement exclus",CL07,Client fictif 07,Automobile,Grand groupe,C07,33408077.5,33408077.5,0.0,0.0,0.0
+"LF 2023 : taux du CII 20 % -> 30 %, frais de fonctionnement exclus",CL08,Client fictif 08,Numérique,PME,C02,465210.0,465210.0,0.0,0.0,0.0
+"LF 2023 : taux du CII 20 % -> 30 %, frais de fonctionnement exclus",CL10,Client fictif 10,Numérique,PME,C04,356145.0,356145.0,0.0,0.0,0.0
+"LF 2023 : taux du CII 20 % -> 30 %, frais de fonctionnement exclus",CL11,Client fictif 11,Numérique,ETI,C04,2933265.0,2933265.0,0.0,0.0,0.0
+"LF 2023 : taux du CII 20 % -> 30 %, frais de fonctionnement exclus",CL14,Client fictif 14,Santé,ETI,C05,3505410.0,3505410.0,0.0,0.0,0.0
+"LF 2023 : taux du CII 20 % -> 30 %, frais de fonctionnement exclus",CL15,Client fictif 15,Startups,PME,C03,461025.0,461025.0,0.0,0.0,0.0
+"LF 2023 : taux du CII 20 % -> 30 %, frais de fonctionnement exclus",CL16,Client fictif 16,Startups,PME,C03,115395.0,115395.0,0.0,0.0,0.0
+"LF 2023 : taux du CII 20 % -> 30 %, frais de fonctionnement exclus",CL18,Client fictif 18,Startups,PME,C03,312825.0,312825.0,0.0,0.0,0.0
+"LF 2023 : taux du CII 20 % -> 30 %, frais de fonctionnement exclus",CL19,Client fictif 19,Électronique,PME,C04,534990.0,534990.0,0.0,0.0,0.0
+"LF 2023 : taux du CII 20 % -> 30 %, frais de fonctionnement exclus",CL20,Client fictif 20,Électronique,ETI,C04,2671485.0,2671485.0,0.0,0.0,0.0
+"LF 2023 : taux du CII 20 % -> 30 %, frais de fonctionnement exclus",CL21,Client fictif 21,Agroalimentaire,PME,C05,792050.0,792050.0,0.0,0.0,0.0
+"LF 2023 : taux du CII 20 % -> 30 %, frais de fonctionnement exclus",CL25,Client fictif 25,Énergie,PME,C01,352975.0,352975.0,0.0,0.0,0.0
+"LF 2023 : taux du CII 20 % -> 30 %, frais de fonctionnement exclus",CL17,Client fictif 17,Startups,PME,C03,334780.0,336330.0,0.0,1550.0,1550.0
+"LF 2023 : taux du CII 20 % -> 30 %, frais de fonctionnement exclus",CL23,Client fictif 23,Industrie,PME,C07,275185.0,277875.0,0.0,2690.0,2690.0
+"LF 2023 : taux du CII 20 % -> 30 %, frais de fonctionnement exclus",CL22,Client fictif 22,Agroalimentaire,PME,C05,542855.0,546015.0,0.0,3160.0,3160.0
+"LF 2023 : taux du CII 20 % -> 30 %, frais de fonctionnement exclus",CL09,Client fictif 09,Numérique,PME,C02,394520.0,399150.0,0.0,4630.0,4630.0
+"LF 2023 : taux du CII 20 % -> 30 %, frais de fonctionnement exclus",CL24,Client fictif 24,Santé,PME,C02,751820.0,757320.0,0.0,5500.0,5500.0
+"LF 2023 : taux du CII 20 % -> 30 %, frais de fonctionnement exclus",CL01,Client fictif 01,Industrie,PME,C01,229235.0,240735.0,0.0,11500.0,11500.0
+"LF 2023 : taux du CII 20 % -> 30 %, frais de fonctionnement exclus",CL13,Client fictif 13,Santé,PME,C05,385835.0,397335.0,0.0,11500.0,11500.0
+"LF 2025 : forfait 40 %, brevets, veille et jeunes docteurs exclus, CII 20 %",CL05,Client fictif 05,Énergie,Grand groupe,C01,29329980.0,28015275.0,-1314705.0,0.0,-1314705.0
+"LF 2025 : forfait 40 %, brevets, veille et jeunes docteurs exclus, CII 20 %",CL07,Client fictif 07,Automobile,Grand groupe,C07,33408077.5,32492512.5,-915565.0,0.0,-915565.0
+"LF 2025 : forfait 40 %, brevets, veille et jeunes docteurs exclus, CII 20 %",CL14,Client fictif 14,Santé,ETI,C05,3505410.0,2756250.0,-749160.0,0.0,-749160.0
+"LF 2025 : forfait 40 %, brevets, veille et jeunes docteurs exclus, CII 20 %",CL20,Client fictif 20,Électronique,ETI,C04,2671485.0,2255700.0,-415785.0,0.0,-415785.0
+"LF 2025 : forfait 40 %, brevets, veille et jeunes docteurs exclus, CII 20 %",CL24,Client fictif 24,Santé,PME,C02,757320.0,600000.0,-128820.0,-28500.0,-157320.0
+"LF 2025 : forfait 40 %, brevets, veille et jeunes docteurs exclus, CII 20 %",CL11,Client fictif 11,Numérique,ETI,C04,2933265.0,2814450.0,-118815.0,0.0,-118815.0
+"LF 2025 : forfait 40 %, brevets, veille et jeunes docteurs exclus, CII 20 %",CL03,Client fictif 03,Industrie,Grand groupe,C07,31813342.5,31695150.0,-118192.5,0.0,-118192.5
+"LF 2025 : forfait 40 %, brevets, veille et jeunes docteurs exclus, CII 20 %",CL09,Client fictif 09,Numérique,PME,C02,399150.0,315475.0,-60675.0,-23000.0,-83675.0
+"LF 2025 : forfait 40 %, brevets, veille et jeunes docteurs exclus, CII 20 %",CL17,Client fictif 17,Startups,PME,C03,336330.0,269775.0,-42555.0,-24000.0,-66555.0
+"LF 2025 : forfait 40 %, brevets, veille et jeunes docteurs exclus, CII 20 %",CL19,Client fictif 19,Électronique,PME,C04,534990.0,470400.0,-64590.0,0.0,-64590.0
+"LF 2025 : forfait 40 %, brevets, veille et jeunes docteurs exclus, CII 20 %",CL18,Client fictif 18,Startups,PME,C03,312825.0,263475.0,-49350.0,0.0,-49350.0
+"LF 2025 : forfait 40 %, brevets, veille et jeunes docteurs exclus, CII 20 %",CL02,Client fictif 02,Industrie,ETI,C01,1706520.0,1658100.0,-48420.0,0.0,-48420.0
+"LF 2025 : forfait 40 %, brevets, veille et jeunes docteurs exclus, CII 20 %",CL23,Client fictif 23,Industrie,PME,C07,277875.0,239125.0,-14250.0,-24500.0,-38750.0
+"LF 2025 : forfait 40 %, brevets, veille et jeunes docteurs exclus, CII 20 %",CL22,Client fictif 22,Agroalimentaire,PME,C05,546015.0,508950.0,-16065.0,-21000.0,-37065.0
+"LF 2025 : forfait 40 %, brevets, veille et jeunes docteurs exclus, CII 20 %",CL01,Client fictif 01,Industrie,PME,C01,240735.0,204175.0,-6060.0,-30500.0,-36560.0
+"LF 2025 : forfait 40 %, brevets, veille et jeunes docteurs exclus, CII 20 %",CL12,Client fictif 12,Santé,PME,C02,223725.0,187275.0,-24450.0,-12000.0,-36450.0
+"LF 2025 : forfait 40 %, brevets, veille et jeunes docteurs exclus, CII 20 %",CL13,Client fictif 13,Santé,PME,C05,397335.0,361300.0,-5535.0,-30500.0,-36035.0
+"LF 2025 : forfait 40 %, brevets, veille et jeunes docteurs exclus, CII 20 %",CL06,Client fictif 06,Automobile,ETI,C07,1376385.0,1342800.0,-33585.0,0.0,-33585.0
+"LF 2025 : forfait 40 %, brevets, veille et jeunes docteurs exclus, CII 20 %",CL04,Client fictif 04,Énergie,ETI,C01,2160240.0,2128200.0,-32040.0,0.0,-32040.0
+"LF 2025 : forfait 40 %, brevets, veille et jeunes docteurs exclus, CII 20 %",CL08,Client fictif 08,Numérique,PME,C02,465210.0,444300.0,-20910.0,0.0,-20910.0
+"LF 2025 : forfait 40 %, brevets, veille et jeunes docteurs exclus, CII 20 %",CL15,Client fictif 15,Startups,PME,C03,461025.0,448875.0,-12150.0,0.0,-12150.0
+"LF 2025 : forfait 40 %, brevets, veille et jeunes docteurs exclus, CII 20 %",CL21,Client fictif 21,Agroalimentaire,PME,C05,792050.0,780875.0,-11175.0,0.0,-11175.0
+"LF 2025 : forfait 40 %, brevets, veille et jeunes docteurs exclus, CII 20 %",CL16,Client fictif 16,Startups,PME,C03,115395.0,108225.0,-7170.0,0.0,-7170.0
+"LF 2025 : forfait 40 %, brevets, veille et jeunes docteurs exclus, CII 20 %",CL10,Client fictif 10,Numérique,PME,C04,356145.0,349350.0,-6795.0,0.0,-6795.0
+"LF 2025 : forfait 40 %, brevets, veille et jeunes docteurs exclus, CII 20 %",CL25,Client fictif 25,Énergie,PME,C01,352975.0,346750.0,-6225.0,0.0,-6225.0
