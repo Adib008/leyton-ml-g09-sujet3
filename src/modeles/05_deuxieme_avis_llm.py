@@ -95,34 +95,55 @@ def texte_du_changement(ligne):
 
 
 # ---------------------------------------------------------------- appel à Gemini
+REFLEXION = {"thinkingLevel": "low"}   # réponse courte : pas besoin d'une longue réflexion
+
+
 def appeler_gemini(prompt, cle, modele):
-    corps = {
-        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-        "generationConfig": {
-            "temperature": 0,
-            "responseMimeType": "application/json",
-            "responseSchema": {
-                "type": "OBJECT",
-                "properties": {"niveau": {"type": "STRING",
-                                          "enum": ["critique", "informatif", "bruit"]},
-                               "justification": {"type": "STRING"}},
-                "required": ["niveau", "justification"],
-            },
+    global REFLEXION
+    config = {
+        "temperature": 0,
+        "responseMimeType": "application/json",
+        "responseSchema": {
+            "type": "OBJECT",
+            "properties": {"niveau": {"type": "STRING",
+                                      "enum": ["critique", "informatif", "bruit"]},
+                           "justification": {"type": "STRING"}},
+            "required": ["niveau", "justification"],
         },
     }
-    for tentative in range(4):
-        reponse = requests.post(f"{URL_API}/models/{modele}:generateContent",
-                                headers={"x-goog-api-key": cle}, json=corps, timeout=60)
-        if reponse.status_code in (429, 500, 503) and tentative < 3:
+    for tentative in range(5):
+        if REFLEXION:
+            config["thinkingConfig"] = REFLEXION
+        else:
+            config.pop("thinkingConfig", None)
+        corps = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                 "generationConfig": config}
+        debut = time.time()
+        try:
+            reponse = requests.post(f"{URL_API}/models/{modele}:generateContent",
+                                    headers={"x-goog-api-key": cle}, json=corps,
+                                    timeout=(15, 180))
+        except (requests.Timeout, requests.ConnectionError):
+            print(f"   pas de réponse (essai {tentative + 1}/5), nouvel essai dans 20 s")
+            time.sleep(20)
+            continue
+        if reponse.status_code == 400 and REFLEXION and "thinking" in reponse.text.lower():
+            REFLEXION = None          # ce modèle n'accepte pas ce réglage : on l'enlève
+            continue
+        if reponse.status_code in (429, 500, 503):
+            print(f"   serveur occupé ({reponse.status_code}), nouvel essai dans {20 * (tentative + 1)} s")
             time.sleep(20 * (tentative + 1))
             continue
         if reponse.status_code == 404:
             raise SystemExit(f"Modèle « {modele} » introuvable. Modèles disponibles :\n"
                              + "\n".join(modeles_disponibles(cle)))
-        reponse.raise_for_status()
+        if reponse.status_code >= 400:
+            raise SystemExit(f"Erreur {reponse.status_code} : {reponse.text[:300]}")
+        print(f"   réponse en {time.time() - debut:.0f} s")
         morceaux = reponse.json()["candidates"][0]["content"]["parts"]
-        return "".join(m.get("text", "") for m in morceaux)
-    raise RuntimeError("API indisponible après plusieurs essais")
+        return "".join(m.get("text", "") for m in morceaux if not m.get("thought"))
+    raise SystemExit("Pas de réponse après 5 essais. Relancez plus tard : le script reprendra "
+                     "là où il s'est arrêté.")
 
 
 def modeles_disponibles(cle):
