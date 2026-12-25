@@ -77,6 +77,8 @@ st.caption("Projet industriel ESISA × Leyton CognitX – Groupe 09 · Changemen
            "envoi simulé")
 
 tous = changements()
+# Calculé hors du cache : le statut suit toujours le dernier fichier du deuxième avis
+tous = tous.assign(deuxieme_avis=donnees.deuxieme_avis(tous))
 
 # ---------------------------------------------------------------- filtres
 with st.sidebar:
