@@ -254,14 +254,20 @@ with onglet_alertes:
         st.altair_chart(graphique, use_container_width=True)
 
     st.subheader(f"{len(choisis)} changement(s)")
-    affichage = choisis.sort_values(["date_new", "proba_critique"], ascending=[False, False])
+    affichage = choisis.assign(_revoir=choisis["deuxieme_avis"] == "à revoir").sort_values(
+        ["_revoir", "date_new", "proba_critique"], ascending=[True, False, False]
+    ).drop(columns="_revoir")
     st.dataframe(
-        affichage[["date_new", "niveau_predit", "dispositifs", "doc_id", "titre",
-                   "ce_qui_change", "proba_critique", "raison_critique", "source_url"]],
+        affichage[["date_new", "niveau_predit", "deuxieme_avis", "dispositifs", "doc_id",
+                   "titre", "ce_qui_change", "proba_critique", "raison_critique",
+                   "source_url"]],
         hide_index=True, use_container_width=True, height=460,
         column_config={
             "date_new": st.column_config.DateColumn("Date", format="DD/MM/YYYY"),
             "niveau_predit": st.column_config.TextColumn("Niveau"),
+            "deuxieme_avis": st.column_config.TextColumn(
+                "2e avis IA", help="Relecture par un modèle de langage (Gemini) : « à revoir » "
+                "= désaccord, l'alerte reste visible en priorité basse"),
             "dispositifs": st.column_config.TextColumn("Dispositifs"),
             "doc_id": st.column_config.TextColumn("Document"),
             "titre": st.column_config.TextColumn("Titre", width="large"),
@@ -329,6 +335,17 @@ with onglet_modele:
     if not matrice.empty:
         st.subheader("Matrice de confusion de l'approche retenue")
         st.dataframe(matrice, use_container_width=True)
+    st.subheader("Deuxième avis d'un modèle de langage (Gemini)")
+    st.markdown("Un modèle de langage relit chaque alerte critique avec notre grille. S'il "
+                "n'est pas d'accord, l'alerte n'est pas supprimée : elle passe « à revoir ».")
+    avis = pd.DataFrame({
+        "Approche": ["Modèle Prudent seul", "Prudent + deuxième avis"],
+        "F1 macro": [0.69, 0.80], "Rappel critique": [0.86, 0.81],
+        "Précision critique": [0.56, 0.85], "Fausses alertes (sur 60)": [14, 3]})
+    st.dataframe(avis, hide_index=True, use_container_width=True)
+    st.caption("Mesuré une seule fois sur les 60 lignes de référence. Seuls des textes publics "
+               "du BOFiP sont envoyés, jamais de données clients. Détails : "
+               "`reports/deuxieme_avis_llm.md`.")
     st.info("Les détails (validation croisée, erreurs, limites) sont dans "
             "`reports/resultats_comparaison_niveaux.md`.")
 

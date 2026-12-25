@@ -34,6 +34,7 @@ FICHIER_ALERTES = RACINE / "reports" / "alertes_critiques.csv"
 DOSSIER_RESUMES = RACINE / "reports" / "resumes"
 FICHIER_RESULTATS = RACINE / "reports" / "resultats_comparaison_niveaux.md"
 FICHIER_JOURNAL = RACINE / "reports" / "journal_alertes.jsonl"
+FICHIER_AVIS_LLM = RACINE / "reports" / "deuxieme_avis_llm.csv"
 
 NIVEAUX = ["critique", "informatif", "bruit"]
 DISPOSITIFS = ["CIR", "CII", "CICo", "JEI"]
@@ -52,7 +53,26 @@ def charger_changements():
     diffs = pd.read_parquet(FICHIER_CHANGEMENTS, columns=["change_id", "diff"])
     predictions = predictions.merge(diffs, on="change_id", how="left")
     predictions["ce_qui_change"] = predictions["diff"].apply(phrase_cle)
+    predictions["deuxieme_avis"] = deuxieme_avis(predictions)
     return predictions.drop(columns="diff")
+
+
+def deuxieme_avis(changements):
+    """Statut du deuxième avis LLM pour chaque alerte critique relue.
+
+    « confirmé » : le LLM dit aussi critique ; « à revoir » : le LLM n'est pas d'accord,
+    l'alerte reste visible mais passe en priorité basse ; vide : pas relu.
+    """
+    if not FICHIER_AVIS_LLM.exists():
+        return pd.Series("", index=changements.index)
+    avis = pd.read_csv(FICHIER_AVIS_LLM, dtype=str, keep_default_na=False)
+    avis = avis[avis["niveau_llm"] != ""].set_index("change_id")["niveau_llm"]
+    niveau_llm = changements["change_id"].map(avis).fillna("")
+    critique = changements["niveau_predit"] == "critique"
+    statut = pd.Series("", index=changements.index)
+    statut[critique & (niveau_llm == "critique")] = "confirmé"
+    statut[critique & (niveau_llm != "critique") & (niveau_llm != "")] = "à revoir"
+    return statut
 
 
 def filtrer(changements, niveaux=None, dispositifs=None, debut=None, fin=None,
