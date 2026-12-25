@@ -1,0 +1,26 @@
+client_id,nom_fictif,secteur,taille,consultant_id,pme,dom,personnel_chercheurs,personnel_jeunes_docteurs,dotations_amortissements,sous_traitance,sous_traitance_lien_dependance,brevets,veille_technologique,subventions,cii_personnel,cii_amortissements,cii_autres
+CL01,Client fictif 01,Industrie,PME,C01,True,False,240000,0,55000,65000,False,13000,0,20000,240000,40000,25000
+CL02,Client fictif 02,Industrie,ETI,C01,False,False,2580000,0,680000,790000,False,84000,0,65000,0,0,0
+CL03,Client fictif 03,Industrie,Grand groupe,C07,False,False,78795000,0,9080000,15925000,False,0,0,2300000,0,0,0
+CL04,Client fictif 04,Énergie,ETI,C01,False,False,3560000,0,860000,745000,False,0,0,140000,0,0,0
+CL05,Client fictif 05,Énergie,Grand groupe,C01,False,False,55145000,0,12135000,0,False,2728000,0,5055000,0,0,0
+CL06,Client fictif 06,Automobile,ETI,C07,False,False,2665000,0,280000,445000,True,0,32000,190000,0,0,0
+CL07,Client fictif 07,Automobile,Grand groupe,C07,False,False,73210000,6175000,20295000,21085000,False,0,60000,6805000,0,0,0
+CL08,Client fictif 08,Numérique,PME,C02,True,False,890000,0,180000,0,False,43000,0,80000,0,0,0
+CL09,Client fictif 09,Numérique,PME,C02,True,False,475000,55000,95000,0,False,23000,22000,10000,170000,25000,35000
+CL10,Client fictif 10,Numérique,PME,C04,True,False,755000,0,90000,0,False,0,0,50000,0,0,0
+CL11,Client fictif 11,Numérique,ETI,C04,False,False,5035000,0,1350000,0,False,245000,0,30000,0,0,0
+CL12,Client fictif 12,Santé,PME,C02,True,False,350000,20000,35000,0,False,19000,0,35000,70000,40000,10000
+CL13,Client fictif 13,Santé,PME,C05,True,False,615000,0,100000,0,False,0,0,35000,240000,45000,20000
+CL14,Client fictif 14,Santé,ETI,C05,False,False,4740000,860000,950000,0,False,119000,0,315000,0,0,0
+CL15,Client fictif 15,Startups,PME,C03,True,False,850000,0,175000,0,False,0,15000,0,0,0,0
+CL16,Client fictif 16,Startups,PME,C03,True,False,230000,0,25000,0,False,12000,5000,5000,0,0,0
+CL17,Client fictif 17,Startups,PME,C03,True,False,395000,50000,75000,0,False,0,0,15000,200000,35000,5000
+CL18,Client fictif 18,Startups,PME,C03,True,False,450000,55000,115000,0,False,0,8000,30000,0,0,0
+CL19,Client fictif 19,Électronique,PME,C04,True,False,810000,60000,220000,0,False,35000,0,35000,0,0,0
+CL20,Client fictif 20,Électronique,ETI,C04,False,False,3365000,420000,860000,755000,False,133000,60000,40000,0,0,0
+CL21,Client fictif 21,Agroalimentaire,PME,C05,True,True,745000,0,205000,220000,False,0,0,60000,0,0,0
+CL22,Client fictif 22,Agroalimentaire,PME,C05,True,False,785000,0,170000,205000,True,0,30000,45000,190000,10000,10000
+CL23,Client fictif 23,Industrie,PME,C07,True,False,350000,0,85000,0,False,23000,14000,5000,210000,25000,10000
+CL24,Client fictif 24,Santé,PME,C02,True,False,780000,145000,200000,175000,True,20000,9000,10000,220000,30000,35000
+CL25,Client fictif 25,Énergie,PME,C01,True,True,415000,0,70000,0,False,0,0,10000,0,0,0
