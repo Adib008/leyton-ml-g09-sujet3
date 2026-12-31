@@ -156,6 +156,11 @@ h2{font-size:clamp(32px,4vw,52px);line-height:1.05;letter-spacing:-.03em;font-we
 .who .role{margin:4px 0 0}
 .photo{width:76px;height:76px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--navy-2);box-shadow:0 0 0 3px var(--pink),0 14px 30px rgba(0,0,0,.45);transform:translateZ(40px)}
 .member:nth-child(2) .photo{box-shadow:0 0 0 3px var(--white),0 14px 30px rgba(0,0,0,.45)}
+.member.duo{grid-column:span 2}
+.pair{display:flex;flex:none}.pair .photo+.photo{margin-left:-18px}
+.duo-tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--pink);color:#fff;border-radius:999px;padding:3px 9px;margin-bottom:6px}
+.duo-cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.duo-cols b{display:block;color:var(--white);font-size:14px;margin-bottom:6px}
 .avatar{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:18px;background:var(--white);color:var(--navy);margin-bottom:16px}
 .member:nth-child(2) .avatar{background:var(--pink);color:var(--white)}
 .member h3{font-size:22px;letter-spacing:-.02em}
@@ -265,6 +270,8 @@ body.cursor-on .cursor,body.cursor-on .cursor-ring{opacity:1}
   .alert-card{position:relative}
   .float{display:none}
   .problem,.team,.trust,.next{grid-template-columns:1fr}
+  .member.duo{grid-column:auto}
+  .duo-cols{grid-template-columns:1fr}
   .stats{grid-template-columns:1fr 1fr}
   .compare{grid-template-columns:1fr}
   .nav nav{display:none}
@@ -533,19 +540,18 @@ body.cursor-on .cursor,body.cursor-on .cursor-ring{opacity:1}
       <h2><span lang="fr">Trois spécialités, <span class="serif pink">un seul copilote.</span></span><span lang="en">Three specialties, <span class="serif pink">one copilot.</span></span></h2>
     </div>
     <div class="team">
-      <article class="member flip" data-tilt>
-        <div class="who"><img class="photo" src="img/adib.jpg" alt="Adib Ouyachchi" width="76" height="76" loading="lazy"><div><h3>Adib Ouyachchi</h3><div class="role" lang="fr">Machine learning et simulateur d'impact</div><div class="role" lang="en">Machine learning and impact simulator</div></div></div>
-        <p lang="fr">Grille d'annotation, jeu « or » de 301 changements, comparaison de 6 approches, modèle « Prudent », moteur du simulateur CIR / CII, lien entre chaque alerte et son impact en euros, assistant de questions.</p>
-        <p lang="en">Annotation grid, 301-change gold set, comparison of 6 approaches, "Prudent" model, CIR / CII simulator engine, link between each alert and its euro impact, question assistant.</p>
-        <ul><li>scikit-learn</li><li lang="fr">Règles fiscales datées</li><li lang="en">Dated tax rules</li><li lang="fr">Apprentissage actif</li><li lang="en">Active learning</li></ul>
-        <div class="master"><b>Master S3AD · Aix-Marseille Université</b><span lang="fr">Détecter un changement critique, c'est comme détecter un défaut sur une machine : rare, grave, à ne pas rater.</span><span lang="en">Spotting a critical change is like spotting a machine fault: rare, serious, not to be missed.</span></div>
-      </article>
-      <article class="member flip" data-tilt>
-        <div class="who"><img class="photo" src="img/kenza.jpg" alt="Kenza El Ouaghlidi" width="76" height="76" loading="lazy"><div><h3>Kenza El Ouaghlidi</h3><div class="role" lang="fr">Données, supervision et diffusion</div><div class="role" lang="en">Data, monitoring and alert delivery</div></div></div>
-        <p lang="fr">Préparation des 1 505 changements, audit de double annotation, routage vers les 7 consultants, résumés, tableau de bord et vue agent, portefeuille de 25 clients fictifs, vérificateur de risque.</p>
-        <p lang="en">Preparation of the 1,505 changes, double-annotation audit, routing to 7 consultants, digests, dashboard and agent view, 25 fictitious clients portfolio, audit-risk checker.</p>
-        <ul><li>pandas</li><li>Streamlit</li><li lang="fr">Gestion d'alarmes</li><li lang="en">Alarm management</li></ul>
-        <div class="master"><b>Master S3AD · Aix-Marseille Université</b><span lang="fr">Collecter les signaux, vérifier les données, envoyer la bonne alarme à la bonne personne : le cœur de la surveillance.</span><span lang="en">Collect signals, check the data, send the right alarm to the right person: the heart of monitoring.</span></div>
+      <article class="member duo flip" data-tilt>
+        <div class="who"><div class="pair"><img class="photo" src="img/adib.jpg" alt="Adib Ouyachchi" width="76" height="76" loading="lazy"><img class="photo" src="img/kenza.jpg" alt="Kenza El Ouaghlidi" width="76" height="76" loading="lazy"></div><div><span class="duo-tag" lang="fr">Binôme</span><span class="duo-tag" lang="en">Pair</span><h3>Adib Ouyachchi &amp; Kenza El Ouaghlidi</h3><div class="role" lang="fr">Machine learning, données, simulateur et diffusion des alertes</div><div class="role" lang="en">Machine learning, data, simulator and alert delivery</div></div></div>
+        <div class="duo-cols">
+          <div><b lang="fr">Données et modèle</b><b lang="en">Data and model</b>
+            <p lang="fr">Préparation des 1 505 changements, grille d'annotation, jeu « or » de 301 changements, audit de double annotation, comparaison de 6 approches, modèle « Prudent », apprentissage actif.</p>
+            <p lang="en">Preparation of the 1,505 changes, annotation grid, 301-change gold set, double-annotation audit, comparison of 6 approaches, "Prudent" model, active learning.</p></div>
+          <div><b lang="fr">Impact et diffusion</b><b lang="en">Impact and delivery</b>
+            <p lang="fr">Moteur du simulateur CIR / CII, impact en euros de chaque alerte, portefeuille de 25 clients fictifs, vérificateur de risque, routage vers les 7 consultants, tableau de bord, vue agent et assistant.</p>
+            <p lang="en">CIR / CII simulator engine, euro impact of each alert, 25 fictitious clients portfolio, audit-risk checker, routing to 7 consultants, dashboard, agent view and assistant.</p></div>
+        </div>
+        <ul><li>scikit-learn</li><li>pandas</li><li>Streamlit</li><li lang="fr">Règles fiscales datées</li><li lang="en">Dated tax rules</li><li lang="fr">Apprentissage actif</li><li lang="en">Active learning</li><li lang="fr">Gestion d'alarmes</li><li lang="en">Alarm management</li></ul>
+        <div class="master"><b>Master S3AD · Aix-Marseille Université</b><span lang="fr">Détecter un changement critique comme un défaut sur une machine, puis envoyer la bonne alarme à la bonne personne : le cœur de la surveillance.</span><span lang="en">Spot a critical change like a machine fault, then send the right alarm to the right person: the heart of monitoring.</span></div>
       </article>
       <article class="member flip" data-tilt>
         <div class="who"><img class="photo" src="img/aya.jpg" alt="Aya Benyahia" width="76" height="76" loading="lazy"><div><h3>Aya Benyahia</h3><div class="role" lang="fr">Sécurité et IA de confiance</div><div class="role" lang="en">Security and trustworthy AI</div></div></div>
