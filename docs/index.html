@@ -151,7 +151,11 @@ h2{font-size:clamp(32px,4vw,52px);line-height:1.05;letter-spacing:-.03em;font-we
 
 /* team */
 .team{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
-.member{border-radius:24px;background:var(--navy-2);border:1px solid var(--line);padding:28px;display:flex;flex-direction:column}
+.member{transform-style:preserve-3d;will-change:transform;border-radius:24px;background:var(--navy-2);border:1px solid var(--line);padding:28px;display:flex;flex-direction:column}
+.who{display:flex;gap:16px;align-items:center;margin-bottom:16px}
+.who .role{margin:4px 0 0}
+.photo{width:76px;height:76px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--navy-2);box-shadow:0 0 0 3px var(--pink),0 14px 30px rgba(0,0,0,.45);transform:translateZ(40px)}
+.member:nth-child(2) .photo{box-shadow:0 0 0 3px var(--white),0 14px 30px rgba(0,0,0,.45)}
 .avatar{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:18px;background:var(--white);color:var(--navy);margin-bottom:16px}
 .member:nth-child(2) .avatar{background:var(--pink);color:var(--white)}
 .member h3{font-size:22px;letter-spacing:-.02em}
@@ -179,6 +183,42 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease, transform .6s ease}
 .reveal.seen{opacity:1;transform:none}
 
+/* ===== 3D ===== */
+.btn{position:relative;isolation:isolate}
+.slam{animation:slam 1s cubic-bezier(.2,.9,.25,1) both}
+.slam::after{content:"";position:absolute;inset:-2px;border-radius:inherit;border:2px solid var(--pink);opacity:0;z-index:-1;animation:ring 1s ease-out both;animation-delay:inherit}
+.btn-ghost.slam::after,.btn-white.slam::after{border-color:#fff}
+@keyframes slam{
+  0%{transform:perspective(700px) translateZ(-1100px) rotateX(35deg) rotateY(-18deg);opacity:0;filter:blur(6px)}
+  55%{transform:perspective(700px) translateZ(60px) rotateX(-6deg);opacity:1;filter:blur(0)}
+  70%{transform:perspective(700px) translateZ(-22px) rotateX(3deg)}
+  85%{transform:perspective(700px) translateZ(8px)}
+  100%{transform:none;opacity:1}}
+@keyframes ring{0%,52%{opacity:0;transform:scale(1)}56%{opacity:.9}100%{opacity:0;transform:scale(1.5,2.1)}}
+.impact{animation:shake .5s ease both}
+@keyframes shake{0%,100%{transform:none}20%{transform:translate(-4px,1px)}40%{transform:translate(4px,-1px)}60%{transform:translate(-2px,1px)}80%{transform:translate(1px,0)}}
+.cta.wait .btn{opacity:0}
+.stage{perspective:1000px}
+.stage-3d{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .2s ease-out}
+.alert-card{transform:translateZ(30px)}
+.f1{transform:translateZ(110px)}.f2{transform:translateZ(80px)}
+.badge-round{transform:translateZ(60px) rotate(12deg)}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -12px}}
+.hero-in{animation:heroIn 1.3s cubic-bezier(.2,.8,.2,1) both}
+@keyframes heroIn{from{opacity:0;transform:rotateY(-38deg) rotateX(18deg) translateZ(-320px)}to{opacity:1;transform:none}}
+.flip{opacity:0;transform:perspective(900px) rotateX(-75deg) translateY(30px);transform-origin:50% 0;transition:opacity .7s ease, transform .9s cubic-bezier(.2,.9,.25,1.2)}
+.flip.seen{opacity:1;transform:perspective(900px) rotateX(0)}
+.stat.seen:hover,.tcard.seen:hover,.pcard.seen:hover{transform:perspective(800px) translateZ(30px) rotateX(4deg);box-shadow:0 24px 50px rgba(15,27,61,.18);transition-delay:0s!important;transition-duration:.25s}
+.member.seen{transition:transform .2s ease-out, opacity .7s ease}
+.panel.on{animation:panel3d .6s cubic-bezier(.2,.9,.25,1) both}
+@keyframes panel3d{from{opacity:0;transform:perspective(1000px) rotateY(-22deg) translateZ(-120px)}to{opacity:1;transform:none}}
+.hero{position:relative}
+.hero .wrap{position:relative;z-index:1}
+.orb{position:absolute;border-radius:50%;filter:blur(70px);pointer-events:none}
+.orb.o1{width:420px;height:420px;background:#FF3D8B;left:-120px;bottom:-220px;opacity:.28;animation:drift 14s ease-in-out infinite}
+.orb.o2{width:380px;height:380px;background:#3B5BDB;right:-80px;top:-160px;opacity:.38;animation:drift 18s ease-in-out infinite reverse}
+@keyframes drift{50%{transform:translate(70px,-50px) scale(1.12)}}
+
 @media (max-width:960px){
   .hero .wrap,.journey{grid-template-columns:1fr}
   .stage{height:auto;max-width:440px}
@@ -199,7 +239,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 }
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
-  .reveal{opacity:1;transform:none}
+  .reveal,.flip{opacity:1;transform:none}
+  .cta.wait .btn{opacity:1}
 }
 </style>
 </head>
@@ -226,7 +267,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <main id="top">
 <!-- HERO -->
-<div class="hero">
+<div class="hero"><span class="orb o1"></span><span class="orb o2"></span>
   <div class="wrap">
     <div>
       <span class="pill"><b>ESISA × Leyton</b><span lang="fr">Projet industriel de machine learning · Groupe 09</span><span lang="en">Industrial machine learning project · Group 09</span></span>
@@ -238,18 +279,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <span lang="fr">Un agent lit la doctrine fiscale (BOFiP), repère les changements critiques sur le CIR, le CII, le CICo et le JEI, calcule l'impact en euros pour chaque client et prévient le bon consultant.</span>
         <span lang="en">An agent reads French tax doctrine (BOFiP), spots critical changes to innovation tax credits (CIR, CII, CICo, JEI), computes the impact in euros for each client and alerts the right consultant.</span>
       </p>
-      <div class="cta">
+      <div class="cta wait" data-slam>
         <a class="btn btn-pink" href="https://veille-reglementaire-g09.streamlit.app/" target="_blank" rel="noopener"><span lang="fr">Voir l'application en ligne</span><span lang="en">See the live app</span> →</a>
         <a class="btn btn-ghost" href="https://github.com/Adib008/leyton-ml-g09-sujet3" target="_blank" rel="noopener"><span lang="fr">Voir le code</span><span lang="en">View the code</span></a>
       </div>
       <div class="proof">
-        <div><strong>1 505</strong><span lang="fr">changements BOFiP suivis</span><span lang="en">BOFiP changes tracked</span></div>
+        <div><strong data-count="1505">1 505</strong><span lang="fr">changements BOFiP suivis</span><span lang="en">BOFiP changes tracked</span></div>
         <div><strong>0,80</strong><span lang="fr">F1 avec le 2e avis IA</span><span lang="en">F1 with AI second opinion</span></div>
-        <div><strong>125</strong><span lang="fr">tests automatiques</span><span lang="en">automated tests</span></div>
+        <div><strong data-count="125">125</strong><span lang="fr">tests automatiques</span><span lang="en">automated tests</span></div>
       </div>
     </div>
 
-    <div class="stage" aria-hidden="true">
+    <div class="stage" aria-hidden="true" id="stage"><div class="stage-3d hero-in" id="stage3d">
       <div class="card float f1"><span class="dot" style="background:var(--navy)">C3</span><span><b lang="fr">Consultant CIR prévenu</b><b lang="en">CIR consultant notified</b><br><small style="color:var(--muted)" lang="fr">avec la note client prête</small><small style="color:var(--muted)" lang="en">client note ready</small></span></div>
       <div class="card alert-card">
         <div class="badge-round"><span lang="fr">Vérifié<br>par l'IA</span><span lang="en">AI<br>checked</span></div>
@@ -265,7 +306,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         </div>
       </div>
       <div class="card float f2"><span class="dot" style="background:var(--pink)">✓</span><span><b lang="fr">Source BOFiP citée</b><b lang="en">BOFiP source cited</b><br><small style="color:var(--muted)" lang="fr">un humain valide avant l'envoi</small><small style="color:var(--muted)" lang="en">a human approves before sending</small></span></div>
-    </div>
+    </div></div>
   </div>
 </div>
 
@@ -279,9 +320,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <span lang="en">Leyton helps companies claim innovation tax credits. The rules are published and amended in the BOFiP, the tax administration's official doctrine. A missed change means a client gets the wrong advice, or a reassessment during a tax audit.</span>
     </p>
     <div class="problem">
-      <div class="pcard"><strong>1 505</strong><p lang="fr">versions de textes modifiés à surveiller, sur 597 documents du BOFiP.</p><p lang="en">amended text versions to watch, across 597 BOFiP documents.</p></div>
-      <div class="pcard"><strong class="pink">4 × 7</strong><p lang="fr">4 dispositifs (CIR, CII, CICo, JEI) et 7 consultants : chaque alerte doit arriver à la bonne personne.</p><p lang="en">4 schemes (CIR, CII, CICo, JEI) and 7 consultants: each alert must reach the right person.</p></div>
-      <div class="pcard"><strong>€</strong><p lang="fr">Une alerte classique dit « un texte a changé ». Un consultant veut savoir combien ça coûte, et à quel client.</p><p lang="en">A classic alert says "a text changed". A consultant wants to know how much it costs, and for which client.</p></div>
+      <div class="pcard flip"><strong>1 505</strong><p lang="fr">versions de textes modifiés à surveiller, sur 597 documents du BOFiP.</p><p lang="en">amended text versions to watch, across 597 BOFiP documents.</p></div>
+      <div class="pcard flip"><strong class="pink">4 × 7</strong><p lang="fr">4 dispositifs (CIR, CII, CICo, JEI) et 7 consultants : chaque alerte doit arriver à la bonne personne.</p><p lang="en">4 schemes (CIR, CII, CICo, JEI) and 7 consultants: each alert must reach the right person.</p></div>
+      <div class="pcard flip"><strong>€</strong><p lang="fr">Une alerte classique dit « un texte a changé ». Un consultant veut savoir combien ça coûte, et à quel client.</p><p lang="en">A classic alert says "a text changed". A consultant wants to know how much it costs, and for which client.</p></div>
     </div>
   </div>
 </section>
@@ -394,11 +435,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <h2><span lang="fr">Des chiffres mesurés, <span class="serif">pas promis.</span></span><span lang="en">Measured numbers, <span class="serif">not promises.</span></span></h2>
       <p class="sub"><span lang="fr">Évaluation stricte sur 60 changements annotés à part : aucun document de test n'est vu pendant l'entraînement.</span><span lang="en">Strict evaluation on 60 separately annotated changes: no test document is seen during training.</span></p>
     </div>
-    <div class="stats reveal">
-      <div class="stat"><strong>0,<em>80</em></strong><span lang="fr">F1 macro avec le deuxième avis (0,69 sans)</span><span lang="en">macro F1 with second opinion (0.69 without)</span></div>
-      <div class="stat"><strong><em>÷</em>4</strong><span lang="fr">fausses alertes en moins</span><span lang="en">fewer false alarms</span></div>
-      <div class="stat"><strong>301</strong><span lang="fr">changements annotés à la main (jeu « or »)</span><span lang="en">hand-annotated changes (gold set)</span></div>
-      <div class="stat"><strong>125</strong><span lang="fr">tests automatiques qui passent</span><span lang="en">automated tests passing</span></div>
+    <div class="stats">
+      <div class="stat flip"><strong>0,<em>80</em></strong><span lang="fr">F1 macro avec le deuxième avis (0,69 sans)</span><span lang="en">macro F1 with second opinion (0.69 without)</span></div>
+      <div class="stat flip"><strong><em>÷</em>4</strong><span lang="fr">fausses alertes en moins</span><span lang="en">fewer false alarms</span></div>
+      <div class="stat flip"><strong data-count="301">301</strong><span lang="fr">changements annotés à la main (jeu « or »)</span><span lang="en">hand-annotated changes (gold set)</span></div>
+      <div class="stat flip"><strong data-count="125">125</strong><span lang="fr">tests automatiques qui passent</span><span lang="en">automated tests passing</span></div>
     </div>
     <div class="compare reveal">
       <div><b style="font-size:20px" lang="fr">Notre choix assumé</b><b style="font-size:20px" lang="en">Our deliberate trade-off</b><p class="lab" lang="fr">Rater un changement critique coûte plus cher qu'une fausse alerte. Nous gardons au moins 80 % des critiques détectés, puis nous réduisons le bruit.</p><p class="lab" lang="en">Missing a critical change costs more than a false alarm. We keep at least 80% of critical changes detected, then reduce noise.</p></div>
@@ -406,10 +447,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div class="v"><span class="lab" lang="fr">Avec deuxième avis</span><span class="lab" lang="en">With second opinion</span><b class="pink">81 %</b><span class="lab" lang="fr">des critiques détectés · 3 fausses alertes</span><span class="lab" lang="en">of critical changes found · 3 false alarms</span></div>
     </div>
 
-    <div class="trust reveal">
-      <div class="tcard"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF3D8B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div><h4 lang="fr">Sécurisé de bout en bout</h4><h4 lang="en">Secure end to end</h4><p lang="fr">Modèle de menaces STRIDE, empreinte SHA-256 des données, CI de sécurité (CodeQL, Bandit, pip-audit), aucun secret dans le dépôt.</p><p lang="en">STRIDE threat model, SHA-256 data fingerprints, security CI (CodeQL, Bandit, pip-audit), no secrets in the repository.</p></div>
-      <div class="tcard"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF3D8B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg></div><h4 lang="fr">Traçable et expliqué</h4><h4 lang="en">Traceable and explained</h4><p lang="fr">Chaque alerte affiche sa raison, sa probabilité et sa source. Le journal des alertes est chaîné : une alerte effacée se voit tout de suite.</p><p lang="en">Every alert shows its reason, probability and source. The alert log is hash-chained: a deleted alert is detected at once.</p></div>
-      <div class="tcard"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF3D8B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></div><h4 lang="fr">L'humain décide</h4><h4 lang="en">Humans decide</h4><p lang="fr">Aucune note ne part sans validation. Garde-fous contre l'injection de prompt. Fiche du modèle et analyse AI Act publiées.</p><p lang="en">No note goes out without approval. Prompt-injection guardrails. Model card and AI Act analysis published.</p></div>
+    <div class="trust">
+      <div class="tcard flip"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF3D8B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div><h4 lang="fr">Sécurisé de bout en bout</h4><h4 lang="en">Secure end to end</h4><p lang="fr">Modèle de menaces STRIDE, empreinte SHA-256 des données, CI de sécurité (CodeQL, Bandit, pip-audit), aucun secret dans le dépôt.</p><p lang="en">STRIDE threat model, SHA-256 data fingerprints, security CI (CodeQL, Bandit, pip-audit), no secrets in the repository.</p></div>
+      <div class="tcard flip"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF3D8B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg></div><h4 lang="fr">Traçable et expliqué</h4><h4 lang="en">Traceable and explained</h4><p lang="fr">Chaque alerte affiche sa raison, sa probabilité et sa source. Le journal des alertes est chaîné : une alerte effacée se voit tout de suite.</p><p lang="en">Every alert shows its reason, probability and source. The alert log is hash-chained: a deleted alert is detected at once.</p></div>
+      <div class="tcard flip"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF3D8B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></div><h4 lang="fr">L'humain décide</h4><h4 lang="en">Humans decide</h4><p lang="fr">Aucune note ne part sans validation. Garde-fous contre l'injection de prompt. Fiche du modèle et analyse AI Act publiées.</p><p lang="en">No note goes out without approval. Prompt-injection guardrails. Model card and AI Act analysis published.</p></div>
     </div>
   </div>
 </section>
@@ -422,28 +463,22 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <h2><span lang="fr">Trois spécialités, <span class="serif pink">un seul copilote.</span></span><span lang="en">Three specialties, <span class="serif pink">one copilot.</span></span></h2>
     </div>
     <div class="team">
-      <article class="member reveal">
-        <div class="avatar">AO</div>
-        <h3>Adib Ouyachchi</h3>
-        <div class="role" lang="fr">Machine learning et simulateur d'impact</div><div class="role" lang="en">Machine learning and impact simulator</div>
+      <article class="member flip" data-tilt>
+        <div class="who"><img class="photo" src="img/adib.jpg" alt="Adib Ouyachchi" width="76" height="76" loading="lazy"><div><h3>Adib Ouyachchi</h3><div class="role" lang="fr">Machine learning et simulateur d'impact</div><div class="role" lang="en">Machine learning and impact simulator</div></div></div>
         <p lang="fr">Grille d'annotation, jeu « or » de 301 changements, comparaison de 6 approches, modèle « Prudent », moteur du simulateur CIR / CII, lien entre chaque alerte et son impact en euros, assistant de questions.</p>
         <p lang="en">Annotation grid, 301-change gold set, comparison of 6 approaches, "Prudent" model, CIR / CII simulator engine, link between each alert and its euro impact, question assistant.</p>
         <ul><li>scikit-learn</li><li lang="fr">Règles fiscales datées</li><li lang="en">Dated tax rules</li><li lang="fr">Apprentissage actif</li><li lang="en">Active learning</li></ul>
         <div class="master"><b>Master S3AD · Aix-Marseille Université</b><span lang="fr">Détecter un changement critique, c'est comme détecter un défaut sur une machine : rare, grave, à ne pas rater.</span><span lang="en">Spotting a critical change is like spotting a machine fault: rare, serious, not to be missed.</span></div>
       </article>
-      <article class="member reveal">
-        <div class="avatar">KE</div>
-        <h3>Kenza El Ouaghlidi</h3>
-        <div class="role" lang="fr">Données, supervision et diffusion</div><div class="role" lang="en">Data, monitoring and alert delivery</div>
+      <article class="member flip" data-tilt>
+        <div class="who"><img class="photo" src="img/kenza.jpg" alt="Kenza El Ouaghlidi" width="76" height="76" loading="lazy"><div><h3>Kenza El Ouaghlidi</h3><div class="role" lang="fr">Données, supervision et diffusion</div><div class="role" lang="en">Data, monitoring and alert delivery</div></div></div>
         <p lang="fr">Préparation des 1 505 changements, audit de double annotation, routage vers les 7 consultants, résumés, tableau de bord et vue agent, portefeuille de 25 clients fictifs, vérificateur de risque.</p>
         <p lang="en">Preparation of the 1,505 changes, double-annotation audit, routing to 7 consultants, digests, dashboard and agent view, 25 fictitious clients portfolio, audit-risk checker.</p>
         <ul><li>pandas</li><li>Streamlit</li><li lang="fr">Gestion d'alarmes</li><li lang="en">Alarm management</li></ul>
         <div class="master"><b>Master S3AD · Aix-Marseille Université</b><span lang="fr">Collecter les signaux, vérifier les données, envoyer la bonne alarme à la bonne personne : le cœur de la surveillance.</span><span lang="en">Collect signals, check the data, send the right alarm to the right person: the heart of monitoring.</span></div>
       </article>
-      <article class="member reveal">
-        <div class="avatar">AB</div>
-        <h3>Aya Benyahia</h3>
-        <div class="role" lang="fr">Sécurité et IA de confiance</div><div class="role" lang="en">Security and trustworthy AI</div>
+      <article class="member flip" data-tilt>
+        <div class="who"><img class="photo" src="img/aya.jpg" alt="Aya Benyahia" width="76" height="76" loading="lazy"><div><h3>Aya Benyahia</h3><div class="role" lang="fr">Sécurité et IA de confiance</div><div class="role" lang="en">Security and trustworthy AI</div></div></div>
         <p lang="fr">Modèle de menaces, collecte sécurisée, empreintes des données, journal infalsifiable, garde-fous pour le modèle de langage, CI de sécurité, note client protégée, fiche du modèle.</p>
         <p lang="en">Threat model, secure collection, data fingerprints, tamper-evident log, language-model guardrails, security CI, protected client note, model card.</p>
         <ul><li>STRIDE</li><li>OWASP LLM</li><li>DevSecOps</li></ul>
@@ -463,7 +498,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div><b lang="fr">Veille en continu</b><b lang="en">Continuous watch</b><span lang="fr">Lancer la collecte et le deuxième avis chaque semaine, automatiquement.</span><span lang="en">Run collection and the second opinion every week, automatically.</span></div>
       <div><b lang="fr">Retours de Leyton et du jury</b><b lang="en">Leyton and jury feedback</b><span lang="fr">Ajuster la grille et les règles avec les consultants.</span><span lang="en">Tune the grid and rules with the consultants.</span></div>
     </div>
-    <div class="cta">
+    <div class="cta wait" data-slam>
       <a class="btn btn-pink" href="https://veille-reglementaire-g09.streamlit.app/" target="_blank" rel="noopener"><span lang="fr">Essayer l'application</span><span lang="en">Try the app</span> →</a>
       <a class="btn btn-white" style="border:1px solid #E6E9F2" href="https://github.com/Adib008/leyton-ml-g09-sujet3" target="_blank" rel="noopener"><span lang="fr">Lire le code sur GitHub</span><span lang="en">Read the code on GitHub</span></a>
     </div>
@@ -511,12 +546,48 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   if(reduce){playing=false; journey.classList.add('paused'); label();}
   show(0); schedule();
 
+  var RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches, fine=window.matchMedia('(pointer:fine)').matches;
+
+  // boutons qui arrivent de l'arrière et « choquent » l'écran
+  function slam(group){
+    if(group.dataset.done) return; group.dataset.done='1'; group.classList.remove('wait');
+    if(RM) return;
+    group.querySelectorAll('.btn').forEach(function(b,i){
+      b.style.animationDelay=(i*0.18)+'s'; b.classList.add('slam');
+      setTimeout(function(){group.classList.add('impact'); setTimeout(function(){group.classList.remove('impact');},520);},i*180+560);
+    });
+  }
+
+  // compteurs
+  function countUp(el){
+    var to=+el.dataset.count; if(RM||!to) return; var t0=null, dur=1400;
+    function f(ts){ if(!t0) t0=ts; var k=Math.min(1,(ts-t0)/dur), v=Math.round(to*(1-Math.pow(1-k,3)));
+      el.textContent=String(v).replace(/\B(?=(\d{3})+(?!\d))/g,' '); if(k<1) requestAnimationFrame(f);}
+    requestAnimationFrame(f);
+  }
+
+  // inclinaison 3D qui suit la souris
+  function tilt(el,max,target){
+    target=target||el;
+    el.addEventListener('mousemove',function(e){var r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      target.style.transform='perspective(900px) rotateY('+(x*max).toFixed(2)+'deg) rotateX('+(-y*max).toFixed(2)+'deg)';});
+    el.addEventListener('mouseleave',function(){target.style.transform='';});
+  }
+  if(fine&&!RM){
+    var st=document.getElementById('stage'), s3=document.getElementById('stage3d');
+    s3.addEventListener('animationend',function(){s3.classList.remove('hero-in'); tilt(st,16,s3);},{once:true});
+    document.querySelectorAll('[data-tilt]').forEach(function(m){tilt(m,12);});
+  }
+
   // apparition au défilement
-  var els=document.querySelectorAll('.reveal');
+  var els=document.querySelectorAll('.reveal,.flip,[data-slam],[data-count]');
   if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('seen');io.unobserve(e.target);}});},{threshold:.12});
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting) return; var t=e.target;
+      if(t.hasAttribute('data-slam')) slam(t); else if(t.hasAttribute('data-count')) countUp(t);
+      else { var i=t.classList.contains('flip')?[].indexOf.call(t.parentElement.children,t):0; t.style.transitionDelay=(i*0.12)+'s'; t.classList.add('seen'); }
+      io.unobserve(t);});},{threshold:.15});
     els.forEach(function(el){io.observe(el);});
-  } else { els.forEach(function(el){el.classList.add('seen');}); }
+  } else { els.forEach(function(el){el.classList.add('seen'); if(el.hasAttribute('data-slam')) slam(el);}); }
 })();
 </script>
 </body>
