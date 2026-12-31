@@ -78,14 +78,21 @@ bandit -r src -ll
 pip-audit -r requirements.txt
 ```
 
-## 6. Usage d'un LLM (étapes suivantes du projet)
+## 6. Usage d'un LLM (deuxième avis Gemini)
+
+Script : `src/modeles/05_deuxieme_avis_llm.py` (modèle utilisé : `gemini-3.5-flash-lite`, offre gratuite).
+
 
 - On n'envoie au LLM que des **textes publics** du BOFiP, jamais de données de clients.
 - Tout appel passe par `garde_llm.py` : le texte est traité comme une donnée, et seule une
   réponse au format attendu est acceptée.
 - La clé d'API est lue depuis `.env`, jamais écrite dans le code.
 - Les réponses du LLM sont des **suggestions** : un consultant valide toujours une alerte
-  critique avant de l'envoyer à un client.
+  critique avant de l'envoyer à un client. Une alerte que le LLM ne confirme pas passe
+  « à revoir » : elle n'est jamais supprimée.
+- Offre gratuite : le fournisseur peut utiliser les textes envoyés. C'est acceptable ici
+  parce que ce sont des textes publics ; pour des données confidentielles, il faudrait une
+  offre payante sans réutilisation des données, ou un modèle local.
 
 ## 7. Signaler un problème
 
