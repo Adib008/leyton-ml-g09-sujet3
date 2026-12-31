@@ -342,8 +342,8 @@ with onglet_modele:
                 "n'est pas d'accord, l'alerte n'est pas supprimée : elle passe « à revoir ».")
     avis = pd.DataFrame({
         "Approche": ["Modèle Prudent seul", "Prudent + deuxième avis"],
-        "F1 macro": [0.69, 0.80], "Rappel critique": [0.86, 0.81],
-        "Précision critique": [0.56, 0.85], "Fausses alertes (sur 60)": [14, 3]})
+        "F1 macro": ["0,69", "0,80"], "Rappel critique": ["0,86 (18 / 21)", "0,81 (17 / 21)"],
+        "Précision critique": ["0,56", "0,85"], "Fausses alertes (sur 60)": [14, 3]})
     st.dataframe(avis, hide_index=True, use_container_width=True)
     st.caption("Mesuré une seule fois sur les 60 lignes de référence. Seuls des textes publics "
                "du BOFiP sont envoyés, jamais de données clients. Détails : "
