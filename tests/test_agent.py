@@ -1,13 +1,11 @@
 """Tests de la vue agent et de l'onglet Impact et risque (sans lancer Streamlit)."""
-import sys
 from pathlib import Path
 
 import pytest
 
 RACINE = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(RACINE / "app"))
-import agent  # noqa: E402
-import donnees  # noqa: E402
+from app import agent
+from app import donnees
 
 REFORME_2025 = list(agent.REFORMES)[-1]
 

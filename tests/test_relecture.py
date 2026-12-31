@@ -1,6 +1,5 @@
 """Vérifications hors ligne du parcours de décision et de la vue Sécurité."""
 import importlib
-import sys
 from pathlib import Path
 
 import pandas as pd
@@ -14,8 +13,7 @@ from src.securite import garde_llm
 from src.securite.journal_alertes import JournalAlertes
 
 RACINE = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(RACINE / "app"))
-import donnees  # noqa: E402
+from app import donnees
 
 
 @pytest.mark.parametrize("valeur", [None, "", "  ", [], 1])

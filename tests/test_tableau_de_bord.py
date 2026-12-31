@@ -1,13 +1,11 @@
 """Tests du tableau de bord : fonctions de donnees + lancement de l'application."""
-import sys
 from pathlib import Path
 
 import pandas as pd
 import pytest
 
 RACINE = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(RACINE / "app"))
-import donnees  # noqa: E402
+from app import donnees
 
 
 @pytest.fixture(scope="module")

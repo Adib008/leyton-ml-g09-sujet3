@@ -22,10 +22,11 @@ import altair as alt
 import pandas as pd
 import streamlit as st
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-import agent  # noqa: E402
-import donnees  # noqa: E402
-from vue_securite import afficher_securite  # noqa: E402
+RACINE = Path(__file__).resolve().parents[1]
+if str(RACINE) not in sys.path:
+    sys.path.insert(0, str(RACINE))
+from app import agent, donnees  # noqa: E402
+from app.vue_securite import afficher_securite  # noqa: E402
 
 COULEURS = {"critique": "#c0392b", "informatif": "#2e86c1", "bruit": "#95a5a6"}
 
@@ -34,12 +35,12 @@ st.set_page_config(page_title="Copilote de veille réglementaire – Leyton G09"
 
 
 @st.cache_data(show_spinner="Chargement des changements BOFiP…")
-def changements():
+def changements(version):
     return donnees.charger_changements()
 
 
 @st.cache_data
-def charge():
+def charge(version):
     return donnees.charge_par_consultant()
 
 
@@ -77,7 +78,11 @@ st.caption("Projet industriel ESISA × Leyton CognitX – Groupe 09 · Changemen
            "fiscale (BOFiP) sur le CIR, le CII, le CICo et le JEI · Consultants fictifs, "
            "envoi simulé")
 
-tous = changements()
+def version_fichiers(*fichiers):
+    return tuple(p.stat().st_mtime_ns if p.is_file() else None for p in fichiers)
+
+
+tous = changements(version_fichiers(donnees.FICHIER_PREDICTIONS, donnees.FICHIER_CHANGEMENTS))
 # Calculé hors du cache : le statut suit toujours le dernier fichier du deuxième avis
 tous = donnees.actualiser_avis(tous)
 
@@ -293,7 +298,7 @@ with onglet_alertes:
 
 # ---------------------------------------------------------------- consultants
 with onglet_consultants:
-    tableau = charge()
+    tableau = charge(version_fichiers(donnees.FICHIER_ALERTES))
     st.subheader("Charge d'alertes critiques par consultant (12 derniers mois)")
     st.dataframe(
         tableau, hide_index=True, use_container_width=True,
