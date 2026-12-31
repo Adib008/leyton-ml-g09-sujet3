@@ -58,6 +58,13 @@ Choix assumé : on divise les fausses alertes par 4 pour un changement critique 
 (rappel critique ≥ 0,80) est respectée. Mesuré une seule fois sur la référence, sans réglage.
 Sur les 60 alertes critiques actuelles, 49 sont confirmées et 11 passent « à revoir ».
 
+**Troisième avis testé puis écarté.** Nous avons aussi essayé un vote à 3 : un modèle d'une
+autre famille (`openai/gpt-oss-120b` via Groq) tranchait les désaccords entre Prudent et
+Gemini (`src/modeles/06_troisieme_avis_llm.py`, règle fixée avant la mesure). Il retrouve le
+changement critique raté (18 / 21), mais ramène 8 fausses alertes (3 → 11) et le F1 baisse
+(0,80 → 0,73). Nous gardons donc deux avis : Prudent + Gemini
+(`reports/troisieme_avis_llm.md`).
+
 ## 5. Erreurs connues et choix assumé
 
 - **14 fausses alertes** sur 60 (11 changements informatifs et 3 bruits classés critiques) :
