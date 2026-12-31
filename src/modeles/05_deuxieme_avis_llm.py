@@ -7,7 +7,7 @@ notre grille, et dit s'il s'agit d'une vraie règle changée ou d'une simple ré
 
 Textes envoyés : UNIQUEMENT des textes publics du BOFiP (jamais de données clients).
   - les 60 lignes de référence (pour mesurer honnêtement l'apport du LLM) ;
-  - les alertes critiques actuelles (reports/alertes_critiques.csv).
+  - les alertes critiques actuelles (prédictions des 12 derniers mois).
 Sécurité (src/securite/garde_llm.py) : texte nettoyé, injections signalées, réponse JSON
 validée. La clé est lue dans le fichier .env (jamais dans Git).
 
@@ -32,11 +32,11 @@ import requests
 
 RACINE = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(RACINE))
+from src.routage.router_alertes import charger_predictions  # noqa: E402
 from src.securite import garde_llm  # noqa: E402
 
 FICHIER_SORTIE = RACINE / "reports" / "deuxieme_avis_llm.csv"
 RAPPORT = RACINE / "reports" / "deuxieme_avis_llm.md"
-FICHIER_ALERTES = RACINE / "reports" / "alertes_critiques.csv"
 URL_API = "https://generativelanguage.googleapis.com/v1beta"
 MODELE_PAR_DEFAUT = "gemini-2.5-flash"
 PAUSE_SECONDES = 6            # moins de 10 requêtes par minute (limites de l'offre gratuite)
@@ -80,7 +80,9 @@ def changements_a_verifier():
     """Les 60 lignes de référence + les alertes critiques actuelles, sans doublon."""
     donnees = cmp.charger_donnees()
     reference = donnees[donnees["usage"] == "reference"][["change_id"]].assign(lot="reference")
-    alertes = pd.read_csv(FICHIER_ALERTES, dtype=str)[["change_id"]].drop_duplicates()
+    predictions, _ = charger_predictions()
+    alertes = predictions.loc[predictions["niveau_predit"] == "critique",
+                              ["change_id"]].drop_duplicates()
     alertes = alertes[~alertes["change_id"].isin(reference["change_id"])].assign(lot="alerte")
     liste = pd.concat([reference, alertes], ignore_index=True)
     textes = pd.read_parquet(cmp.FICHIER_CHANGEMENTS)[["change_id", "doc_id", "titre",
@@ -122,7 +124,7 @@ def appeler_gemini(prompt, cle, modele):
         try:
             reponse = requests.post(f"{URL_API}/models/{modele}:generateContent",
                                     headers={"x-goog-api-key": cle}, json=corps,
-                                    timeout=(15, 180))
+                                    timeout=(15, 180), allow_redirects=False)
         except (requests.Timeout, requests.ConnectionError):
             print(f"   pas de réponse (essai {tentative + 1}/5), nouvel essai dans 20 s")
             time.sleep(20)
@@ -137,11 +139,14 @@ def appeler_gemini(prompt, cle, modele):
         if reponse.status_code == 404:
             raise SystemExit(f"Modèle « {modele} » introuvable. Modèles disponibles :\n"
                              + "\n".join(modeles_disponibles(cle)))
-        if reponse.status_code >= 400:
-            raise SystemExit(f"Erreur {reponse.status_code} : {reponse.text[:300]}")
+        if reponse.status_code >= 300:
+            raise SystemExit(f"Erreur du fournisseur ({reponse.status_code})")
         print(f"   réponse en {time.time() - debut:.0f} s")
-        morceaux = reponse.json()["candidates"][0]["content"]["parts"]
-        return "".join(m.get("text", "") for m in morceaux if not m.get("thought"))
+        try:
+            morceaux = reponse.json()["candidates"][0]["content"]["parts"]
+            return "".join(m.get("text", "") for m in morceaux if not m.get("thought"))
+        except (KeyError, IndexError, TypeError, ValueError, AttributeError) as erreur:
+            raise garde_llm.ReponseInvalide("réponse Gemini incomplète") from erreur
     raise SystemExit("Pas de réponse après 5 essais. Relancez plus tard : le script reprendra "
                      "là où il s'est arrêté.")
 
@@ -164,28 +169,28 @@ def lancer():
         deja = set(pd.read_csv(FICHIER_SORTIE, dtype=str)["change_id"])
     a_faire = changements_a_verifier()
     a_faire = a_faire[~a_faire["change_id"].isin(deja)]
-    print(f"{len(deja)} déjà faits, {len(a_faire)} à envoyer au modèle {modele}")
+    print(f"{len(deja)} déjà faits, {len(a_faire)} à examiner pour le modèle {modele}")
     nouveau = not FICHIER_SORTIE.exists()
     with open(FICHIER_SORTIE, "a", newline="", encoding="utf-8") as f:
         ecrivain = csv.DictWriter(f, fieldnames=COLONNES, lineterminator="\n")
         if nouveau:
             ecrivain.writeheader()
         for n, ligne in enumerate(a_faire.to_dict("records"), start=1):
-            texte_sur, alertes = garde_llm.preparer_texte(texte_du_changement(ligne))
-            prompt = GRILLE + "\n" + garde_llm.construire_prompt(texte_sur)
-            try:
-                resultat = garde_llm.valider_reponse(appeler_gemini(prompt, cle, modele))
-            except garde_llm.ReponseInvalide as erreur:
-                resultat = {"niveau": "", "justification": f"réponse refusée : {erreur}"}
+            resultat = garde_llm.examiner(
+                texte_du_changement(ligne), GRILLE,
+                lambda prompt: appeler_gemini(prompt, cle, modele))
             ecrivain.writerow({"change_id": ligne["change_id"], "lot": ligne["lot"],
                                "niveau_llm": resultat["niveau"],
                                "justification_llm": resultat["justification"],
-                               "injection_detectee": "; ".join(alertes), "modele": modele,
-                               "date_appel": datetime.now(timezone.utc).isoformat(timespec="seconds")})
+                               "injection_detectee": resultat["injection_detectee"],
+                               "modele": modele,
+                               "date_appel": "" if resultat["injection_detectee"] else
+                               datetime.now(timezone.utc).isoformat(timespec="seconds")})
             f.flush()
             print(f"{n}/{len(a_faire)} {ligne['change_id']} -> {resultat['niveau'] or 'refusé'}")
-            time.sleep(PAUSE_SECONDES)
-    print(f"Terminé : {FICHIER_SORTIE.relative_to(RACINE)}")
+            if not resultat["injection_detectee"]:
+                time.sleep(PAUSE_SECONDES)
+    print(f"Terminé : {FICHIER_SORTIE.name}")
 
 
 # ---------------------------------------------------------------- évaluation (hors ligne)
@@ -222,12 +227,17 @@ def evaluer():
              tableau.to_markdown(index=False), "",
              "« Prudent + deuxième avis » : une alerte critique du modèle n'est gardée que si le "
              "LLM la confirme ; le LLM ne crée jamais d'alerte.", "",
-             "## Alertes critiques actuelles", "",
+             "## Lot complémentaire hors référence", "",
              f"- Alertes relues : {len(alertes)} ; confirmées critiques par le LLM : {confirmees} ; "
              f"requalifiées : {len(alertes) - confirmees}.",
              f"- Injections de prompt détectées : "
              f"{int((avis['injection_detectee'] != '').sum())}.", "",
+             "## Décision", "",
+             "Les alertes en désaccord, sans avis ou avec réponse refusée attendent une "
+             "relecture humaine. Seule une confirmation donne une notification simulée.", "",
              "## Limites", "",
+             f"- Justifications non enregistrées : {int((avis['justification_llm'] == '').sum())} "
+             "sur les deux lots. Les avis historiques restent identifiés.",
              "- Les étiquettes de référence ont été produites avec l'aide d'un autre LLM (Claude) ; "
              "une vérification humaine des 60 lignes rend la comparaison plus juste.",
              "- Offre gratuite : les textes envoyés peuvent être utilisés par le fournisseur. "

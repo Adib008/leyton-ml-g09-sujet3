@@ -100,7 +100,7 @@ def appeler_groq(prompt, cle, modele):
         if OPTION_REFLEXION and "gpt-oss" in modele:
             corps.update(OPTION_REFLEXION)
         try:
-            reponse = requests.post(f"{URL_API}/chat/completions", json=corps, timeout=(15, 120),
+            reponse = requests.post(f"{URL_API}/chat/completions", json=corps, timeout=(15, 120), allow_redirects=False,
                                     headers={"Authorization": f"Bearer {cle}"})
         except (requests.Timeout, requests.ConnectionError):
             print(f"   pas de réponse (essai {tentative + 1}/5), nouvel essai dans 20 s")
@@ -114,9 +114,12 @@ def appeler_groq(prompt, cle, modele):
             print(f"   serveur occupé ({reponse.status_code}), nouvel essai dans {attente} s")
             time.sleep(attente)
             continue
-        if reponse.status_code >= 400:
-            raise SystemExit(f"Erreur {reponse.status_code} : {reponse.text[:300]}")
-        return reponse.json()["choices"][0]["message"]["content"] or ""
+        if reponse.status_code >= 300:
+            raise SystemExit(f"Erreur du fournisseur ({reponse.status_code})")
+        try:
+            return reponse.json()["choices"][0]["message"]["content"] or ""
+        except (KeyError, IndexError, TypeError, ValueError) as erreur:
+            raise garde_llm.ReponseInvalide("réponse du modèle incomplète") from erreur
     raise SystemExit("Pas de réponse après 5 essais. Relancez plus tard : le script reprendra "
                      "là où il s'est arrêté.")
 
@@ -132,28 +135,28 @@ def lancer():
         deja = set(pd.read_csv(FICHIER_SORTIE, dtype=str)["change_id"])
     a_faire = desaccords()
     a_faire = a_faire[~a_faire["change_id"].isin(deja)]
-    print(f"{len(deja)} déjà faits, {len(a_faire)} désaccords à envoyer au modèle {modele}")
+    print(f"{len(deja)} déjà faits, {len(a_faire)} désaccords à examiner pour le modèle {modele}")
     nouveau = not FICHIER_SORTIE.exists()
     with open(FICHIER_SORTIE, "a", newline="", encoding="utf-8") as f:
         ecrivain = csv.DictWriter(f, fieldnames=COLONNES, lineterminator="\n")
         if nouveau:
             ecrivain.writeheader()
         for n, ligne in enumerate(a_faire.to_dict("records"), start=1):
-            texte_sur, alertes = garde_llm.preparer_texte(avis2.texte_du_changement(ligne))
-            prompt = avis2.GRILLE + "\n" + garde_llm.construire_prompt(texte_sur)
-            try:
-                resultat = garde_llm.valider_reponse(appeler_groq(prompt, cle, modele))
-            except garde_llm.ReponseInvalide as erreur:
-                resultat = {"niveau": "", "justification": f"réponse refusée : {erreur}"}
+            resultat = garde_llm.examiner(
+                avis2.texte_du_changement(ligne), avis2.GRILLE,
+                lambda prompt: appeler_groq(prompt, cle, modele))
             ecrivain.writerow({"change_id": ligne["change_id"], "lot": ligne["lot"],
                                "niveau_llm3": resultat["niveau"],
                                "justification_llm3": resultat["justification"],
-                               "injection_detectee": "; ".join(alertes), "modele": modele,
-                               "date_appel": datetime.now(timezone.utc).isoformat(timespec="seconds")})
+                               "injection_detectee": resultat["injection_detectee"],
+                               "modele": modele,
+                               "date_appel": "" if resultat["injection_detectee"] else
+                               datetime.now(timezone.utc).isoformat(timespec="seconds")})
             f.flush()
             print(f"{n}/{len(a_faire)} {ligne['change_id']} -> {resultat['niveau'] or 'refusé'}")
-            time.sleep(PAUSE_SECONDES)
-    print(f"Terminé : {FICHIER_SORTIE.relative_to(RACINE)}")
+            if not resultat["injection_detectee"]:
+                time.sleep(PAUSE_SECONDES)
+    print(f"Terminé : {FICHIER_SORTIE.name}")
 
 
 # ---------------------------------------------------------------- évaluation (hors ligne)

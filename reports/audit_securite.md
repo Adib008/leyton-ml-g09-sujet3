@@ -2,6 +2,29 @@
 
 Groupe 09 – Copilote de veille réglementaire – décembre 2026
 
+## Contrôles du 31 décembre 2026
+
+Sur la version revue avec Python 3.11, 148 tests passent. Le manifeste correspond
+à 15 fichiers sous Windows. Le contrôle des fichiers en mode strict et Bandit sur
+`src` et `app` terminent sans signalement au seuil configuré. Le journal de décisions
+contient 68 notifications simulées et 11 dossiers en relecture. Un second passage
+sur le même lot ne génère aucune notification supplémentaire.
+
+**Dépendance à suivre.** L’audit local de `requirements.txt` signale
+[Pillow 13.0.0, CVE-2026-137940](https://github.com/python-pillow/Pillow/security/advisories/GHSA-rr9w-vmjp-9cg9).
+Streamlit installe cette bibliothèque. Le projet ne fait pas d’appel direct à ImageMath.
+Le correctif annoncé en 13.1.0 était indisponible sur l’index lors de la vérification.
+Conserver l’audit bloquant. Dès la publication du correctif, reconstruire l’environnement,
+vérifier la version effectivement installée et relancer les tests ainsi que
+`pip-audit -r requirements.txt`. Le résultat du contrôle en cours est visible dans
+[GitHub Actions](https://github.com/Adib008/leyton-ml-g09-sujet3/actions/workflows/securite.yml).
+
+---
+
+## Archive du 10 décembre 2026
+
+Les observations et recommandations ci-dessous concernent exclusivement la version initiale.
+
 Audit fait sur le dépôt complet (commit `c717a27`, 10 décembre 2026), avec les outils
 du workflow `.github/workflows/securite.yml`.
 

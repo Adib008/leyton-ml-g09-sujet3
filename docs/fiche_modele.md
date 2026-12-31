@@ -44,7 +44,7 @@ Détails : `reports/resultats_comparaison_niveaux.md`.
 
 ### Deuxième avis d'un modèle de langage (Gemini, offre gratuite)
 
-Chaque alerte critique du modèle Prudent est relue par `gemini-3.5-flash-lite` avec notre
+Une sélection des alertes critiques du modèle Prudent est relue par `gemini-3.5-flash-lite` avec notre
 grille (`src/modeles/05_deuxieme_avis_llm.py`). Si le modèle de langage n'est pas d'accord,
 l'alerte **n'est pas supprimée** : elle est marquée « à revoir » et passe en priorité basse.
 
@@ -56,7 +56,10 @@ l'alerte **n'est pas supprimée** : elle est marquée « à revoir » et passe e
 Choix assumé : on divise les fausses alertes par 4 pour un changement critique de moins
 (BOI-BIC-CHAMP-80-10-80, 2014), qui reste visible « à revoir ». L'exigence métier
 (rappel critique ≥ 0,80) est respectée. Mesuré une seule fois sur la référence, sans réglage.
-Sur les 60 alertes critiques actuelles, 49 sont confirmées et 11 passent « à revoir ».
+Sur les 62 changements critiques de la période, 51 sont confirmés et 11 attendent
+une relecture. Deux changements déjà évalués dans le lot de référence complètent
+les 60 changements du lot « alerte ». Les tests de référence portent sur 60 cas distincts
+du comptage par destinataire. Un statut absent ou invalide suspend aussi la notification.
 
 **Troisième avis testé puis écarté.** Nous avons aussi essayé un vote à 3 : un modèle d'une
 autre famille (`openai/gpt-oss-120b` via Groq) tranchait les désaccords entre Prudent et
@@ -88,8 +91,8 @@ changement critique raté (18 / 21), mais ramène 8 fausses alertes (3 → 11) e
 | Données clients locales | Aucune donnée client envoyée à un service externe ; seul le deuxième avis envoie des **textes publics du BOFiP** à Gemini |
 | Explicable | Chaque alerte affiche la raison (règle ou modèle), la probabilité et la source BOFiP |
 | Traçable | Journal des alertes chaîné par empreintes SHA-256 (`src/securite/journal_alertes.py`) |
-| Validation humaine | Aucune note client n'est envoyée sans la validation du consultant |
-| Robuste aux textes piégés | Garde-fous contre l'injection de prompt (`src/securite/garde_llm.py`) |
+| Validation humaine | Case de relecture avant téléchargement et décision exportable par session. Aucun envoi réel |
+| Contrôle des entrées | Garde-fous contre l'injection de prompt (`src/securite/garde_llm.py`) |
 | Chiffres vérifiables | Le simulateur cite la règle et la source de chaque montant ; paramètres incertains marqués « à confirmer » |
 
 ## 7. AI Act : où se situe le copilote

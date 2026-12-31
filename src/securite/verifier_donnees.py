@@ -20,7 +20,7 @@ import sys
 from pathlib import Path
 
 RACINE = Path(__file__).resolve().parents[2]
-EXTENSIONS = {".csv", ".md", ".py", ".txt", ".json", ".yml", ".yaml", ".toml", ".cfg", ".ini"}
+EXTENSIONS = {".html", ".jsonl", ".csv", ".md", ".py", ".txt", ".json", ".yml", ".yaml", ".toml", ".cfg", ".ini"}
 DOSSIERS_IGNORES = {".git", ".venv", "venv", "__pycache__", "node_modules", "data/raw"}
 TAILLE_MAX = 20 * 1024 * 1024   # au-dela, le fichier est lu par morceaux de lignes
 

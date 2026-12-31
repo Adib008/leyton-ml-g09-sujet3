@@ -3,7 +3,7 @@ Resume periodique pour chaque consultant (hebdomadaire ou mensuel).
 
 Pour chaque consultant FICTIF, le resume liste les changements de ses
 dispositifs publies pendant la periode :
-  1. d'abord les changements CRITIQUES (deja envoyes en alerte immediate,
+  1. d'abord les changements CRITIQUES (confirmes ou en relecture,
      rappeles ici pour avoir une vue complete) ;
   2. puis les changements INFORMATIFS (envoyes seulement dans ce resume).
 Le bruit n'apparait pas.
@@ -33,6 +33,7 @@ import pandas as pd
 
 RACINE = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(RACINE))
+from src.routage.decisions import avec_decisions, charger_avis  # noqa: E402
 from src.routage.router_alertes import (FICHIER_PREDICTIONS, charger_consultants,  # noqa: E402
                                         destinataires, en_liste, priorite)
 
@@ -85,7 +86,7 @@ def charger(fin=None):
     diffs = pd.read_parquet(FICHIER_CHANGEMENTS, columns=["change_id", "diff"])
     predictions = predictions.merge(diffs, on="change_id", how="left")
     fin = pd.Timestamp(fin) if fin else predictions["date_new"].max()
-    return predictions, fin
+    return avec_decisions(predictions, charger_avis()), fin
 
 
 def changements_du_consultant(predictions, consultant, consultants, fin):
@@ -108,7 +109,8 @@ def bloc_changement(c):
     infos = (f"- **Document** : `{c['doc_id']}` – version du {c['date_new'].date()}\n"
              f"- **Dispositifs** : {dispositifs}")
     if c["niveau_predit"] == "critique":
-        infos += f"\n- **Priorité** : {priorite(c)}"
+        statut = "notification simulée" if c["action"] == "alerte_immediate" else "en relecture"
+        infos += f"\n- **Priorité** : {priorite(c)} · {statut}"
     infos += (f"\n- **Ce qui change** : {phrase_cle(c['diff'])}"
               f"\n- **Source** : {c['source_url']}")
     return f"{entete}\n\n{infos}\n"
@@ -131,7 +133,7 @@ def ecrire_resume(consultant, changements, debut, fin):
     if changements.empty:
         lignes.append("Aucun changement important sur vos dispositifs pendant cette période.")
     if len(critiques):
-        lignes += ["## Changements critiques (déjà envoyés en alerte)", ""]
+        lignes += ["## Changements critiques", ""]
         lignes += [bloc_changement(c) for _, c in critiques.iterrows()]
     if len(informatifs):
         lignes += ["## Changements informatifs", ""]

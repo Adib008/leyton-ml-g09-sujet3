@@ -25,6 +25,7 @@ import streamlit as st
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import agent  # noqa: E402
 import donnees  # noqa: E402
+from vue_securite import afficher_securite  # noqa: E402
 
 COULEURS = {"critique": "#c0392b", "informatif": "#2e86c1", "bruit": "#95a5a6"}
 
@@ -78,11 +79,12 @@ st.caption("Projet industriel ESISA × Leyton CognitX – Groupe 09 · Changemen
 
 tous = changements()
 # Calculé hors du cache : le statut suit toujours le dernier fichier du deuxième avis
-tous = tous.assign(deuxieme_avis=donnees.deuxieme_avis(tous))
+tous = donnees.actualiser_avis(tous)
 
 # ---------------------------------------------------------------- filtres
 with st.sidebar:
     st.header("Filtres")
+    st.caption("Sélection des onglets Alertes et Sécurité")
     niveaux = st.multiselect("Niveau", donnees.NIVEAUX, default=["critique", "informatif"],
                              placeholder="Tous les niveaux")
     dispositifs = st.multiselect("Dispositif", donnees.DISPOSITIFS + ["aucun"],
@@ -120,8 +122,7 @@ with onglet_agent:
     with etapes[1].container(border=True):
         st.markdown("**2 · COMPRENDRE**")
         st.metric("Changements critiques", e["comprendre"]["critiques"])
-        st.caption(f"{e['comprendre']['rappel']:.0%} des critiques détectés · F1 macro "
-                   f"{e['comprendre']['f1']:.2f} (évaluation à l'aveugle)")
+        st.caption("F1 macro sur 60 cas · 0,69 pour Prudent seul, 0,80 avec le deuxième avis.")
     with etapes[2].container(border=True):
         st.markdown("**3 · CALCULER**")
         st.metric("Loi de finances 2025", euros_court(e["calculer"]["impact"]),
@@ -132,7 +133,7 @@ with onglet_agent:
         st.markdown("**4 · AGIR**")
         st.metric("Clients à risque élevé", e["agir"]["risque_eleve"])
         st.caption(f"{euros(e['agir']['montant_en_jeu'])} déclarés en trop à corriger · "
-                   f"{e['agir']['consultants']} consultants prévenus")
+                   f"{e['agir']['consultants']} consultants concernés")
 
     st.markdown("#### Alertes critiques avec leur impact en euros")
     chiffrees = alertes[alertes["chiffre"]]
@@ -226,11 +227,13 @@ with onglet_impact:
             st.dataframe(d["constats"][["Niveau", "Constat", "Montant"]], hide_index=True,
                          use_container_width=True,
                          column_config={"Montant": st.column_config.NumberColumn(format="%.0f")})
+        relue = st.checkbox("J’ai relu les montants et les sources de cette note",
+                            key=f"relue_{choix_client}_{reforme}")
         st.download_button("Télécharger la note client (HTML, à exporter en PDF)",
                            d["note_html"].encode("utf-8"),
-                           file_name=f"note_{choix_client}.html", mime="text/html")
+                           file_name=f"note_{choix_client}.html", mime="text/html", disabled=not relue)
     st.caption("Déclarations 2025 fictives : un client sur trois reprend le modèle de 2024. "
-               "Le consultant relit et valide la note avant tout envoi.")
+               "La relecture autorise le téléchargement pour cette session. Aucun envoi réel.")
 
 # ---------------------------------------------------------------- alertes
 with onglet_alertes:
@@ -256,11 +259,14 @@ with onglet_alertes:
         st.altair_chart(graphique, use_container_width=True)
 
     st.subheader(f"{len(choisis)} changement(s)")
-    affichage = choisis.assign(_revoir=choisis["deuxieme_avis"] == "à revoir").sort_values(
-        ["_revoir", "date_new", "proba_critique"], ascending=[True, False, False]
-    ).drop(columns="_revoir")
+    affichage = choisis.sort_values(["date_new", "proba_critique"], ascending=False).copy()
+    affichage["traitement"] = affichage["action"].map({
+        "alerte_immediate": "Notification simulée", "relecture_humaine": "En relecture",
+        "synthese": "Synthèse", "archive": "Archivé"})
+    affichage.loc[(affichage["niveau_predit"] == "critique") &
+                  (affichage["deuxieme_avis"] == ""), "deuxieme_avis"] = "sans avis"
     st.dataframe(
-        affichage[["date_new", "niveau_predit", "deuxieme_avis", "dispositifs", "doc_id",
+        affichage[["date_new", "niveau_predit", "deuxieme_avis", "traitement", "dispositifs", "doc_id",
                    "titre", "ce_qui_change", "proba_critique", "raison_critique",
                    "source_url"]],
         hide_index=True, use_container_width=True, height=460,
@@ -269,7 +275,8 @@ with onglet_alertes:
             "niveau_predit": st.column_config.TextColumn("Niveau"),
             "deuxieme_avis": st.column_config.TextColumn(
                 "2e avis IA", help="Relecture par un modèle de langage (Gemini) : « à revoir » "
-                "= désaccord, l'alerte reste visible en priorité basse"),
+                "= contrôle humain requis avant transmission"),
+            "traitement": "Décision",
             "dispositifs": st.column_config.TextColumn("Dispositifs"),
             "doc_id": st.column_config.TextColumn("Document"),
             "titre": st.column_config.TextColumn("Titre", width="large"),
@@ -296,6 +303,7 @@ with onglet_consultants:
             "dispositifs_suivis": "Dispositifs suivis",
             "alertes_critiques": st.column_config.NumberColumn("Alertes critiques"),
             "priorite_haute": st.column_config.NumberColumn("Dont priorité haute"),
+            "en_relecture": st.column_config.NumberColumn("Dont en relecture"),
         })
     st.caption("Le responsable de la veille reçoit plus d'alertes : il filtre aussi les "
                "règles générales qui ne citent aucun dispositif.")
@@ -338,7 +346,7 @@ with onglet_modele:
         st.subheader("Matrice de confusion de l'approche retenue")
         st.dataframe(matrice, use_container_width=True)
     st.subheader("Deuxième avis d'un modèle de langage (Gemini)")
-    st.markdown("Un modèle de langage relit chaque alerte critique avec notre grille. S'il "
+    st.markdown("Gemini relit les alertes du lot sélectionné avec notre grille. S'il "
                 "n'est pas d'accord, l'alerte n'est pas supprimée : elle passe « à revoir ».")
     avis = pd.DataFrame({
         "Approche": ["Modèle Prudent seul", "Prudent + deuxième avis"],
@@ -353,24 +361,4 @@ with onglet_modele:
 
 # ---------------------------------------------------------------- securite
 with onglet_securite:
-    etat = donnees.etat_securite()
-    gauche, droite = st.columns(2)
-    with gauche:
-        st.subheader("Journal des alertes")
-        if etat["journal_ok"]:
-            st.success(f"Chaîne d'empreintes intacte – {etat['journal_entrees']} alertes "
-                       "enregistrées.")
-        else:
-            st.error(f"Journal altéré : {etat['journal_erreur']}")
-        st.caption("Chaque alerte contient l'empreinte SHA-256 de la précédente : une "
-                   "modification après coup casse la chaîne.")
-    with droite:
-        st.subheader("Intégrité des données")
-        if etat["integrite_ok"]:
-            st.success("Toutes les données correspondent au manifeste SHA-256.")
-        else:
-            st.error("Données différentes du manifeste : "
-                     + ", ".join(etat["integrite_detail"]))
-        st.caption("Vérifié aussi à chaque push par GitHub Actions (workflow « Securite »).")
-    st.markdown("Politique de sécurité : `SECURITY.md` · Modèle de menaces : "
-                "`docs/modele_menaces.md`")
+    afficher_securite(choisis, donnees.etat_securite())

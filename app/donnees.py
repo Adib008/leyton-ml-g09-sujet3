@@ -8,10 +8,10 @@ Sources (toutes dans le depot) :
   - data/processed/predictions_niveaux.csv : niveau predit pour chaque changement ;
   - data/processed/changements.parquet     : texte du changement (diff) ;
   - data/fictive/consultants.csv           : consultants FICTIFS ;
-  - reports/alertes_critiques.csv          : alertes envoyees par le routage ;
+  - reports/alertes_critiques.csv          : décisions du dernier routage ;
   - reports/resumes/*.md                   : resumes periodiques ;
   - reports/resultats_comparaison_niveaux.md : evaluation des modeles ;
-  - reports/journal_alertes.jsonl          : journal infalsifiable des alertes.
+  - reports/journal_alertes.jsonl          : archive du premier lot simulé.
 """
 import re
 import sys
@@ -24,7 +24,9 @@ if str(RACINE) not in sys.path:
     sys.path.insert(0, str(RACINE))
 
 from src.routage.resume_hebdomadaire import phrase_cle  # noqa: E402
-from src.routage.router_alertes import charger_consultants, en_liste  # noqa: E402
+from src.routage.decisions import avec_decisions, charger_avis, RELECTURE  # noqa: E402
+from src.routage.router_alertes import (charger_consultants, charger_predictions,  # noqa: E402
+                                       ecarts_journal, en_liste, router)
 from src.securite.integrite import calculer, comparer, lire_manifeste, MANIFESTE  # noqa: E402
 from src.securite.journal_alertes import JournalAlertes  # noqa: E402
 
@@ -33,7 +35,7 @@ FICHIER_CHANGEMENTS = RACINE / "data" / "processed" / "changements.parquet"
 FICHIER_ALERTES = RACINE / "reports" / "alertes_critiques.csv"
 DOSSIER_RESUMES = RACINE / "reports" / "resumes"
 FICHIER_RESULTATS = RACINE / "reports" / "resultats_comparaison_niveaux.md"
-FICHIER_JOURNAL = RACINE / "reports" / "journal_alertes.jsonl"
+FICHIER_JOURNAL = RACINE / "reports" / "journal_decisions.jsonl"
 FICHIER_AVIS_LLM = RACINE / "reports" / "deuxieme_avis_llm.csv"
 
 NIVEAUX = ["critique", "informatif", "bruit"]
@@ -53,26 +55,15 @@ def charger_changements():
     diffs = pd.read_parquet(FICHIER_CHANGEMENTS, columns=["change_id", "diff"])
     predictions = predictions.merge(diffs, on="change_id", how="left")
     predictions["ce_qui_change"] = predictions["diff"].apply(phrase_cle)
-    predictions["deuxieme_avis"] = deuxieme_avis(predictions)
-    return predictions.drop(columns="diff")
+    return actualiser_avis(predictions.drop(columns="diff"))
+
+
+def actualiser_avis(changements):
+    return avec_decisions(changements, charger_avis(FICHIER_AVIS_LLM))
 
 
 def deuxieme_avis(changements):
-    """Statut du deuxième avis LLM pour chaque alerte critique relue.
-
-    « confirmé » : le LLM dit aussi critique ; « à revoir » : le LLM n'est pas d'accord,
-    l'alerte reste visible mais passe en priorité basse ; vide : pas relu.
-    """
-    if not FICHIER_AVIS_LLM.exists():
-        return pd.Series("", index=changements.index)
-    avis = pd.read_csv(FICHIER_AVIS_LLM, dtype=str, keep_default_na=False)
-    avis = avis[avis["niveau_llm"] != ""].set_index("change_id")["niveau_llm"]
-    niveau_llm = changements["change_id"].map(avis).fillna("")
-    critique = changements["niveau_predit"] == "critique"
-    statut = pd.Series("", index=changements.index)
-    statut[critique & (niveau_llm == "critique")] = "confirmé"
-    statut[critique & (niveau_llm != "critique") & (niveau_llm != "")] = "à revoir"
-    return statut
+    return actualiser_avis(changements)["deuxieme_avis"]
 
 
 def filtrer(changements, niveaux=None, dispositifs=None, debut=None, fin=None,
@@ -130,10 +121,14 @@ def charge_par_consultant():
     resultat = consultants[["consultant_id", "nom_fictif", "role", "canal_alerte",
                             "frequence_synthese"]].copy()
     resultat["dispositifs_suivis"] = consultants["dispositifs_suivis"].apply(", ".join)
+    resultat["en_relecture"] = 0
     if alertes.empty:
         resultat["alertes_critiques"] = 0
         resultat["priorite_haute"] = 0
     else:
+        resultat["en_relecture"] = resultat["consultant_id"].map(
+            alertes[alertes["action"] == RELECTURE].groupby("consultant_id").size()
+        ).fillna(0).astype(int)
         resultat["alertes_critiques"] = resultat["consultant_id"].map(
             alertes.groupby("consultant_id").size()).fillna(0).astype(int)
         resultat["priorite_haute"] = resultat["consultant_id"].map(
@@ -185,18 +180,38 @@ def resultats_modeles():
 
 # ---------------------------------------------------------------- securite
 def etat_securite():
-    journal = JournalAlertes(FICHIER_JOURNAL)
-    journal_ok, erreur = journal.verifier()
-    if MANIFESTE.exists():
-        modifies, manquants, nouveaux = comparer(lire_manifeste(), calculer())
-        integrite_ok = not (modifies or manquants or nouveaux)
+    entrees, erreur = JournalAlertes(FICHIER_JOURNAL).inspecter()
+    if not erreur:
+        try:
+            alertes = charger_alertes()
+            predictions, _ = charger_predictions()
+            critiques = predictions[predictions["niveau_predit"] == "critique"]
+            attendu = router(critiques, charger_consultants(), charger_avis(FICHIER_AVIS_LLM))
+            cles = ["change_id", "consultant_id"]
+            colonnes = cles + ["action", "priorite", "deuxieme_avis", "niveau_llm", "canal"]
+            def comparer_lot(table):
+                return table[colonnes].sort_values(cles).reset_index(drop=True)
+            if alertes.empty or not comparer_lot(attendu).equals(comparer_lot(alertes)):
+                erreur = "Export à actualiser. Vérifier le lot et relancer le routage."
+            elif ecarts_journal(attendu, entrees):
+                erreur = "Décisions manquantes ou différentes pour le lot des douze derniers mois."
+        except (ValueError, KeyError, OSError):
+            erreur = "Impossible de rapprocher les décisions de leur export."
+    try:
+        empreintes = lire_manifeste()
+        modifies, manquants, nouveaux = comparer(empreintes, calculer())
         detail = modifies + manquants + nouveaux
-    else:
-        integrite_ok, detail = False, ["manifeste absent"]
+        if not empreintes:
+            detail = ["manifeste vide"]
+    except (ValueError, OSError):
+        empreintes, detail = {}, ["manifeste ou données indisponibles"]
     return {
-        "journal_ok": journal_ok,
+        "journal_ok": erreur is None,
         "journal_erreur": erreur,
-        "journal_entrees": len(journal.lire()),
-        "integrite_ok": integrite_ok,
+        "journal_entrees": len(entrees),
+        "journal": [dict(numero=e["numero"], date=e["horodatage"], **e["alerte"])
+                    for e in entrees] if not erreur else [],
+        "integrite_ok": not detail,
         "integrite_detail": detail,
+        "fichiers": len(empreintes),
     }

@@ -74,14 +74,17 @@ class ClientCollecte:
         if domaine not in self._robots:
             parseur = RobotFileParser()
             try:
-                reponse = self.session.get(f"https://{domaine}/robots.txt",
+                self.attendre_si_besoin(domaine)
+                reponse = self.session.get(f"https://{domaine}/robots.txt", allow_redirects=False,
                                            timeout=TIMEOUT_SECONDES)
                 if reponse.status_code == 200:
                     parseur.parse(reponse.text.splitlines())
+                elif reponse.status_code in (404, 410):
+                    parseur = None
                 else:
-                    parseur = None   # pas de robots.txt : aucune regle
-            except requests.RequestException:
-                parseur = None
+                    raise CollecteRefusee("Impossible de vérifier robots.txt")
+            except requests.RequestException as erreur:
+                raise CollecteRefusee("robots.txt indisponible") from erreur
             self._robots[domaine] = parseur
         parseur = self._robots[domaine]
         if parseur is None:
@@ -100,12 +103,17 @@ class ClientCollecte:
     def get(self, url, **options):
         domaine = self.verifier_url(url)
         options.setdefault("timeout", TIMEOUT_SECONDES)
+        options["allow_redirects"] = False
         for tentative in range(1, NB_TENTATIVES_MAX + 1):
             self.attendre_si_besoin(domaine)
             reponse = self.session.get(url, stream=True, **options)
+            if 300 <= reponse.status_code < 400:
+                reponse.close()
+                raise CollecteRefusee("Redirection refusée. Vérifier la nouvelle URL.")
             if reponse.status_code not in CODES_A_REESSAYER or tentative == NB_TENTATIVES_MAX:
                 break
             attente = reponse.headers.get("Retry-After", "")
+            reponse.close()
             time.sleep(int(attente) if attente.isdigit() else 2 ** tentative)
         reponse.raise_for_status()
         self.verifier_taille(reponse)

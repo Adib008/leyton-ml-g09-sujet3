@@ -39,7 +39,8 @@ def test_sans_dispositif_va_au_responsable_veille():
 
 
 def test_action_selon_niveau():
-    assert action_pour("critique") == "alerte_immediate"
+    assert action_pour("critique") == "relecture_humaine"
+    assert action_pour("critique", "confirmé") == "alerte_immediate"
     assert action_pour("informatif") == "synthese"
     assert action_pour("bruit") == "archive"
 
@@ -55,7 +56,7 @@ def test_router_ignore_le_bruit_et_utilise_le_bon_canal():
     predictions = pd.DataFrame([changement("a", "critique", ["CIR"]),
                                 changement("b", "informatif", ["JEI"]),
                                 changement("c", "bruit", ["CIR"])])
-    alertes = router(predictions, consultants_test())
+    alertes = router(predictions, consultants_test(), avis={"a": ("critique", "test")})
     assert "c" not in set(alertes["change_id"])
     critique = alertes[alertes["change_id"] == "a"].set_index("consultant_id")
     assert set(critique.index) == {"C01", "C06"}
@@ -66,7 +67,7 @@ def test_router_ignore_le_bruit_et_utilise_le_bon_canal():
 
 def test_pas_de_doublon_et_journal_intact(tmp_path):
     predictions = pd.DataFrame([changement("a", "critique", ["CIR"])])
-    alertes = router(predictions, consultants_test())
+    alertes = router(predictions, consultants_test(), avis={"a": ("critique", "test")})
     journal = JournalAlertes(tmp_path / "journal.jsonl")
     assert envoyer(alertes, journal) == 2      # C01 et C06
     assert envoyer(alertes, journal) == 0      # deuxieme passage : rien de renvoye

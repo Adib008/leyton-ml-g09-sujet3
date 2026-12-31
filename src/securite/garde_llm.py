@@ -15,11 +15,8 @@ Ce module applique trois protections :
 3. AFFICHAGE : echapper le texte avant de l'afficher dans le tableau de bord
              (protection contre le XSS).
 
-Utilisation :
-    texte_sur, alertes = preparer_texte(diff)
-    prompt = construire_prompt(texte_sur)
-    ... appel au LLM ...
-    resultat = valider_reponse(reponse_du_llm)
+Les appels réseau passent par examiner(). Les motifs sont des signaux
+de relecture, pas une garantie de détection exhaustive.
 """
 import html
 import json
@@ -74,16 +71,24 @@ def detecter_injection(texte):
     return [m.group(0) for m in REGEX_INJECTION.finditer(texte or "")]
 
 
-def preparer_texte(texte):
-    """Nettoie, coupe et neutralise les balises. Retourne (texte, alertes)."""
+def analyser_entree(texte):
+    """Détecter avant de tronquer, séparer les signaux de la limite de taille."""
     texte = nettoyer(texte)
     alertes = detecter_injection(texte)
-    if len(texte) > LONGUEUR_MAX:
-        texte = texte[:LONGUEUR_MAX]
-        alertes.append(f"texte coupé à {LONGUEUR_MAX} caractères")
+    tronque = len(texte) > LONGUEUR_MAX
+    if re.search(r"</?\s*changement\s*>", texte, flags=re.I):
+        alertes.append("balise réservée")
     # Le texte ne doit pas pouvoir fermer la balise qui l'entoure
     texte = re.sub(r"</?\s*changement\s*>", "[balise retirée]", texte, flags=re.I)
-    return texte, alertes
+    return texte[:LONGUEUR_MAX], alertes, tronque
+
+
+def preparer_texte(texte):
+    """Interface de prévisualisation compatible avec les outils existants."""
+    contenu, alertes, tronque = analyser_entree(texte)
+    if tronque:
+        alertes.append(f"texte coupé à {LONGUEUR_MAX} caractères")
+    return contenu, alertes
 
 
 def construire_prompt(texte_sur):
@@ -96,6 +101,8 @@ class ReponseInvalide(Exception):
 
 def valider_reponse(reponse):
     """Accepte seulement {"niveau": <critique|informatif|bruit>, "justification": <texte>}."""
+    if not isinstance(reponse, str):
+        raise ReponseInvalide("réponse non textuelle")
     bloc = re.search(r"\{.*\}", reponse or "", flags=re.S)
     if not bloc:
         raise ReponseInvalide("pas de JSON dans la réponse")
@@ -103,15 +110,36 @@ def valider_reponse(reponse):
         donnees = json.loads(bloc.group(0))
     except json.JSONDecodeError as erreur:
         raise ReponseInvalide(f"JSON illisible : {erreur}") from erreur
-    if not isinstance(donnees, dict) or set(donnees) - {"niveau", "justification"}:
+    if not isinstance(donnees, dict) or set(donnees) != {"niveau", "justification"}:
         raise ReponseInvalide("champs inattendus")
-    niveau = str(donnees.get("niveau", "")).strip().lower()
+    if not all(isinstance(valeur, str) for valeur in donnees.values()):
+        raise ReponseInvalide("champs non textuels")
+    niveau = donnees["niveau"].strip().lower()
     if niveau not in NIVEAUX:
-        raise ReponseInvalide(f"niveau inconnu : {niveau!r}")
-    justification = nettoyer(str(donnees.get("justification", "")))[:LONGUEUR_JUSTIF_MAX]
+        raise ReponseInvalide("niveau inconnu")
+    justification = nettoyer(donnees["justification"]).strip()[:LONGUEUR_JUSTIF_MAX]
+    if not justification:
+        raise ReponseInvalide("justification vide")
     return {"niveau": niveau, "justification": justification}
 
 
 def echapper_html(texte):
     """A utiliser pour tout texte (BOFiP ou LLM) affiche dans le tableau de bord."""
     return html.escape(texte or "", quote=True)
+
+
+def examiner(texte, grille, appeler):
+    """Un signal d’injection empêche l’appel, même hors de la fenêtre du modèle."""
+    contenu, signaux, tronque = analyser_entree(texte)
+    if signaux:
+        return {"niveau": "", "justification": "Relecture requise avant tout appel",
+                "injection_detectee": "instruction suspecte"}
+    if not contenu.strip():
+        return {"niveau": "", "justification": "Texte vide", "injection_detectee": ""}
+    try:
+        avis = valider_reponse(appeler(grille + "\n" + construire_prompt(contenu)))
+    except ReponseInvalide as erreur:
+        avis = {"niveau": "", "justification": f"Réponse refusée ({erreur})"}
+    if tronque:
+        avis["justification"] = "[Texte tronqué] " + avis["justification"]
+    return {**avis, "injection_detectee": ""}

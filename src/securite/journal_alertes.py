@@ -1,21 +1,6 @@
-"""
-Journal des alertes infalsifiable (chaine de hachage).
-
-Pourquoi : chez Leyton, une alerte "critique" peut changer le conseil donne a
-un client. Il faut pouvoir prouver plus tard quelle alerte a ete envoyee, a qui
-et quand, et detecter si le journal a ete modifie apres coup.
-
-Principe (comme une blockchain simplifiee) : chaque entree contient l'empreinte
-SHA-256 de l'entree precedente. Si quelqu'un modifie ou supprime une ancienne
-entree, toutes les empreintes suivantes ne correspondent plus.
-
-Format : un fichier JSON Lines (une alerte par ligne).
-
-Utilisation :
-    journal = JournalAlertes("reports/journal_alertes.jsonl")
-    journal.ajouter({"change_id": "...", "niveau": "critique",
-                     "consultant": "C01", "canal": "email"})
-    ok, erreur = journal.verifier()
+"""Journal de simulation chaîné. Le rapprochement avec le lot attendu
+complète le contrôle des empreintes. Garder une référence indépendante
+pour pouvoir attester l'historique au-delà de la démonstration.
 """
 import hashlib
 import json
@@ -43,10 +28,15 @@ class JournalAlertes:
             return [json.loads(ligne) for ligne in fichier if ligne.strip()]
 
     def ajouter(self, alerte, horodatage=None):
-        manquants = CHAMPS_OBLIGATOIRES - set(alerte)
+        manquants = {k for k in CHAMPS_OBLIGATOIRES
+                     if not isinstance(alerte.get(k), str) or not alerte[k]}
         if manquants:
             raise ValueError(f"Champs manquants : {sorted(manquants)}")
-        entrees = self.lire()
+        entrees = []
+        if self.chemin.exists():
+            entrees, erreur = self.inspecter()
+            if erreur:
+                raise ValueError(erreur)
         entree = {
             "numero": len(entrees) + 1,
             "horodatage": horodatage or datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -59,10 +49,30 @@ class JournalAlertes:
             fichier.write(json.dumps(entree, ensure_ascii=False) + "\n")
         return entree
 
+    def inspecter(self):
+        if not self.chemin.is_file():
+            return [], "Journal absent"
+        try:
+            entrees = self.lire()
+        except (OSError, ValueError):
+            return [], "Journal illisible"
+        return entrees, self.controler(entrees)[1]
+
     def verifier(self):
-        """Retourne (True, None) si la chaine est intacte, sinon (False, explication)."""
+        _, erreur = self.inspecter()
+        return erreur is None, erreur
+
+    @staticmethod
+    def controler(entrees):
+        if not entrees:
+            return False, "Journal vide"
         precedente = GENESE
-        for position, entree in enumerate(self.lire(), start=1):
+        for position, entree in enumerate(entrees, start=1):
+            if (not isinstance(entree, dict) or not isinstance(entree.get("alerte"), dict)
+                    or not isinstance(entree.get("horodatage"), str)
+                    or not all(isinstance(entree["alerte"].get(k), str) and entree["alerte"][k]
+                               for k in CHAMPS_OBLIGATOIRES)):
+                return False, f"entrée {position} : format illisible"
             if entree.get("numero") != position:
                 return False, f"entrée {position} : numérotation cassée (suppression ?)"
             if entree.get("precedente") != precedente:

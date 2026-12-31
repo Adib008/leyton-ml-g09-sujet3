@@ -17,7 +17,7 @@
   --serif:"Instrument Serif", Georgia, serif; --sans:"Inter", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overflow-x:clip}
 body{font-family:var(--sans);color:var(--ink);background:var(--white);line-height:1.55;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 img{max-width:100%}
@@ -333,14 +333,14 @@ body.cursor-on .cursor,body.cursor-on .cursor-ring{opacity:1}
       <div class="proof">
         <div><strong data-count="1505">1 505</strong><span lang="fr">changements BOFiP suivis</span><span lang="en">BOFiP changes tracked</span></div>
         <div><strong>0,80</strong><span lang="fr">F1 avec le 2e avis IA</span><span lang="en">F1 with AI second opinion</span></div>
-        <div><strong data-count="125">125</strong><span lang="fr">tests automatiques</span><span lang="en">automated tests</span></div>
+        <div><strong data-count="148">148</strong><span lang="fr">tests automatiques</span><span lang="en">automated tests</span></div>
       </div>
     </div>
 
     <div class="stage" aria-hidden="true" id="stage"><div class="stage-3d hero-in" id="stage3d">
-      <div class="card float f1"><span class="dot" style="background:var(--navy)">C3</span><span><b lang="fr">Consultant CIR prévenu</b><b lang="en">CIR consultant notified</b><br><small style="color:var(--muted)" lang="fr">avec la note client prête</small><small style="color:var(--muted)" lang="en">client note ready</small></span></div>
+      <div class="card float f1"><span class="dot" style="background:var(--navy)">C3</span><span><b lang="fr">Consultant CIR identifié</b><b lang="en">CIR consultant identified</b><br><small style="color:var(--muted)" lang="fr">avec la note client prête</small><small style="color:var(--muted)" lang="en">client note ready</small></span></div>
       <div class="card alert-card">
-        <div class="badge-round"><span lang="fr">Vérifié<br>par l'IA</span><span lang="en">AI<br>checked</span></div>
+        <div class="badge-round"><span lang="fr">Avis<br>IA</span><span lang="en">Second<br>opinion</span></div>
         <div class="alert-head"><span class="tag tag-pink" lang="fr">CRITIQUE</span><span class="tag tag-pink" lang="en">CRITICAL</span></div>
         <h3 lang="fr">Forfait de fonctionnement du CIR : 43 % → 40 %</h3>
         <h3 lang="en">CIR operating cost flat rate: 43% → 40%</h3>
@@ -352,7 +352,7 @@ body.cursor-on .cursor,body.cursor-on .cursor-ring{opacity:1}
           <div class="row"><span lang="fr">Clients à risque de contrôle</span><span lang="en">Clients at audit risk</span><b>10</b></div>
         </div>
       </div>
-      <div class="card float f2"><span class="dot" style="background:var(--pink)">✓</span><span><b lang="fr">Source BOFiP citée</b><b lang="en">BOFiP source cited</b><br><small style="color:var(--muted)" lang="fr">un humain valide avant l'envoi</small><small style="color:var(--muted)" lang="en">a human approves before sending</small></span></div>
+      <div class="card float f2"><span class="dot" style="background:var(--pink)">✓</span><span><b lang="fr">Source BOFiP citée</b><b lang="en">BOFiP source cited</b><br><small style="color:var(--muted)" lang="fr">relecture avant téléchargement</small><small style="color:var(--muted)" lang="en">review before download</small></span></div>
     </div></div>
   </div>
 </div>
@@ -393,8 +393,8 @@ body.cursor-on .cursor,body.cursor-on .cursor-ring{opacity:1}
         </div>
         <div class="tri-step" data-s="2">
           <h2><span lang="fr">Un deuxième avis, <span class="serif pink">puis le bon consultant.</span></span><span lang="en">A second opinion, <span class="serif pink">then the right consultant.</span></span></h2>
-          <p lang="fr">Gemini relit chaque alerte critique : celles qu'il ne confirme pas passent « à revoir », sans être supprimées. Les autres partent vers les 7 consultants, chacun selon ses dispositifs.</p>
-          <p lang="en">Gemini re-reads each critical alert: those it does not confirm become "to review", never deleted. The rest go to the 7 consultants, each by their schemes.</p>
+          <p lang="fr">Sur les 62 changements critiques des douze derniers mois, Gemini en confirme 51. Les 11 autres passent en relecture humaine. Les notifications aux consultants sont simulées.</p>
+          <p lang="en">Gemini confirmed 51 of the 62 critical changes in the latest twelve months. The other 11 await human review. Consultant notifications are simulated.</p>
         </div>
       </div>
       <div class="tri-progress"><i></i></div>
@@ -460,8 +460,8 @@ body.cursor-on .cursor,body.cursor-on .cursor-ring{opacity:1}
 
         <div class="panel" data-panel="2">
           <h3 lang="fr">Un deuxième avis d'IA pour éviter les fausses alertes</h3><h3 lang="en">An AI second opinion to cut false alarms</h3>
-          <p lang="fr">Un modèle de langage (Gemini) relit chaque alerte critique avec notre grille. S'il n'est pas d'accord, l'alerte n'est jamais supprimée : elle passe « à revoir ». Seuls des textes publics sont envoyés, jamais de données clients.</p>
-          <p lang="en">A language model (Gemini) re-reads every critical alert using our grid. If it disagrees, the alert is never deleted: it becomes "to review". Only public texts are sent, never client data.</p>
+          <p lang="fr">Gemini analyse les extraits publics du BOFiP. Une instruction suspecte bloque la requête. Un avis absent, invalide ou en désaccord place le dossier en relecture.</p>
+          <p lang="en">Gemini reviews public BOFiP excerpts. Suspicious instructions stop the request. Missing, invalid or conflicting opinions require human review.</p>
           <div class="grid2">
             <div class="mini"><small lang="fr">Fausses alertes (sur 60 cas de test)</small><small lang="en">False alarms (60 test cases)</small><strong>14 → <span class="pink">3</span></strong></div>
             <div class="mini"><small lang="fr">Précision des alertes critiques</small><small lang="en">Critical alert precision</small><strong>56 % → <span class="pink">85 %</span></strong></div>
@@ -490,8 +490,8 @@ body.cursor-on .cursor,body.cursor-on .cursor-ring{opacity:1}
 
         <div class="panel" data-panel="5">
           <h3 lang="fr">Il prévient le bon consultant et prépare la note</h3><h3 lang="en">It alerts the right consultant and drafts the note</h3>
-          <p lang="fr">Chacun des 7 consultants reçoit seulement les alertes de ses dispositifs. La note client est prête, mais rien ne part sans la validation d'un humain. Chaque alerte est inscrite dans un journal infalsifiable.</p>
-          <p lang="en">Each of the 7 consultants only receives alerts for their schemes. The client note is ready, but nothing goes out without human approval. Every alert is written to a tamper-evident log.</p>
+          <p lang="fr">Un changement peut concerner plusieurs consultants. Le journal relie les 68 notifications simulées et les 11 mises en attente à leurs sources. Le consultant relit la note avant téléchargement.</p>
+          <p lang="en">A change may affect several consultants. The log traces 68 simulated notifications and 11 pending reviews to their sources. The consultant reviews the note before downloading it.</p>
           <div class="note">
             <div style="display:flex;justify-content:space-between;align-items:center"><b lang="fr">Note client · CL24</b><b lang="en">Client note · CL24</b><span class="tag tag-soft" lang="fr">À valider</span><span class="tag tag-soft" lang="en">To approve</span></div>
             <div class="line" style="width:92%"></div><div class="line" style="width:80%"></div><div class="line" style="width:64%"></div>
@@ -514,9 +514,9 @@ body.cursor-on .cursor,body.cursor-on .cursor-ring{opacity:1}
     </div>
     <div class="stats">
       <div class="stat flip"><strong>0,<em>80</em></strong><span lang="fr">F1 macro avec le deuxième avis (0,69 sans)</span><span lang="en">macro F1 with second opinion (0.69 without)</span></div>
-      <div class="stat flip"><strong><em>÷</em>4</strong><span lang="fr">fausses alertes en moins</span><span lang="en">fewer false alarms</span></div>
-      <div class="stat flip"><strong data-count="301">301</strong><span lang="fr">changements annotés à la main (jeu « or »)</span><span lang="en">hand-annotated changes (gold set)</span></div>
-      <div class="stat flip"><strong data-count="125">125</strong><span lang="fr">tests automatiques qui passent</span><span lang="en">automated tests passing</span></div>
+      <div class="stat flip"><strong>14 <em>→</em> 3</strong><span lang="fr">fausses alertes sur 60 cas</span><span lang="en">false alarms across 60 cases</span></div>
+      <div class="stat flip"><strong data-count="301">301</strong><span lang="fr">changements annotés avec assistance IA (jeu « or »)</span><span lang="en">AI-assisted annotations (gold set)</span></div>
+      <div class="stat flip"><strong data-count="148">148</strong><span lang="fr">tests automatiques qui passent</span><span lang="en">automated tests passing</span></div>
     </div>
     <div class="compare reveal">
       <div><b style="font-size:20px" lang="fr">Notre choix assumé</b><b style="font-size:20px" lang="en">Our deliberate trade-off</b><p class="lab" lang="fr">Rater un changement critique coûte plus cher qu'une fausse alerte. Nous gardons au moins 80 % des critiques détectés, puis nous réduisons le bruit.</p><p class="lab" lang="en">Missing a critical change costs more than a false alarm. We keep at least 80% of critical changes detected, then reduce noise.</p></div>
@@ -525,9 +525,9 @@ body.cursor-on .cursor,body.cursor-on .cursor-ring{opacity:1}
     </div>
 
     <div class="trust">
-      <div class="tcard flip"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF3D8B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div><h4 lang="fr">Sécurisé de bout en bout</h4><h4 lang="en">Secure end to end</h4><p lang="fr">Modèle de menaces STRIDE, empreinte SHA-256 des données, CI de sécurité (CodeQL, Bandit, pip-audit), aucun secret dans le dépôt.</p><p lang="en">STRIDE threat model, SHA-256 data fingerprints, security CI (CodeQL, Bandit, pip-audit), no secrets in the repository.</p></div>
-      <div class="tcard flip"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF3D8B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg></div><h4 lang="fr">Traçable et expliqué</h4><h4 lang="en">Traceable and explained</h4><p lang="fr">Chaque alerte affiche sa raison, sa probabilité et sa source. Le journal des alertes est chaîné : une alerte effacée se voit tout de suite.</p><p lang="en">Every alert shows its reason, probability and source. The alert log is hash-chained: a deleted alert is detected at once.</p></div>
-      <div class="tcard flip"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF3D8B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></div><h4 lang="fr">L'humain décide</h4><h4 lang="en">Humans decide</h4><p lang="fr">Aucune note ne part sans validation. Garde-fous contre l'injection de prompt. Fiche du modèle et analyse AI Act publiées.</p><p lang="en">No note goes out without approval. Prompt-injection guardrails. Model card and AI Act analysis published.</p></div>
+      <div class="tcard flip"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF3D8B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div><h4 lang="fr">Contrôles de sécurité</h4><h4 lang="en">Security checks</h4><p lang="fr">Le tableau de bord compare les données au manifeste SHA-256. GitHub Actions contrôle le code, les dépendances et les secrets.</p><p lang="en">The dashboard compares the data with a SHA-256 manifest. GitHub Actions checks code, dependencies and secrets.</p></div>
+      <div class="tcard flip"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF3D8B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/></svg></div><h4 lang="fr">Traçable et expliqué</h4><h4 lang="en">Traceable and explained</h4><p lang="fr">Le journal relie les décisions par empreintes. Le tableau de bord vérifie la chaîne et compare les décisions au lot attendu.</p><p lang="en">The log links decisions using hashes. The dashboard verifies the chain and compares the decisions with the expected batch.</p></div>
+      <div class="tcard flip"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF3D8B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></div><h4 lang="fr">L'humain décide</h4><h4 lang="en">Humans decide</h4><p lang="fr">Le consultant examine les désaccords et exporte ses décisions. La démonstration utilise des clients fictifs et ne transmet aucun courriel.</p><p lang="en">Consultants review disagreements and export their decisions. This demo uses fictitious clients and sends no emails.</p></div>
     </div>
   </div>
 </section>
@@ -555,8 +555,8 @@ body.cursor-on .cursor,body.cursor-on .cursor-ring{opacity:1}
       </article>
       <article class="member flip" data-tilt>
         <div class="who"><img class="photo" src="img/aya.jpg" alt="Aya Benyahia" width="76" height="76" loading="lazy"><div><h3>Aya Benyahia</h3><div class="role" lang="fr">Sécurité et IA de confiance</div><div class="role" lang="en">Security and trustworthy AI</div></div></div>
-        <p lang="fr">Modèle de menaces, collecte sécurisée, empreintes des données, journal infalsifiable, garde-fous pour le modèle de langage, CI de sécurité, note client protégée, fiche du modèle.</p>
-        <p lang="en">Threat model, secure collection, data fingerprints, tamper-evident log, language-model guardrails, security CI, protected client note, model card.</p>
+        <p lang="fr">Analyse des menaces, intégrité des données et journal des décisions. Garde-fous Gemini, deuxième avis, relecture humaine, tests de sécurité et protection des notes clients.</p>
+        <p lang="en">Threat modelling, data integrity and decision logging. Gemini guardrails, second opinions, human review, security checks and protection of client notes.</p>
         <ul><li>STRIDE</li><li>OWASP LLM</li><li>DevSecOps</li></ul>
         <div class="master"><b lang="fr">Master Cybersécurité · Université Lumière Lyon 2</b><b lang="en">Master's in Cybersecurity · Université Lumière Lyon 2</b><span lang="fr">Dans le conseil fiscal, une alerte falsifiée change le conseil donné : la confiance est une exigence.</span><span lang="en">In tax advisory, a tampered alert changes the advice: trust is a requirement.</span></div>
       </article>

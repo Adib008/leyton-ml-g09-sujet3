@@ -14,10 +14,14 @@ Réponses manquantes ou refusées : 0 (remplacées par le modèle Prudent).
 
 « Prudent + deuxième avis » : une alerte critique du modèle n'est gardée que si le LLM la confirme ; le LLM ne crée jamais d'alerte.
 
-## Alertes critiques actuelles
+## Lot complémentaire hors référence
 
 - Alertes relues : 60 ; confirmées critiques par le LLM : 49 ; requalifiées : 11.
 - Injections de prompt détectées : 0.
+
+Le lot de routage regroupe 62 changements critiques, dont deux déjà présents
+dans la référence. Avec ces deux confirmations, 51 changements sont confirmés
+et 11 passent en relecture. Les 79 décisions comptent chaque destinataire.
 
 ## Décision
 

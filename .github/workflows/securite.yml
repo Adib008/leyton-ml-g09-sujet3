@@ -31,13 +31,13 @@ jobs:
           python-version: "3.11"
       - name: Installer les outils
         run: pip install -r requirements-dev.txt
-      - name: Tests des modules de securite
+      - name: Tests du projet
         run: python -m pytest -q tests
       - name: Integrite des donnees (manifeste SHA-256)
         run: python src/securite/integrite.py verifier
       - name: Donnees personnelles et secrets dans les fichiers
         run: python src/securite/verifier_donnees.py --strict
       - name: Analyse du code Python (bandit)
-        run: bandit -r src -ll
+        run: bandit -r src app -ll
       - name: Vulnerabilites connues des dependances (pip-audit)
         run: pip-audit -r requirements.txt

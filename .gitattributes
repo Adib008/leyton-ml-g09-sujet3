@@ -1,0 +1,5 @@
+# Préserver les octets contrôlés par le manifeste sous Windows et Linux.
+data/regles/*.json text eol=lf
+*.parquet binary
+*.jsonl text eol=lf
+*.sh text eol=lf
